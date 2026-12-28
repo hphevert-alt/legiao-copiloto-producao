@@ -1,0 +1,97 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Plus Jakarta Sans", "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", "Segoe UI", ui-sans-serif, system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Fira Code", ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
+
+  --color-obsidian: #060911;
+  --color-panel: #0b1120;
+  --color-panel-raised: #101829;
+  --color-line: #1c2940;
+  --color-bolt: #38bdf8;
+  --color-bolt-strong: #0ea5e9;
+  --color-bolt-deep: #1d4ed8;
+}
+
+@layer base {
+  html {
+    color-scheme: dark;
+    background-color: #060911;
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button,
+  a,
+  input,
+  textarea,
+  select {
+    outline-color: #38bdf8;
+  }
+
+  button:focus-visible,
+  a:focus-visible,
+  input:focus-visible,
+  textarea:focus-visible,
+  select:focus-visible {
+    outline: 2px solid #38bdf8;
+    outline-offset: 2px;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Subtle custom dark scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #060911;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #1e2d45;
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #2b4266;
+}
+
+/* Subtle electric-blue hairline glow utility for key active surfaces */
+.lightning-border {
+  border: 1px solid rgba(56, 189, 248, 0.28);
+  box-shadow: 0 0 0 1px rgba(14, 165, 233, 0.08), 0 8px 28px -12px rgba(14, 165, 233, 0.22);
+}
+
+.lightning-bar {
+  background: linear-gradient(90deg, #1d4ed8 0%, #0ea5e9 55%, #7dd3fc 100%);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}

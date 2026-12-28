@@ -1,0 +1,6 @@
+{
+  "name": "Legião Copiloto de Produção",
+  "description": "Ferramenta interna local para produção de vídeos curtos com o Muse: checklist QC, calculadora de roteiro, fontes e fatos, agenda anti-duplicação, prompts Flow/Firefly, métricas 1h e exportação em Markdown.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}
