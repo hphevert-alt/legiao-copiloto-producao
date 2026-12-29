@@ -1,8 +1,8 @@
-import Performance7d from './Performance7d';
 import { FormEvent, useMemo, useState } from 'react';
 import { Pencil, Plus, Trash2, Trophy, X } from 'lucide-react';
 import { MetricItem } from '../types';
 import { createId, formatDateBR, getTodayISO } from '../utils/text';
+import { Performance7d } from './Performance7d';
 
 interface Metrics1hProps {
   items: MetricItem[];
@@ -374,7 +374,9 @@ export function Metrics1h({ items, onChange }: Metrics1hProps) {
           </div>
         )}
       </section>
-    <Performance7d />
+
+      {/* Desempenho 7 dias — Instagram x YouTube */}
+      <Performance7d />
     </div>
   );
 }
