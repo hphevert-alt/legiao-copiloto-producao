@@ -1,11 +1,25 @@
 export type ModuleId =
   | 'qc'
+  | 'regras'
   | 'roteiro'
   | 'fontes'
   | 'agenda'
   | 'prompts'
   | 'metricas'
   | 'exportar';
+
+export interface PermanentRuleItem {
+  id: string;
+  text: string;
+}
+
+export interface CommentTaskItem {
+  id: string;
+  label: string;
+  platform: string;
+  checked: boolean;
+  notes?: string;
+}
 
 export interface ChecklistItem {
   id: number;
@@ -48,6 +62,20 @@ export interface ScheduleItem {
 
 export type PromptPlatform = 'Google Flow' | 'Adobe Firefly';
 
+export interface PromptClauseItem {
+  id: string;
+  text: string;
+}
+
+export interface SavedPromptItem {
+  id: string;
+  titulo: string;
+  plataforma: PromptPlatform;
+  duracao: string;
+  content: string;
+  updatedAt: string;
+}
+
 export interface PromptState {
   personagem: string;
   cena: string;
@@ -59,6 +87,8 @@ export interface PromptState {
   plataforma: PromptPlatform;
   lastGeneratedPrompt: string;
   lastGeneratedAt: string;
+  clauses: PromptClauseItem[];
+  savedPrompts: SavedPromptItem[];
 }
 
 export interface MetricItem {
@@ -68,10 +98,20 @@ export interface MetricItem {
   data?: string;
 }
 
+export interface RssLinkItem {
+  id: string;
+  nome: string;
+  url: string;
+  categoria?: string;
+}
+
 export interface AppState {
+  permanentRules: PermanentRuleItem[];
+  commentTasks: CommentTaskItem[];
   checklist: ChecklistState;
   script: ScriptState;
   sources: SourceFactItem[];
+  rssLinks: RssLinkItem[];
   schedule: ScheduleItem[];
   prompts: PromptState;
   metrics: MetricItem[];

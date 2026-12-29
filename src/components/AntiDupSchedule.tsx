@@ -151,10 +151,10 @@ export function AntiDupSchedule({ items, onChange }: AntiDupScheduleProps) {
             <button
               type="button"
               onClick={resetForm}
-              className="inline-flex min-h-9 items-center gap-1.5 rounded-md px-2.5 py-1 text-xs font-medium text-slate-300 hover:text-white"
+              className="inline-flex min-h-9 items-center gap-1.5 rounded-md border border-[#24344f] px-3 py-1 text-xs font-medium text-slate-300 hover:text-white whitespace-nowrap"
             >
               <X className="h-3.5 w-3.5" aria-hidden="true" />
-              Cancelar edição
+              Cancelar
             </button>
           )}
         </div>
@@ -307,8 +307,8 @@ export function AntiDupSchedule({ items, onChange }: AntiDupScheduleProps) {
             {confirmSaveWithWarning
               ? 'Salvar mesmo assim'
               : editingId
-              ? 'Salvar alterações'
-              : 'Adicionar à agenda'}
+              ? 'Salvar'
+              : 'Adicionar'}
           </button>
         </div>
       </form>
@@ -382,36 +382,36 @@ export function AntiDupSchedule({ items, onChange }: AntiDupScheduleProps) {
                         <button
                           type="button"
                           onClick={() => handleEdit(item)}
-                          aria-label={`Editar pauta ${item.titulo}`}
-                          className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-lg border border-[#24344f] bg-[#060911] text-slate-300 hover:border-sky-400/50 hover:text-white"
+                          className="inline-flex min-h-9 items-center gap-1 rounded-lg border border-[#24344f] bg-[#060911] px-2.5 py-1 text-xs font-medium text-slate-200 hover:border-sky-400/50 hover:text-white whitespace-nowrap"
                         >
                           <Pencil className="h-3.5 w-3.5" aria-hidden="true" />
+                          Editar
                         </button>
                         {confirmDeleteId === item.id ? (
                           <div className="inline-flex items-center gap-1">
                             <button
                               type="button"
                               onClick={() => handleDelete(item.id)}
-                              className="min-h-9 rounded-lg bg-rose-500 px-2.5 text-xs font-semibold text-white hover:bg-rose-400"
+                              className="min-h-9 rounded-lg bg-rose-500 px-2.5 text-xs font-semibold text-white hover:bg-rose-400 whitespace-nowrap"
                             >
-                              Sim
+                              Confirmar
                             </button>
                             <button
                               type="button"
                               onClick={() => setConfirmDeleteId(null)}
-                              className="min-h-9 rounded-lg px-2 text-xs text-slate-400 hover:text-white"
+                              className="min-h-9 rounded-lg border border-[#24344f] px-2.5 text-xs text-slate-300 hover:text-white whitespace-nowrap"
                             >
-                              Não
+                              Cancelar
                             </button>
                           </div>
                         ) : (
                           <button
                             type="button"
                             onClick={() => setConfirmDeleteId(item.id)}
-                            aria-label={`Excluir pauta ${item.titulo}`}
-                            className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-lg border border-[#24344f] bg-[#060911] text-slate-400 hover:border-rose-400/50 hover:text-rose-300"
+                            className="inline-flex min-h-9 items-center gap-1 rounded-lg border border-[#24344f] bg-[#060911] px-2.5 py-1 text-xs font-medium text-slate-300 hover:border-rose-400/50 hover:text-rose-200 whitespace-nowrap"
                           >
                             <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+                            Remover
                           </button>
                         )}
                       </div>

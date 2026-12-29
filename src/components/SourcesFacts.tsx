@@ -9,15 +9,24 @@ import {
   Trash2,
   X,
 } from 'lucide-react';
-import { SourceFactItem, SourceStatus } from '../types';
+import { RssLinkItem, SourceFactItem, SourceStatus } from '../types';
 import { createId, formatDateBR, getTodayISO, isValidSafeUrl, sanitizeUrl } from '../utils/text';
+import { YouTubeOembedCard } from './YouTubeOembedCard';
+import { RssLinksSection } from './RssLinksSection';
 
 interface SourcesFactsProps {
   items: SourceFactItem[];
   onChange: (next: SourceFactItem[]) => void;
+  rssLinks: RssLinkItem[];
+  onRssLinksChange: (next: RssLinkItem[]) => void;
 }
 
-export function SourcesFacts({ items, onChange }: SourcesFactsProps) {
+export function SourcesFacts({
+  items,
+  onChange,
+  rssLinks,
+  onRssLinksChange,
+}: SourcesFactsProps) {
   const [search, setSearch] = useState('');
   const [statusFilter, setStatusFilter] = useState<'todos' | SourceStatus>('todos');
 
@@ -118,8 +127,15 @@ export function SourcesFacts({ items, onChange }: SourcesFactsProps) {
     setConfirmDeleteId(null);
   }
 
+  function handleSaveFromYouTube(entry: SourceFactItem) {
+    onChange([entry, ...items]);
+  }
+
   return (
     <div className="space-y-6">
+      {/* Free public YouTube oEmbed lookup */}
+      <YouTubeOembedCard onSaveAsSource={handleSaveFromYouTube} />
+
       {/* Form */}
       <form
         onSubmit={handleSubmit}
@@ -133,10 +149,10 @@ export function SourcesFacts({ items, onChange }: SourcesFactsProps) {
             <button
               type="button"
               onClick={resetForm}
-              className="inline-flex min-h-9 items-center gap-1.5 rounded-md px-2.5 py-1 text-xs font-medium text-slate-300 hover:text-white"
+              className="inline-flex min-h-9 items-center gap-1.5 rounded-md border border-[#24344f] px-3 py-1 text-xs font-medium text-slate-300 hover:text-white whitespace-nowrap"
             >
               <X className="h-3.5 w-3.5" aria-hidden="true" />
-              Cancelar edição
+              Cancelar
             </button>
           )}
         </div>
@@ -219,13 +235,22 @@ export function SourcesFacts({ items, onChange }: SourcesFactsProps) {
           </p>
         )}
 
-        <div className="flex items-center justify-end">
+        <div className="flex items-center justify-end gap-2">
+          {editingId && (
+            <button
+              type="button"
+              onClick={resetForm}
+              className="inline-flex min-h-11 items-center gap-1.5 rounded-lg border border-[#24344f] bg-[#101829] px-4 py-2.5 text-sm font-medium text-slate-200 hover:text-white whitespace-nowrap"
+            >
+              Cancelar
+            </button>
+          )}
           <button
             type="submit"
             className="inline-flex min-h-11 items-center gap-2 rounded-lg bg-sky-500 px-5 py-2.5 text-sm font-semibold text-slate-950 transition-colors hover:bg-sky-400 whitespace-nowrap"
           >
             <Plus className="h-4 w-4 stroke-[2.5]" aria-hidden="true" />
-            {editingId ? 'Salvar alterações' : 'Adicionar registro'}
+            {editingId ? 'Salvar' : 'Adicionar'}
           </button>
         </div>
       </form>
@@ -346,10 +371,10 @@ export function SourcesFacts({ items, onChange }: SourcesFactsProps) {
                     <button
                       type="button"
                       onClick={() => handleEdit(item)}
-                      aria-label={`Editar fato de ${item.fonte}`}
-                      className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-lg border border-[#24344f] bg-[#060911] px-2.5 text-slate-300 hover:border-sky-400/50 hover:text-white"
+                      className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-[#24344f] bg-[#060911] px-3 py-1.5 text-xs font-medium text-slate-200 hover:border-sky-400/50 hover:text-white whitespace-nowrap"
                     >
                       <Pencil className="h-3.5 w-3.5" aria-hidden="true" />
+                      Editar
                     </button>
 
                     {confirmDeleteId === item.id ? (
@@ -364,19 +389,19 @@ export function SourcesFacts({ items, onChange }: SourcesFactsProps) {
                         <button
                           type="button"
                           onClick={() => setConfirmDeleteId(null)}
-                          className="min-h-9 rounded-lg px-2 py-1 text-xs text-slate-400 hover:text-white"
+                          className="min-h-9 rounded-lg border border-[#24344f] px-3 py-1 text-xs text-slate-300 hover:text-white whitespace-nowrap"
                         >
-                          Não
+                          Cancelar
                         </button>
                       </div>
                     ) : (
                       <button
                         type="button"
                         onClick={() => setConfirmDeleteId(item.id)}
-                        aria-label={`Excluir fato de ${item.fonte}`}
-                        className="inline-flex min-h-9 min-w-9 items-center justify-center rounded-lg border border-[#24344f] bg-[#060911] px-2.5 text-slate-400 hover:border-rose-400/50 hover:text-rose-300"
+                        className="inline-flex min-h-9 items-center gap-1.5 rounded-lg border border-[#24344f] bg-[#060911] px-3 py-1.5 text-xs font-medium text-slate-300 hover:border-rose-400/50 hover:text-rose-200 whitespace-nowrap"
                       >
                         <Trash2 className="h-3.5 w-3.5" aria-hidden="true" />
+                        Remover
                       </button>
                     )}
                   </div>
@@ -386,6 +411,9 @@ export function SourcesFacts({ items, onChange }: SourcesFactsProps) {
           </ul>
         )}
       </section>
+
+      {/* Public editable RSS news links */}
+      <RssLinksSection items={rssLinks} onChange={onRssLinksChange} />
     </div>
   );
 }

@@ -3,24 +3,31 @@ import {
   BarChart3,
   BookOpen,
   CalendarCheck,
+  Check,
   CheckSquare,
+  Clock,
+  Download,
   FileDown,
   FileText,
   Menu,
+  MessageSquare,
   Sparkles,
+  Upload,
   X,
   Zap,
 } from 'lucide-react';
 import { AppState, ModuleId } from './types';
-import { loadState, saveState } from './utils/storage';
+import { FIXED_TOP_RULE_TEXT, loadState, saveState } from './utils/storage';
 import { countWords, formatSecondsToMMSS } from './utils/text';
 import { ChecklistQC } from './components/ChecklistQC';
+import { RulesComments } from './components/RulesComments';
 import { ScriptCalculator } from './components/ScriptCalculator';
 import { SourcesFacts } from './components/SourcesFacts';
 import { AntiDupSchedule } from './components/AntiDupSchedule';
 import { PromptGenerator } from './components/PromptGenerator';
 import { Metrics1h } from './components/Metrics1h';
 import { MuseExport } from './components/MuseExport';
+import { ExportSummaryModal, ImportSummaryModal } from './components/BackupModals';
 
 const BANNER_SRC = '/src/assets/images/lightning_studio_banner_1798496762578.jpg';
 const EMBLEM_SRC = '/src/assets/images/legiao_lightning_emblem_1798496763836.jpg';
@@ -40,8 +47,16 @@ const MODULES: NavModuleMeta[] = [
     label: 'Checklist QC',
     shortLabel: 'QC',
     title: 'Checklist QC',
-    description: 'Dez verificações obrigatórias antes de liberar o vídeo curto para publicação.',
+    description: 'Verificações obrigatórias editáveis antes de liberar o vídeo curto para publicação.',
     icon: CheckSquare,
+  },
+  {
+    id: 'regras',
+    label: 'Regras e comentários',
+    shortLabel: 'Regras',
+    title: 'Regras permanentes e comentários 8h',
+    description: 'Edite regras permanentes e a lista de tarefas de comentários de 8 em 8 horas.',
+    icon: MessageSquare,
   },
   {
     id: 'roteiro',
@@ -99,6 +114,9 @@ export default function App() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [bannerError, setBannerError] = useState(false);
   const [emblemError, setEmblemError] = useState(false);
+  const [exportModalOpen, setExportModalOpen] = useState(false);
+  const [importModalOpen, setImportModalOpen] = useState(false);
+  const [importSuccess, setImportSuccess] = useState(false);
 
   // Automatic persistence to localStorage on every state change
   useEffect(() => {
@@ -108,13 +126,24 @@ export default function App() {
   const currentMeta = MODULES.find((m) => m.id === activeModule) ?? MODULES[0];
 
   const qcDone = state.checklist.items.filter((item) => item.checked).length;
+  const qcTotal = state.checklist.items.length;
+  const ctaskDone = state.commentTasks.filter((item) => item.checked).length;
   const scriptWords = countWords(state.script.text);
   const scriptSecs = scriptWords > 0 ? Math.round((scriptWords / (state.script.wpm || 150)) * 60) : 0;
+
+  function handleImportState(next: AppState) {
+    setState(next);
+    saveState(next);
+    setImportSuccess(true);
+    setTimeout(() => setImportSuccess(false), 3500);
+  }
 
   function getNavHint(id: ModuleId): string {
     switch (id) {
       case 'qc':
-        return `${qcDone}/10`;
+        return `${qcDone}/${qcTotal}`;
+      case 'regras':
+        return `${ctaskDone}/${state.commentTasks.length}`;
       case 'roteiro':
         return formatSecondsToMMSS(scriptSecs);
       case 'fontes':
@@ -297,6 +326,24 @@ export default function App() {
 
       {/* Main Content */}
       <main className="flex-1 min-w-0">
+        {/* Always-visible permanent rule banner */}
+        <section
+          aria-label="Regras permanentes"
+          className="border-b border-sky-400/30 bg-sky-500/10"
+        >
+          <div className="mx-auto max-w-6xl px-4 py-3 sm:px-6 lg:px-10 flex items-start sm:items-center gap-3">
+            <Clock
+              className="h-4 w-4 mt-0.5 sm:mt-0 shrink-0 text-sky-400"
+              aria-hidden="true"
+            />
+            <div className="text-sm leading-snug text-slate-100">
+              <span className="font-semibold text-sky-300">Regra permanente</span>
+              <span className="mx-2 text-slate-500" aria-hidden="true">·</span>
+              <span>{FIXED_TOP_RULE_TEXT}</span>
+            </div>
+          </div>
+        </section>
+
         {/* Electric-blue lightning header banner */}
         <div className="relative overflow-hidden border-b border-[#162238] bg-[#080d18]">
           {!bannerError && (
@@ -314,7 +361,7 @@ export default function App() {
             className="pointer-events-none absolute inset-0 bg-gradient-to-r from-[#060911]/92 via-[#060911]/72 to-[#060911]/88"
           />
 
-          <div className="relative mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-10 lg:py-8 flex flex-col sm:flex-row sm:items-end justify-between gap-4">
+          <div className="relative mx-auto max-w-6xl px-4 py-6 sm:px-6 lg:px-10 lg:py-8 flex flex-col lg:flex-row lg:items-end justify-between gap-4">
             <div className="space-y-1.5 max-w-2xl">
               <div className="text-xs font-medium text-sky-300 tracking-wide">
                 Legião Copiloto de Produção
@@ -327,15 +374,47 @@ export default function App() {
               </p>
             </div>
 
-            {state.checklist.projectName.trim() && (
-              <div className="text-xs text-slate-300 shrink-0 sm:text-right">
-                <span className="text-slate-400">Projeto ativo</span>
-                <div className="mt-0.5 text-sm font-medium text-white max-w-[260px] truncate">
-                  {state.checklist.projectName}
+            <div className="flex flex-col sm:flex-row sm:items-center gap-3 shrink-0">
+              {state.checklist.projectName.trim() && (
+                <div className="text-xs text-slate-300 sm:text-right sm:mr-2">
+                  <span className="text-slate-400">Projeto ativo</span>
+                  <div className="mt-0.5 text-sm font-medium text-white max-w-[200px] truncate">
+                    {state.checklist.projectName}
+                  </div>
                 </div>
+              )}
+              <div className="flex flex-wrap items-center gap-2">
+                <button
+                  type="button"
+                  onClick={() => setExportModalOpen(true)}
+                  className="inline-flex min-h-10 items-center gap-1.5 rounded-lg bg-sky-500 px-3.5 py-2 text-xs font-semibold text-slate-950 transition-colors hover:bg-sky-400 whitespace-nowrap"
+                >
+                  <Download className="h-3.5 w-3.5" aria-hidden="true" />
+                  Exportar resumo
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setImportModalOpen(true)}
+                  className="inline-flex min-h-10 items-center gap-1.5 rounded-lg border border-sky-400/40 bg-[#0b1120]/90 px-3.5 py-2 text-xs font-semibold text-sky-200 transition-colors hover:bg-sky-500/20 whitespace-nowrap"
+                >
+                  <Upload className="h-3.5 w-3.5" aria-hidden="true" />
+                  Importar resumo
+                </button>
               </div>
-            )}
+            </div>
           </div>
+
+          {importSuccess && (
+            <div
+              role="status"
+              className="relative border-t border-emerald-500/35 bg-emerald-500/15 px-4 py-2 text-xs text-emerald-200"
+            >
+              <div className="mx-auto max-w-6xl sm:px-6 lg:px-10 flex items-center gap-2">
+                <Check className="h-4 w-4 shrink-0 text-emerald-400" aria-hidden="true" />
+                <span>Resumo importado e salvo automaticamente no navegador.</span>
+              </div>
+            </div>
+          )}
 
           {/* Horizontal scrollable module switcher on tablet/mobile for fast one-tap navigation */}
           <div className="relative lg:hidden border-t border-[#162238]/80 bg-[#060911]/60 px-4 py-2 overflow-x-auto">
@@ -370,6 +449,15 @@ export default function App() {
             />
           )}
 
+          {activeModule === 'regras' && (
+            <RulesComments
+              rules={state.permanentRules}
+              tasks={state.commentTasks}
+              onRulesChange={(permanentRules) => setState((prev) => ({ ...prev, permanentRules }))}
+              onTasksChange={(commentTasks) => setState((prev) => ({ ...prev, commentTasks }))}
+            />
+          )}
+
           {activeModule === 'roteiro' && (
             <ScriptCalculator
               value={state.script}
@@ -381,6 +469,8 @@ export default function App() {
             <SourcesFacts
               items={state.sources}
               onChange={(sources) => setState((prev) => ({ ...prev, sources }))}
+              rssLinks={state.rssLinks}
+              onRssLinksChange={(rssLinks) => setState((prev) => ({ ...prev, rssLinks }))}
             />
           )}
 
@@ -405,9 +495,22 @@ export default function App() {
             />
           )}
 
-          {activeModule === 'exportar' && <MuseExport state={state} />}
+          {activeModule === 'exportar' && (
+            <MuseExport state={state} onOpenImport={() => setImportModalOpen(true)} />
+          )}
         </div>
       </main>
+
+      {exportModalOpen && (
+        <ExportSummaryModal state={state} onClose={() => setExportModalOpen(false)} />
+      )}
+
+      {importModalOpen && (
+        <ImportSummaryModal
+          onImport={handleImportState}
+          onClose={() => setImportModalOpen(false)}
+        />
+      )}
     </div>
   );
 }

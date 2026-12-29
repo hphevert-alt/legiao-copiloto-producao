@@ -2,6 +2,8 @@ import { AppState } from '../types';
 import { countWords, formatDateBR, formatSecondsToMMSS } from './text';
 
 export interface ExportOptions {
+  includeRules: boolean;
+  includeCommentTasks: boolean;
   includeChecklist: boolean;
   includeScript: boolean;
   includeSources: boolean;
@@ -10,7 +12,66 @@ export interface ExportOptions {
   includeMetrics: boolean;
 }
 
-export function buildMuseMarkdown(state: AppState, options: ExportOptions): string {
+export const ALL_EXPORT_OPTIONS: ExportOptions = {
+  includeRules: true,
+  includeCommentTasks: true,
+  includeChecklist: true,
+  includeScript: true,
+  includeSources: true,
+  includeSchedule: true,
+  includePrompt: true,
+  includeMetrics: true,
+};
+
+export function buildJsonBackup(state: AppState): string {
+  return JSON.stringify(
+    {
+      app: 'Legião Copiloto de Produção',
+      version: 2,
+      exportedAt: new Date().toISOString(),
+      data: state,
+    },
+    null,
+    2
+  );
+}
+
+export function parseBackupInput(rawText: string): {
+  ok: boolean;
+  raw?: unknown;
+  error?: string;
+} {
+  const trimmed = rawText.trim();
+  if (!trimmed) {
+    return { ok: false, error: 'Cole o JSON exportado ou selecione um arquivo.' };
+  }
+
+  // Try direct JSON parse first
+  try {
+    const parsed = JSON.parse(trimmed);
+    return { ok: true, raw: parsed };
+  } catch {
+    // Try extracting ```json ... ``` block from exported Markdown summary
+    const fencedMatch = trimmed.match(/```json\s*([\s\S]*?)```/i);
+    if (fencedMatch && fencedMatch[1]) {
+      try {
+        const parsed = JSON.parse(fencedMatch[1].trim());
+        return { ok: true, raw: parsed };
+      } catch {
+        return { ok: false, error: 'O bloco JSON encontrado no texto está inválido.' };
+      }
+    }
+    return {
+      ok: false,
+      error: 'Formato não reconhecido. Cole um arquivo JSON exportado pelo Copiloto ou um resumo .md que inclua o bloco JSON.',
+    };
+  }
+}
+
+export function buildMuseMarkdown(
+  state: AppState,
+  options: ExportOptions = ALL_EXPORT_OPTIONS
+): string {
   const projectTitle = state.checklist.projectName.trim() || 'Projeto sem nome';
   const generatedAt = new Date().toLocaleString('pt-BR');
 
@@ -22,15 +83,47 @@ export function buildMuseMarkdown(state: AppState, options: ExportOptions): stri
     ``,
   ];
 
+  if (options.includeRules) {
+    lines.push(`## Regras Permanentes (${state.permanentRules.length})`);
+    lines.push(``);
+    if (state.permanentRules.length === 0) {
+      lines.push(`_Nenhuma regra cadastrada._`);
+    } else {
+      state.permanentRules.forEach((rule, idx) => {
+        lines.push(`${idx + 1}. ${rule.text}`);
+      });
+    }
+    lines.push(``);
+  }
+
+  if (options.includeCommentTasks) {
+    const done = state.commentTasks.filter((t) => t.checked).length;
+    lines.push(`## Tarefas de Comentários 8h (${done}/${state.commentTasks.length})`);
+    lines.push(``);
+    if (state.commentTasks.length === 0) {
+      lines.push(`_Nenhuma tarefa de comentário cadastrada._`);
+    } else {
+      state.commentTasks.forEach((task) => {
+        const mark = task.checked ? 'x' : ' ';
+        const extra = [task.platform, task.notes].filter(Boolean).join(' · ');
+        lines.push(`- [${mark}] ${task.label}${extra ? ` (${extra})` : ''}`);
+      });
+    }
+    lines.push(``);
+  }
+
   if (options.includeChecklist) {
     const done = state.checklist.items.filter((i) => i.checked);
     const pending = state.checklist.items.filter((i) => !i.checked);
-    const pct = Math.round((done.length / state.checklist.items.length) * 100);
+    const total = state.checklist.items.length;
+    const pct = total > 0 ? Math.round((done.length / total) * 100) : 0;
 
-    lines.push(`## 1. Checklist QC (${done.length}/${state.checklist.items.length} — ${pct}%)`);
+    lines.push(`## 1. Checklist QC (${done.length}/${total} — ${pct}%)`);
     lines.push(``);
-    if (pending.length === 0) {
-      lines.push(`Todos os 10 itens do Checklist QC estão concluídos.`);
+    if (total === 0) {
+      lines.push(`_Nenhum item no Checklist QC._`);
+    } else if (pending.length === 0) {
+      lines.push(`Todos os ${total} itens do Checklist QC estão concluídos.`);
     } else {
       lines.push(`### Itens pendentes (${pending.length})`);
       pending.forEach((item) => {
@@ -65,8 +158,16 @@ export function buildMuseMarkdown(state: AppState, options: ExportOptions): stri
     lines.push(`- **Caracteres:** ${chars}`);
     lines.push(`- **Ritmo:** ${wpm} palavras/min`);
     lines.push(`- **Duração estimada:** ${seconds}s (${formatSecondsToMMSS(seconds)})`);
-    lines.push(`- **Meta 60s:** ${target60} palavras (${words >= target60 ? `+${words - target60} sobrando` : `faltam ${target60 - words}`})`);
-    lines.push(`- **Meta 3min:** ${target180} palavras (${words >= target180 ? `+${words - target180} sobrando` : `faltam ${target180 - words}`})`);
+    lines.push(
+      `- **Meta 60s:** ${target60} palavras (${
+        words >= target60 ? `+${words - target60} sobrando` : `faltam ${target60 - words}`
+      })`
+    );
+    lines.push(
+      `- **Meta 3min:** ${target180} palavras (${
+        words >= target180 ? `+${words - target180} sobrando` : `faltam ${target180 - words}`
+      })`
+    );
     if (state.script.text.trim()) {
       lines.push(``);
       lines.push(`### Texto do roteiro`);
@@ -88,7 +189,17 @@ export function buildMuseMarkdown(state: AppState, options: ExportOptions): stri
       state.sources.forEach((src, idx) => {
         const statusLabel = src.status === 'conferido' ? 'Conferido' : 'Pendente';
         lines.push(`${idx + 1}. **[${statusLabel}]** ${src.fato}`);
-        lines.push(`   - Fonte: ${src.fonte || '—'}${src.url ? ` (${src.url})` : ''} · Data: ${formatDateBR(src.data)}`);
+        lines.push(
+          `   - Fonte: ${src.fonte || '—'}${src.url ? ` (${src.url})` : ''} · Data: ${formatDateBR(src.data)}`
+        );
+      });
+    }
+    if (state.rssLinks.length > 0) {
+      lines.push(``);
+      lines.push(`### Links RSS públicos de notícias (${state.rssLinks.length})`);
+      state.rssLinks.forEach((rss) => {
+        const cat = rss.categoria ? ` · ${rss.categoria}` : '';
+        lines.push(`- [${rss.nome}](${rss.url})${cat}`);
       });
     }
     lines.push(``);
@@ -111,7 +222,7 @@ export function buildMuseMarkdown(state: AppState, options: ExportOptions): stri
   }
 
   if (options.includePrompt) {
-    lines.push(`## 5. Último Prompt Flow/Firefly`);
+    lines.push(`## 5. Prompts Flow/Firefly`);
     lines.push(``);
     if (state.prompts.lastGeneratedPrompt.trim()) {
       lines.push(`- **Plataforma:** ${state.prompts.plataforma}`);
@@ -125,6 +236,26 @@ export function buildMuseMarkdown(state: AppState, options: ExportOptions): stri
       lines.push('```');
     } else {
       lines.push(`_Nenhum prompt gerado ainda._`);
+    }
+
+    if (state.prompts.clauses.length > 0) {
+      lines.push(``);
+      lines.push(`### Cláusulas fixas (${state.prompts.clauses.length})`);
+      state.prompts.clauses.forEach((c, idx) => {
+        lines.push(`${idx + 1}. ${c.text}`);
+      });
+    }
+
+    if (state.prompts.savedPrompts.length > 0) {
+      lines.push(``);
+      lines.push(`### Prompts salvos (${state.prompts.savedPrompts.length})`);
+      state.prompts.savedPrompts.forEach((sp, idx) => {
+        lines.push(``);
+        lines.push(`#### ${idx + 1}. ${sp.titulo} (${sp.plataforma} · ${sp.duracao})`);
+        lines.push('```text');
+        lines.push(sp.content.trim());
+        lines.push('```');
+      });
     }
     lines.push(``);
   }
