@@ -106,3 +106,4 @@ export default function Performance7d() {
     </section>
   );
 }
+export { Performance7d };
