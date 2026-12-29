@@ -1,4 +1,5 @@
 import { AppState } from '../types';
+import { CURRENT_BACKUP_VERSION } from './storage';
 import { countWords, formatDateBR, formatSecondsToMMSS } from './text';
 
 export interface ExportOptions {
@@ -27,7 +28,7 @@ export function buildJsonBackup(state: AppState): string {
   return JSON.stringify(
     {
       app: 'Legião Copiloto de Produção',
-      version: 2,
+      version: CURRENT_BACKUP_VERSION,
       exportedAt: new Date().toISOString(),
       data: state,
     },

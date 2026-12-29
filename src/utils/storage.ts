@@ -10,11 +10,49 @@ import {
   ScheduleItem,
   SourceFactItem,
 } from '../types';
+import { normalizeText } from './text';
 
 export const STORAGE_KEY = 'legiao_copiloto_producao_v1';
+export const PREFS_MIGRATION_KEY = 'legiao_copiloto_prefs_migration_v3';
+export const CURRENT_BACKUP_VERSION = 3;
 
 export const FIXED_TOP_RULE_TEXT =
   'Comentários de 8 em 8 horas: verificar YouTube/Instagram, responder/curtir, coração positivos, hostil mostrar antes';
+
+export const PRODUCTION_PREFERENCE_RULES: PermanentRuleItem[] = [
+  {
+    id: 'rule_pref_cinematic',
+    text: 'Vídeos cinematográficos são a preferência principal de produção.',
+  },
+  {
+    id: 'rule_pref_fast_pacing',
+    text: 'Priorizar movimento rápido e ritmo dinâmico de câmera/ação; evitar cenas lentas ou estáticas sem justificativa narrativa.',
+  },
+  {
+    id: 'rule_pref_sound_design',
+    text: 'Em reconstituições, incluir sons de ambiente e, quando o fato envolver, sons de explosão/bomba sincronizados com a imagem.',
+  },
+  {
+    id: 'rule_pref_character_speech',
+    text: 'O personagem pode falar na cena; nem sempre usar narrador. Preferir fala do personagem quando for natural e só usar narração quando ela acrescentar contexto.',
+  },
+  {
+    id: 'rule_pref_military_drone',
+    text: 'Drone em contexto de guerra deve ser drone militar, nunca drone civil/comercial de hobby.',
+  },
+  {
+    id: 'rule_pref_physics_context',
+    text: 'QC de contexto e física/coerência causal: carro não anda sozinho — veículo em movimento precisa de motorista/ocupante ou explicação visível coerente; conferir também objetos, ações e consequências fisicamente plausíveis no contexto da cena.',
+  },
+  {
+    id: 'rule_pref_single_narrator',
+    text: 'Quando houver narrador, usar uma única voz de narrador em todo o vídeo.',
+  },
+  {
+    id: 'rule_pref_standard_cover',
+    text: 'Usar a capa padrão do canal (com raios azuis).',
+  },
+];
 
 export const QC_TEMPLATE_ITEMS: Omit<ChecklistItem, 'checked'>[] = [
   { id: 1, label: 'Narrador único confirmado' },
@@ -27,6 +65,65 @@ export const QC_TEMPLATE_ITEMS: Omit<ChecklistItem, 'checked'>[] = [
   { id: 8, label: 'CTA correto para a plataforma' },
   { id: 9, label: 'Traduções revisadas' },
   { id: 10, label: 'Anti-duplicação conferida (tema/título não repetidos)' },
+  {
+    id: 11,
+    label: 'Visual cinematográfico aplicado como preferência principal de produção',
+  },
+  {
+    id: 12,
+    label: 'Movimento rápido e ritmo dinâmico de câmera/ação (sem cenas lentas ou estáticas sem justificativa)',
+  },
+  {
+    id: 13,
+    label: 'Em reconstituições, sons de ambiente e explosão/bomba (quando aplicável) sincronizados com a imagem',
+  },
+  {
+    id: 14,
+    label: 'Fala do personagem priorizada quando natural; narração apenas quando acrescentar contexto',
+  },
+  {
+    id: 15,
+    label: 'Drone em contexto de guerra é drone militar (nunca drone civil/comercial de hobby)',
+  },
+  {
+    id: 16,
+    label: 'Contexto e física/coerência causal conferidos (carro em movimento com motorista/ocupante ou explicação coerente; objetos e consequências plausíveis)',
+  },
+];
+
+export const PRODUCTION_PREFERENCE_CLAUSES: PromptClauseItem[] = [
+  {
+    id: 'clause_pref_cinematic',
+    text: 'Vídeos cinematográficos são a preferência principal de produção.',
+  },
+  {
+    id: 'clause_pref_fast_pacing',
+    text: 'Priorizar movimento rápido e ritmo dinâmico de câmera/ação; evitar cenas lentas ou estáticas sem justificativa narrativa.',
+  },
+  {
+    id: 'clause_pref_sound_design',
+    text: 'Em reconstituições, incluir sons de ambiente e, quando o fato envolver, sons de explosão/bomba sincronizados com a imagem.',
+  },
+  {
+    id: 'clause_pref_character_speech',
+    text: 'O personagem pode falar na cena; preferir fala natural do personagem em vez de narrador sempre que fizer sentido, usando narração apenas quando acrescentar contexto.',
+  },
+  {
+    id: 'clause_pref_military_drone',
+    text: 'Drone em contexto de guerra deve ser drone militar, nunca drone civil/comercial de hobby.',
+  },
+  {
+    id: 'clause_pref_physics_context',
+    text: 'Física e coerência causal: carro não anda sozinho — veículo em movimento precisa de motorista/ocupante ou explicação visível coerente; objetos, ações e consequências devem ser fisicamente plausíveis no contexto da cena.',
+  },
+  {
+    id: 'clause_pref_single_narrator',
+    text: 'Quando houver narrador, usar uma única voz de narrador em todo o vídeo.',
+  },
+  {
+    id: 'clause_pref_standard_cover',
+    text: 'Usar a capa padrão do canal (com raios azuis).',
+  },
 ];
 
 export const MANDATORY_PROMPT_CLAUSES = [
@@ -36,12 +133,128 @@ export const MANDATORY_PROMPT_CLAUSES = [
   'Sem texto na imagem, sem legendas, sem marcas d’água e sem letras geradas.',
 ];
 
+// Deduplicating matchers for append-only migrations
+const RULE_MATCHERS: Record<string, (norm: string) => boolean> = {
+  rule_comments_8h: (n) => n.includes('comentarios de 8 em 8 horas'),
+  rule_pref_cinematic: (n) => n.includes('cinematografic') && n.includes('preferencia'),
+  rule_pref_fast_pacing: (n) => n.includes('movimento rapido') && n.includes('ritmo dinamico'),
+  rule_pref_sound_design: (n) => n.includes('sons de ambiente') && n.includes('explosao'),
+  rule_pref_character_speech: (n) => n.includes('personagem pode falar') || (n.includes('fala do personagem') && n.includes('narrador')),
+  rule_pref_military_drone: (n) => n.includes('drone militar'),
+  rule_pref_physics_context: (n) => n.includes('carro nao anda sozinho') || n.includes('coerencia causal'),
+  rule_pref_single_narrator: (n) => n.includes('unica voz de narrador') || (n.includes('narrador') && n.includes('unica voz')),
+  rule_pref_standard_cover: (n) => n.includes('capa padrao'),
+};
+
+const CLAUSE_MATCHERS: Record<string, (norm: string) => boolean> = {
+  clause_pref_cinematic: (n) => n.includes('cinematografic') && n.includes('preferencia'),
+  clause_pref_fast_pacing: (n) => n.includes('movimento rapido') && n.includes('ritmo dinamico'),
+  clause_pref_sound_design: (n) => n.includes('sons de ambiente') && n.includes('explosao'),
+  clause_pref_character_speech: (n) => n.includes('fala natural do personagem') || n.includes('personagem pode falar'),
+  clause_pref_military_drone: (n) => n.includes('drone militar'),
+  clause_pref_physics_context: (n) => n.includes('carro nao anda sozinho') || n.includes('coerencia causal'),
+  clause_pref_single_narrator: (n) => n.includes('unica voz de narrador') || (n.includes('narrador') && n.includes('unica voz')),
+  clause_pref_standard_cover: (n) => n.includes('capa padrao'),
+};
+
+const QC_MATCHERS: Record<number, (norm: string) => boolean> = {
+  1: (n) => n.includes('narrador') && n.includes('unic'),
+  3: (n) => n.includes('capa padrao'),
+  11: (n) => n.includes('cinematografic'),
+  12: (n) => n.includes('movimento rapido') || n.includes('ritmo dinamico'),
+  13: (n) => n.includes('sons de ambiente') || n.includes('explosao'),
+  14: (n) => n.includes('fala do personagem') || n.includes('personagem pode falar'),
+  15: (n) => n.includes('drone militar'),
+  16: (n) => n.includes('carro') && (n.includes('motorista') || n.includes('coerencia causal')),
+};
+
+export function appendMissingPermanentPreferences(state: AppState): {
+  next: AppState;
+  changed: boolean;
+} {
+  let changed = false;
+
+  // 1) Permanent rules (append-only, no duplicates)
+  const rules = [...state.permanentRules];
+  const defaultRules = createDefaultPermanentRules();
+  for (const target of defaultRules) {
+    const targetNorm = normalizeText(target.text);
+    const matcher = RULE_MATCHERS[target.id];
+    const exists = rules.some((existing) => {
+      if (existing.id === target.id) return true;
+      const existingNorm = normalizeText(existing.text);
+      if (existingNorm === targetNorm) return true;
+      return matcher ? matcher(existingNorm) : false;
+    });
+    if (!exists) {
+      rules.push({ ...target });
+      changed = true;
+    }
+  }
+
+  // 2) Prompt fixed clauses (append-only, no duplicates)
+  const clauses = [...state.prompts.clauses];
+  for (const target of PRODUCTION_PREFERENCE_CLAUSES) {
+    const targetNorm = normalizeText(target.text);
+    const matcher = CLAUSE_MATCHERS[target.id];
+    const exists = clauses.some((existing) => {
+      if (existing.id === target.id) return true;
+      const existingNorm = normalizeText(existing.text);
+      if (existingNorm === targetNorm) return true;
+      return matcher ? matcher(existingNorm) : false;
+    });
+    if (!exists) {
+      clauses.push({ ...target });
+      changed = true;
+    }
+  }
+
+  // 3) Applicable Checklist QC items (append-only, no duplicates; skips #1/#3 if already present)
+  const qcItems = [...state.checklist.items];
+  const applicableQcTargets = QC_TEMPLATE_ITEMS.filter((item) => item.id >= 11);
+  for (const target of applicableQcTargets) {
+    const targetNorm = normalizeText(target.label);
+    const matcher = QC_MATCHERS[target.id];
+    const exists = qcItems.some((existing) => {
+      const existingNorm = normalizeText(existing.label);
+      if (existingNorm === targetNorm) return true;
+      return matcher ? matcher(existingNorm) : false;
+    });
+    if (!exists) {
+      const nextId = Math.max(target.id, qcItems.reduce((max, i) => Math.max(max, i.id), 0) + 1);
+      qcItems.push({ id: nextId, label: target.label, checked: false });
+      changed = true;
+    }
+  }
+
+  if (!changed) {
+    return { next: state, changed: false };
+  }
+
+  return {
+    changed: true,
+    next: {
+      ...state,
+      permanentRules: rules,
+      checklist: {
+        ...state.checklist,
+        items: qcItems,
+      },
+      prompts: {
+        ...state.prompts,
+        clauses,
+      },
+    },
+  };
+}
+
 export function createDefaultPermanentRules(): PermanentRuleItem[] {
   return [
     {
       id: 'rule_comments_8h',
       text: FIXED_TOP_RULE_TEXT,
     },
+    ...PRODUCTION_PREFERENCE_RULES.map((rule) => ({ ...rule })),
   ];
 }
 
@@ -79,10 +292,13 @@ export function createDefaultCommentTasks(): CommentTaskItem[] {
 }
 
 export function createDefaultPromptClauses(): PromptClauseItem[] {
-  return MANDATORY_PROMPT_CLAUSES.map((text, index) => ({
-    id: `clause_default_${index + 1}`,
-    text,
-  }));
+  return [
+    ...MANDATORY_PROMPT_CLAUSES.map((text, index) => ({
+      id: `clause_default_${index + 1}`,
+      text,
+    })),
+    ...PRODUCTION_PREFERENCE_CLAUSES.map((clause) => ({ ...clause })),
+  ];
 }
 
 export function createDefaultChecklistItems(): ChecklistItem[] {
@@ -158,7 +374,8 @@ export function getInitialState(): AppState {
 
 export function sanitizeImportedState(raw: unknown): AppState | null {
   if (!raw || typeof raw !== 'object') return null;
-  const parsed = raw as Partial<AppState> & { data?: Partial<AppState> };
+  const parsed = raw as Partial<AppState> & { data?: Partial<AppState>; version?: number };
+  const backupVersion = typeof parsed.version === 'number' ? parsed.version : 0;
   // Support either direct AppState JSON or wrapped { version, exportedAt, data: AppState }
   const payload =
     parsed.data && typeof parsed.data === 'object' ? parsed.data : (parsed as Partial<AppState>);
@@ -302,7 +519,7 @@ export function sanitizeImportedState(raw: unknown): AppState | null {
         }))
     : defaults.rssLinks;
 
-  return {
+  const sanitized: AppState = {
     permanentRules,
     commentTasks,
     checklist: {
@@ -337,15 +554,49 @@ export function sanitizeImportedState(raw: unknown): AppState | null {
     },
     metrics,
   };
+
+  // For older backups (version < 3), append missing permanent preferences without duplicating or deleting anything
+  if (backupVersion < CURRENT_BACKUP_VERSION) {
+    return appendMissingPermanentPreferences(sanitized).next;
+  }
+
+  return sanitized;
 }
 
 export function loadState(): AppState {
   const defaults = getInitialState();
   try {
     const raw = window.localStorage.getItem(STORAGE_KEY);
-    if (!raw) return defaults;
+    if (!raw) {
+      window.localStorage.setItem(PREFS_MIGRATION_KEY, 'done');
+      return defaults;
+    }
+
     const parsed = JSON.parse(raw);
-    return sanitizeImportedState(parsed) ?? defaults;
+    const alreadyMigrated = window.localStorage.getItem(PREFS_MIGRATION_KEY) === 'done';
+
+    // When loading live localStorage, preserve exact user edits after the one-time v3 append migration runs
+    const baseState = sanitizeImportedState(
+      alreadyMigrated && parsed && typeof parsed === 'object'
+        ? { version: CURRENT_BACKUP_VERSION, data: parsed.data ?? parsed }
+        : parsed
+    );
+
+    if (!baseState) {
+      window.localStorage.setItem(PREFS_MIGRATION_KEY, 'done');
+      return defaults;
+    }
+
+    if (!alreadyMigrated) {
+      const migrated = appendMissingPermanentPreferences(baseState);
+      if (migrated.changed) {
+        saveState(migrated.next);
+      }
+      window.localStorage.setItem(PREFS_MIGRATION_KEY, 'done');
+      return migrated.next;
+    }
+
+    return baseState;
   } catch {
     return defaults;
   }

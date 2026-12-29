@@ -173,7 +173,7 @@ export function ChecklistQC({ value, onChange }: ChecklistQCProps) {
           <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-3 rounded-lg border border-amber-500/35 bg-amber-500/10 px-4 py-3 text-sm">
             <div className="flex items-start gap-2.5 text-amber-200">
               <AlertTriangle className="h-4 w-4 mt-0.5 shrink-0 text-amber-400" aria-hidden="true" />
-              <span>Deseja apenas desmarcar os itens atuais ou restaurar os 10 itens padrão e limpar o projeto?</span>
+              <span>Deseja apenas desmarcar os itens atuais ou restaurar os itens padrão e limpar o projeto?</span>
             </div>
             <div className="flex flex-wrap items-center gap-2 shrink-0">
               <button
