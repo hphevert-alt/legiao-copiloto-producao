@@ -497,7 +497,7 @@ export function sanitizeImportedState(raw: unknown): AppState | null {
         .map((item, idx) => ({
           id: typeof item.id === 'string' && item.id ? item.id : `met_imp_${idx + 1}`,
           titulo: item.titulo,
-          views1h:
+          status: item.status === 'ideia' ? 'ideia' : 'publicado', tema: typeof item.tema === 'string' ? item.tema : '', formato: typeof item.formato === 'string' ? item.formato : '', hora: typeof item.hora === 'string' ? item.hora : '', duracaoSeg: typeof item.duracaoSeg === 'number' && Number.isFinite(item.duracaoSeg) ? Math.max(0, item.duracaoSeg) : 0, views: typeof item.views === 'number' && Number.isFinite(item.views) ? Math.max(0, Math.floor(item.views)) : 0, inscritos: typeof item.inscritos === 'number' && Number.isFinite(item.inscritos) ? Math.floor(item.inscritos) : 0, retencaoPct: typeof item.retencaoPct === 'number' && Number.isFinite(item.retencaoPct) ? Math.min(100, Math.max(0, item.retencaoPct)) : 0, comentarios: typeof item.comentarios === 'number' && Number.isFinite(item.comentarios) ? Math.max(0, Math.floor(item.comentarios)) : 0, compartilhamentos: typeof item.compartilhamentos === 'number' && Number.isFinite(item.compartilhamentos) ? Math.max(0, Math.floor(item.compartilhamentos)) : 0, perguntaCompartilhar: typeof item.perguntaCompartilhar === 'string' ? item.perguntaCompartilhar : '', loucura: typeof item.loucura === 'string' ? item.loucura : '', solucao: typeof item.solucao === 'string' ? item.solucao : '', views1h:
             typeof item.views1h === 'number' && Number.isFinite(item.views1h) && item.views1h >= 0
               ? Math.round(item.views1h)
               : 0,
