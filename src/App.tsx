@@ -93,10 +93,10 @@ const MODULES: NavModuleMeta[] = [
   },
   {
     id: 'metricas',
-    label: 'Métricas 1h',
-    shortlabel: 'Analytics',
-    title: 'Métricas 1h',
-    description: 'Comparativo de visualizações na primeira hora com ranking, média e melhor desempenho.',
+    label: 'Analytics',
+    shortLabel: 'Analytics',
+    title: 'Analytics',
+    description: 'Fusão de views, inscritos, temas, formato, tempo, retenção, comentários e compartilhamentos, com as 3 perguntas antes de criar.',
     icon: BarChart3,
   },
   {
