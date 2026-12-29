@@ -1,3 +1,4 @@
+import Performance7d from './Performance7d';
 import { FormEvent, useMemo, useState } from 'react';
 import { Pencil, Plus, Trash2, Trophy, X } from 'lucide-react';
 import { MetricItem } from '../types';
@@ -373,6 +374,7 @@ export function Metrics1h({ items, onChange }: Metrics1hProps) {
           </div>
         )}
       </section>
+    <Performance7d />
     </div>
   );
 }
