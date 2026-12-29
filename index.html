@@ -1,23 +1,28 @@
 <!doctype html>
 <html lang="pt-BR" class="dark">
-  <head>
-    <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Legião Copiloto de Produção</title>
-    <meta
-      name="description"
-      content="Ferramenta interna local para produção de vídeos curtos com o Muse: checklist QC, calculadora de roteiro, fontes e fatos, agenda anti-duplicação, prompts Flow/Firefly, métricas 1h e exportação em Markdown."
-    />
-    <meta property="og:title" content="Legião Copiloto de Produção" />
-    <meta
-      property="og:description"
-      content="Painel interno de produção de vídeos curtos para uso com o Muse, 100% local e persistido em localStorage."
-    />
-    <meta property="og:type" content="website" />
-    <meta name="twitter:card" content="summary_large_image" />
-  </head>
-  <body class="bg-[#060911] text-slate-100 antialiased selection:bg-sky-500/30 selection:text-sky-100">
-    <div id="root"></div>
-    <script type="module" src="/src/main.tsx"></script>
-  </body>
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+<title>Legião Copiloto de Produção</title>
+<meta name="description" content="Ferramenta interna local para produção de vídeos curtos com o Muse: checklist QC, calculadora de retenção, pipeline de fontes, agenda, prompts, métricas e exportação." />
+<meta name="theme-color" content="#060911" />
+<meta name="mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-capable" content="yes" />
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+<meta name="apple-mobile-web-app-title" content="Copiloto" />
+<link rel="manifest" href="%BASE_URL%manifest.webmanifest" />
+<link rel="icon" type="image/png" sizes="32x32" href="%BASE_URL%icons/favicon-32.png" />
+<link rel="icon" type="image/png" sizes="16x16" href="%BASE_URL%icons/favicon-16.png" />
+<link rel="apple-touch-icon" sizes="180x180" href="%BASE_URL%icons/apple-touch-icon.png" />
+<meta property="og:title" content="Legião Copiloto de Produção" />
+<meta property="og:description" content="Painel interno de produção de vídeos curtos para uso com o Muse, 100% local e persistido em localStorage." />
+<meta property="og:type" content="website" />
+<meta property="og:image" content="%BASE_URL%logo.png" />
+<meta name="twitter:card" content="summary_large_image" />
+</head>
+<body class="bg-[#060911] text-slate-100 antialiased selection:bg-sky-500/30 selection:text-sky-100">
+<div id="root"></div>
+<noscript>Ative o JavaScript para usar o Legião Copiloto de Produção.</noscript>
+<script type="module" src="/src/main.tsx"></script>
+</body>
 </html>
