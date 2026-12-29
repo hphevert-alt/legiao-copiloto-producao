@@ -94,7 +94,7 @@ export interface PromptState {
 export interface MetricItem {
   id: string;
   titulo: string;
-  views1h: number;
+  views1h: number;   status?: 'ideia' | 'publicado';   tema?: string;   formato?: string;   hora?: string;   duracaoSeg?: number;   views?: number;   inscritos?: number;   retencaoPct?: number;   comentarios?: number;   compartilhamentos?: number;   perguntaCompartilhar?: string;   loucura?: string;   solucao?: string;
   data?: string;
 }
 
