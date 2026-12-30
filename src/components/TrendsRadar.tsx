@@ -16,6 +16,7 @@ import {
   TrendsFeedData,
   buildIdeaCopyText,
   classifyTrendItem,
+  dedupeRawTrends,
   formatExactTimePT,
   formatRelativeTimePT,
   getExploreUrl,
@@ -75,8 +76,9 @@ export function TrendsRadar() {
 
   const classifiedItems = useMemo<ClassifiedTrendItem[]>(() => {
     if (!feed || feed.items.length === 0) return [];
-    const maxTraffic = Math.max(1, ...feed.items.map((item) => item.trafficValue || 0));
-    return sortClassifiedTrends(feed.items.map((item) => classifyTrendItem(item, maxTraffic)));
+    const deduped = dedupeRawTrends(feed.items);
+    const maxTraffic = Math.max(1, ...deduped.map((item) => item.trafficValue || 0));
+    return sortClassifiedTrends(deduped.map((item) => classifyTrendItem(item, maxTraffic)));
   }, [feed]);
 
   const counts = useMemo(() => {
@@ -84,25 +86,26 @@ export function TrendsRadar() {
       todos: classifiedItems.length,
       instagram: classifiedItems.filter((i) => i.niche === 'Instagram').length,
       youtube: classifiedItems.filter((i) => i.niche === 'YouTube').length,
-      mundo: classifiedItems.filter((i) => i.country !== 'BR').length,
-      brasil: classifiedItems.filter((i) => i.country === 'BR').length,
+      mundo: classifiedItems.filter((i) => i.country.toUpperCase() !== 'BR').length,
+      brasil: classifiedItems.filter((i) => i.country.toUpperCase() === 'BR').length,
     };
   }, [classifiedItems]);
 
   const filteredItems = useMemo(() => {
     const query = search.trim().toLowerCase();
-    return classifiedItems.filter((item) => {
+    const matches = classifiedItems.filter((item) => {
+      const code = item.country.toUpperCase();
       if (filter === 'instagram' && item.niche !== 'Instagram') return false;
       if (filter === 'youtube' && item.niche !== 'YouTube') return false;
-      if (filter === 'mundo' && item.country === 'BR') return false;
-      if (filter === 'brasil' && item.country !== 'BR') return false;
+      if (filter === 'mundo' && code === 'BR') return false;
+      if (filter === 'brasil' && code !== 'BR') return false;
 
       if (!query) return true;
       const country = COUNTRY_META[item.country];
       const haystack = [
         item.term,
         country.name,
-        item.country,
+        code,
         item.niche,
         ...item.news.map((n) => `${n.title} ${n.source}`),
       ]
@@ -110,6 +113,7 @@ export function TrendsRadar() {
         .toLowerCase();
       return haystack.includes(query);
     });
+    return sortClassifiedTrends(matches);
   }, [classifiedItems, filter, search]);
 
   async function handleCopyIdea(item: ClassifiedTrendItem) {
@@ -264,7 +268,7 @@ export function TrendsRadar() {
 
       {/* Cards grid */}
       {!loading && filteredItems.length > 0 && (
-        <div className="grid grid-cols-1 md:grid-cols-2 gap-4">
+        <div key={filter} className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {filteredItems.map((item) => {
             const country = COUNTRY_META[item.country];
             const copied = copiedId === item.id;

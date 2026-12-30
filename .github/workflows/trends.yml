@@ -7,6 +7,7 @@ on:
 
 permissions:
   contents: write
+  actions: write
 
 concurrency:
   group: trends-json-update
@@ -28,6 +29,8 @@ jobs:
         run: node scripts/fetch-trends.mjs
 
       - name: Commitar trends.json apenas se mudou
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |
           if [ -z "$(git status --porcelain public/trends.json)" ]; then
             echo "Sem alterações em public/trends.json."
@@ -38,3 +41,4 @@ jobs:
           git add public/trends.json
           git commit -m "chore: atualizar trends.json"
           git push
+          gh workflow run pages.yml --ref main

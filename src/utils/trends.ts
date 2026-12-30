@@ -152,6 +152,10 @@ const YOUTUBE_KEYWORDS_RAW = [
   'agujero negro',
   'descubrimiento',
   'cientifico',
+  'avion',
+  'vuelo',
+  'luna',
+  'cohete',
 ];
 
 function uniqueNormalized(list: string[]): string[] {
@@ -167,35 +171,66 @@ function findMatches(normalizedHaystack: string, keywords: string[]): string[] {
   return keywords.filter((kw) => padded.includes(` ${kw} `));
 }
 
+export function buildTrendItemKey(item: Pick<RawTrendItem, 'country' | 'term' | 'publishedAt'>): string {
+  const country = String(item.country || '').trim().toUpperCase();
+  const term = normalizeText(item.term || '');
+  const date = String(item.publishedAt || 'sem-data').trim();
+  return `${country}__${term}__${date}`;
+}
+
+export function dedupeRawTrends(items: RawTrendItem[]): RawTrendItem[] {
+  const seen = new Map<string, RawTrendItem>();
+  for (const item of items) {
+    const normalizedItem: RawTrendItem = {
+      ...item,
+      country: String(item.country || '').trim().toUpperCase() as TrendCountryCode,
+    };
+    const key = buildTrendItemKey(normalizedItem);
+    const prev = seen.get(key);
+    if (!prev || normalizedItem.trafficValue > prev.trafficValue || normalizedItem.news.length > prev.news.length) {
+      seen.set(key, normalizedItem);
+    }
+  }
+  return Array.from(seen.values());
+}
+
 export function classifyTrendItem(item: RawTrendItem, maxTrafficValue: number): ClassifiedTrendItem {
+  const country = String(item.country || '').trim().toUpperCase() as TrendCountryCode;
   const normTerm = normalizeText(item.term);
   const normNews = normalizeText(item.news.map((n) => n.title).join(' '));
-  const combined = `${normTerm} ${normNews}`.trim();
 
-  const igMatches = findMatches(combined, INSTAGRAM_KEYWORDS);
-  const ytMatches = findMatches(combined, YOUTUBE_KEYWORDS);
+  const igTermMatches = findMatches(normTerm, INSTAGRAM_KEYWORDS);
+  const igNewsMatches = findMatches(normNews, INSTAGRAM_KEYWORDS);
+  const igDistinct = Array.from(new Set([...igTermMatches, ...igNewsMatches]));
+  const igQualified = igTermMatches.length >= 1 || igNewsMatches.length >= 2;
+
+  const ytTermMatches = findMatches(normTerm, YOUTUBE_KEYWORDS);
+  const ytNewsMatches = findMatches(normNews, YOUTUBE_KEYWORDS);
+  const ytDistinct = Array.from(new Set([...ytTermMatches, ...ytNewsMatches]));
+  const ytQualified = ytTermMatches.length >= 1 || ytNewsMatches.length >= 2;
 
   let niche: TrendNiche = 'Fora do nicho';
   let matchedKeywords: string[] = [];
 
-  if (igMatches.length > 0 || ytMatches.length > 0) {
-    if (igMatches.length > ytMatches.length) {
+  if (igQualified && !ytQualified) {
+    niche = 'Instagram';
+    matchedKeywords = igDistinct;
+  } else if (ytQualified && !igQualified) {
+    niche = 'YouTube';
+    matchedKeywords = ytDistinct;
+  } else if (igQualified && ytQualified) {
+    if (igDistinct.length > ytDistinct.length) {
       niche = 'Instagram';
-      matchedKeywords = igMatches;
-    } else if (ytMatches.length > igMatches.length) {
+      matchedKeywords = igDistinct;
+    } else if (ytDistinct.length > igDistinct.length) {
       niche = 'YouTube';
-      matchedKeywords = ytMatches;
+      matchedKeywords = ytDistinct;
+    } else if (ytTermMatches.length > igTermMatches.length) {
+      niche = 'YouTube';
+      matchedKeywords = ytDistinct;
     } else {
-      // Tie-break: prefer niche matching directly in the trend term itself
-      const igTermHits = findMatches(normTerm, INSTAGRAM_KEYWORDS).length;
-      const ytTermHits = findMatches(normTerm, YOUTUBE_KEYWORDS).length;
-      if (ytTermHits > igTermHits) {
-        niche = 'YouTube';
-        matchedKeywords = ytMatches;
-      } else {
-        niche = 'Instagram';
-        matchedKeywords = igMatches;
-      }
+      niche = 'Instagram';
+      matchedKeywords = igDistinct;
     }
   }
 
@@ -222,7 +257,8 @@ export function classifyTrendItem(item: RawTrendItem, maxTrafficValue: number): 
 
   return {
     ...item,
-    id: `${item.country}_${normalizeText(item.term)}_${item.publishedAt}`,
+    country,
+    id: buildTrendItemKey({ country, term: item.term, publishedAt: item.publishedAt }),
     niche,
     matchedKeywords,
     score,
@@ -234,11 +270,12 @@ export function classifyTrendItem(item: RawTrendItem, maxTrafficValue: number): 
 
 export function sortClassifiedTrends(items: ClassifiedTrendItem[]): ClassifiedTrendItem[] {
   return [...items].sort((a, b) => {
-    const aInNiche = a.niche !== 'Fora do nicho' ? 1 : 0;
-    const bInNiche = b.niche !== 'Fora do nicho' ? 1 : 0;
+    const aInNiche = a.niche === 'Instagram' || a.niche === 'YouTube' ? 1 : 0;
+    const bInNiche = b.niche === 'Instagram' || b.niche === 'YouTube' ? 1 : 0;
     if (aInNiche !== bInNiche) return bInNiche - aInNiche;
     if (b.score !== a.score) return b.score - a.score;
-    return b.trafficValue - a.trafficValue;
+    if (b.trafficValue !== a.trafficValue) return b.trafficValue - a.trafficValue;
+    return a.term.localeCompare(b.term, 'pt-BR');
   });
 }
 
