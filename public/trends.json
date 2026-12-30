@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-30T02:59:55.324Z",
+  "updatedAt": "2026-12-30T03:07:14.511Z",
   "source": "Google Trends",
   "countries": [
     "BR",
@@ -13,10 +13,35 @@
   ],
   "items": [
     {
+      "term": "cooper flagg",
+      "country": "BR",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2026-12-30T02:50:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS3hhMVkTK2NhjxavDZXGzo_vy5E1UagV1HbAorDUQVAP6Y4o1PCDH_US9FduE",
+      "news": [
+        {
+          "title": "Kia MVP Ladder: Cooper Flagg reaches Top 5 for first time",
+          "source": "NBA.com",
+          "url": "https://www.nba.com/news/kia-mvp-ladder-dec-24-2026"
+        },
+        {
+          "title": "Carmelo Anthony honestly breaks down Cooper Flagg’s impact on Mavericks outside of scoring",
+          "source": "ClutchPoints",
+          "url": "https://clutchpoints.com/nba/dallas-mavericks/mavericks-news-carmelo-anthony-breaks-down-cooper-flagg-impact-outside-scoring"
+        },
+        {
+          "title": "The Victor Wembanyama and Cooper Flagg Era Has Arrived",
+          "source": "LWOSports",
+          "url": "https://lwosports.com/the-victor-wembanyama-cooper-flagg-era-has-arrived/"
+        }
+      ]
+    },
+    {
       "term": "lakers x rockets",
       "country": "BR",
-      "traffic": "500+",
-      "trafficValue": 500,
+      "traffic": "1000+",
+      "trafficValue": 1000,
       "publishedAt": "2026-12-30T02:30:00.000Z",
       "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT0FI4BkjflHsgjDp61k740eloSBi30lO_Y0AduRoMbUIJr99fErWh_ba4Vo20",
       "news": [
@@ -40,8 +65,8 @@
     {
       "term": "trail blazers x nets",
       "country": "BR",
-      "traffic": "200+",
-      "trafficValue": 200,
+      "traffic": "500+",
+      "trafficValue": 500,
       "publishedAt": "2026-12-30T02:30:00.000Z",
       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQeRpJKeBgG6Qwsk_ri4cYdqxAW6s1VpvKknOLPYL-uGY-jP_qeQyXr49HLoBA",
       "news": [
@@ -59,6 +84,31 @@
           "title": "Brooklyn Nets vs. Portland Trail Blazers Prediction: Trey Murphy III Prop and Over/Under Odds",
           "source": "Elite Sports NY",
           "url": "https://elitesportsny.com/2026/12/29/brooklyn-nets-vs-portland-trail-blazers-prediction-trey-murphy-iii-prop-and-over-under-odds/"
+        }
+      ]
+    },
+    {
+      "term": "indiana pacers",
+      "country": "BR",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2026-12-30T02:30:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTYcloTaOIdWYyEVsoexLtRfK2J4Cs7okyrvAPbl6YV-EyIVqgKrdRIk3SnSIE",
+      "news": [
+        {
+          "title": "Pacers Face Clippers With Home Court Advantage in Indianapolis",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/pacers-face-clippers-indianapolis"
+        },
+        {
+          "title": "Is Anthony Richardson Worth a $40 Million Contract?",
+          "source": "93.5 / 107.5 The Fan",
+          "url": "https://1075thefan.com/739546/is-anthony-richardson-worth-a-40-million-contract/"
+        },
+        {
+          "title": "Los Angeles Clippers at Indiana Pacers - NBA Game Summary - Dec 29, 2026",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/sports/nba/event/2026/3018613/boxscore/?itm_source=oembed&itm_medium=sports&itm_campaign=scoreboard&site=USAT&itm_content=NBA&tile=6"
         }
       ]
     },
@@ -113,31 +163,6 @@
       ]
     },
     {
-      "term": "o globo",
-      "country": "BR",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "2026-12-30T02:10:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO2K8qjRzIlLI9roGyk_PwZtWL9bbYpbS1GsJULWwJCn_JX1te_QXmmzb1KYM",
-      "news": [
-        {
-          "title": "Lula define petista Jorge Viana no Meio Ambiente, e PC do B ficará com Empreendedorismo",
-          "source": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-define-petista-jorge-viana-no-meio-ambiente-e-pc-do-b-ficara-com-empreendedorismo.shtml"
-        },
-        {
-          "title": "Aumento dos alertas de desmatamento exige pessoa firme no comando do Ministério do Meio Ambiente",
-          "source": "O GLOBO",
-          "url": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/aumento-dos-alertas-de-desmatamento-exige-pessoa-firme-no-comando-do-ministerio-do-meio-ambiente.ghtml"
-        },
-        {
-          "title": "Pedro Campos demonstra confiança na condução de Lula para definir novos ministros",
-          "source": "Folha PE",
-          "url": "https://www.folhape.com.br/politica/pedro-campos-lula-novos-plantaos/531913/"
-        }
-      ]
-    },
-    {
       "term": "kings x 76ers",
       "country": "BR",
       "traffic": "500+",
@@ -159,6 +184,31 @@
           "title": "Onde assistir Kings x 76ers: horário (29/12)",
           "source": "Hoop78",
           "url": "https://www.hoop78.com/artigos/kings_x_sixers_hoje_horario_onde_assistir_e_escalacoes"
+        }
+      ]
+    },
+    {
+      "term": "o globo",
+      "country": "BR",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "2026-12-30T02:10:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO2K8qjRzIlLI9roGyk_PwZtWL9bbYpbS1GsJULWwJCn_JX1te_QXmmzb1KYM",
+      "news": [
+        {
+          "title": "Lula define petista Jorge Viana no Meio Ambiente, e PC do B ficará com Empreendedorismo",
+          "source": "Folha de S.Paulo",
+          "url": "https://www1.folha.uol.com.br/poder/2026/12/lula-define-petista-jorge-viana-no-meio-ambiente-e-pc-do-b-ficara-com-empreendedorismo.shtml"
+        },
+        {
+          "title": "Aumento dos alertas de desmatamento exige pessoa firme no comando do Ministério do Meio Ambiente",
+          "source": "O GLOBO",
+          "url": "https://oglobo.globo.com/blogs/miriam-leitao/post/2026/12/aumento-dos-alertas-de-desmatamento-exige-pessoa-firme-no-comando-do-ministerio-do-meio-ambiente.ghtml"
+        },
+        {
+          "title": "Pedro Campos demonstra confiança na condução de Lula para definir novos ministros",
+          "source": "Folha PE",
+          "url": "https://www.folhape.com.br/politica/pedro-campos-lula-novos-plantaos/531913/"
         }
       ]
     },
@@ -201,89 +251,114 @@
           "url": "https://news.bet365.com/en-us/article/bulls-vs-hawks-player-props-how-to-watch-start-time/2026122813045687657"
         },
         {
-          "title": "NBA: Chicago Bulls at Atlanta Hawks",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/nba-chicago-bulls-at-atlanta-hawks/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODA4MzY"
+          "title": "Nic Claxton Upgraded to Probable on Tuesday - NBA News | Fantasy Basketball",
+          "source": "RotoBaller",
+          "url": "https://www.rotoballer.com/player-news/nic-claxton-upgraded-to-probable-zach-collins-downgraded-to-questionable-with-illness-vs/2033728"
         },
         {
-          "title": "Bulls Notebook: Nic Claxton Upgraded to Probable, Zach Collins Questionable With Illness",
-          "source": "On Tap Sports Net",
-          "url": "https://ontapsportsnet.com/nba/chicago-bulls/bulls-notebook-december-29-2026/"
+          "title": "Atlanta Hawks, Chicago Bulls meet for conference showdown | Watch on ANF",
+          "source": "Atlanta News First",
+          "url": "https://www.atlantanewsfirst.com/2026/12/29/atlanta-hawks-chicago-bulls-meet-conference-showdown-watch-anf/"
         }
       ]
     },
     {
-      "term": "bráulio borges",
-      "country": "BR",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2026-12-30T02:00:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRrnGJb7Nl5u84ciQbFOPWZRtA0icpr6v6CkWs1x67hsGLFW8jWxaL5wJFLeXg",
-      "news": [
-        {
-          "title": "Bráulio Borges desiste de compor equipe de Trabuco na Fazenda",
-          "source": "O GLOBO",
-          "url": "https://oglobo.globo.com/economia/noticia/2026/12/29/braulio-borges-desiste-de-compor-equipe-de-trabuco-na-fazenda.ghtml"
-        },
-        {
-          "title": "Ajustes fiscais ou gastos como solução? Como se divide a equipe de Trabuco",
-          "source": "BBC",
-          "url": "https://www.bbc.com/portuguese/articles/cmzee3306ryyo"
-        },
-        {
-          "title": "Fazenda: Bráulio Borges declinou do convite por questões pessoais e da dinâmica acadêmica",
-          "source": "UOL Economia",
-          "url": "https://economia.uol.com.br/noticias/estadao-conteudo/2026/12/29/fazenda-braulio-borges-declinou-do-convite-por-questoes-pessoais-e-da-dinamica-academica.htm"
-        }
-      ]
-    },
-    {
-      "term": "globo.com",
-      "country": "BR",
+      "term": "julianne moore",
+      "country": "US",
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "2026-12-30T01:50:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTMw-qbzQAmQN95e-Mq8eVhAcqXCiXh1KBaH4T1czxCMGMVXPNsyBDbTFB8po0",
+      "publishedAt": "2026-12-30T02:50:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRpsCjLfs_eFXQk1H8tkfTD14DdsDSfKr2ZmHLU0KUlJuQfPvBFKhNrIoXKmTo",
       "news": [
         {
-          "title": "Goiás encerra negociação com o Vasco por Lucas Rodrigues",
-          "source": "O GLOBO",
-          "url": "https://oglobo.globo.com/esportes/noticia/2026/12/29/goias-encerra-negociacao-com-o-vasco-por-lucas-rodrigues.ghtml"
+          "title": "Julianne Moore Shares Rare Photos with Her Kids as She Recaps Her Family’s Christmas Celebrations",
+          "source": "People.com",
+          "url": "https://people.com/julianne-moore-shares-family-photos-christmas-2026-12428019"
         },
         {
-          "title": "Goiás encerra negociação com o Vasco por joia da Seleção sub-20 e explica decisão",
-          "source": "ESPN Brasil",
-          "url": "https://www.espn.com.br/futebol/vasco/artigo/_/id/17686105/goias-encerra-negociacao-com-vasco-por-lucas-rodrigues-explica-decisao-garantias-de-pagamento-nao-atenderam-as-condicoes"
+          "title": "Julianne Moore Shares Festive Family Photos Alongside Her Lookalike Kids Caleb, 29, and Liv, 24",
+          "source": "InStyle",
+          "url": "https://www.instyle.com/julianne-moore-festive-family-photos-kids-caleb-liv-12428555"
         },
         {
-          "title": "Mercado da Bola: Vasco não dá garantias, e Goiás pode vender promessa ao Red Bull Bragantino",
-          "source": "UOL",
-          "url": "https://www.uol.com.br/esporte/colunas/mercado-da-bola/2026/12/29/vasco-nao-da-garantias-e-goias-pode-vender-promessa-ao-red-bull-bragantino.htm"
+          "title": "Julianne Moore shares the one thing she won’t do again for a film role",
+          "source": "The Independent",
+          "url": "https://www.the-independent.com/arts-entertainment/films/news/julianne-moore-diet-debut-safe-b3107774.html"
         }
       ]
     },
     {
-      "term": "cooper flagg stats",
+      "term": "baby pygmy hippo richmond zoo",
       "country": "US",
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "2026-12-30T02:40:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS_OyF7gyshaA66o9W-CN5QeUyGmjQJVU9WsFcfGei24doJdVXJtIeyaNqF_DY",
+      "publishedAt": "2026-12-30T02:50:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT8eRkdYvDl6WDlTiZyv4hg4hIfwjIKwyl43WfhsqklbTCbKreaB-9sjWa_zbo",
       "news": [
         {
-          "title": "Heat Coach Names One Of Cooper Flagg's Greatest Assets",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://www.newsbreak.com/dallas-sports-journal-325793972/5097956022551-heat-coach-names-one-of-cooper-flagg-s-greatest-assets"
+          "title": "New baby pygmy hippo makes public debut at Metro Richmond Zoo",
+          "source": "ABC News - Breaking News, Latest News and Videos",
+          "url": "https://abcnews.com/GMA/Living/new-baby-pygmy-hippo-makes-public-debut-metro/story?id=139244455"
         },
         {
-          "title": "Mavericks' Cooper Flagg Earns Carmelo Anthony Nod For Confidence",
-          "source": "Yardbarker",
-          "url": "https://www.yardbarker.com/nba/articles/mavericks_cooper_flagg_earns_carmelo_anthony_nod_for_confidence/s1_17810_44776094"
+          "title": "Virginia zoo welcomes birth of baby pygmy hippo",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/us-news/2026/dec/28/virginia-zoo-welcomes-birth-of-baby-pygmy-hippo"
         },
         {
-          "title": "Spoelstra Calls Cooper Flagg ‘One Of The Names’ For Team USA",
-          "source": "Dallas Hoops Journal",
-          "url": "https://dallassportsjournal.com/erik-spoelstra-cooper-flagg-team-usa-basketball/"
+          "title": "This baby hippo can't be 'Poppy's little brother' forever. Help name him",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/pets-animals/wildlife/2026/12/29/baby-hippo-name-poppy-richmond-zoo/93411556007/"
+        }
+      ]
+    },
+    {
+      "term": "noah wyle",
+      "country": "US",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2026-12-30T02:50:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRGThTsKA4dyUuS7EmLhIWFnKYrBtIIu8bz1WQvSqMfrVzcUCdNlgdHCU8hDj0",
+      "news": [
+        {
+          "title": "When does The Pitt season 3 premiere? All about the HBO Max drama’s latest trailer and Dr. Robby’s return",
+          "source": "Entertainment Weekly",
+          "url": "https://ew.com/the-pitt-season-3-release-date-trailer-cast-12424646"
+        },
+        {
+          "title": "The real Pittsburgh doctors behind 'The Pitt' and how they bring the show to life",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/news/state/pennsylvania/pittsburgh/2026/12/28/the-pitt-season-3-comes-out-next-week-ahn-doctors-weigh-in/93399805007/"
+        },
+        {
+          "title": "▶️ The Pitt - Trailer - Season 3",
+          "source": "IMDb",
+          "url": "https://www.imdb.com/video/vi3543255577/"
+        }
+      ]
+    },
+    {
+      "term": "76ers - kings",
+      "country": "US",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2026-12-30T02:50:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSCHqy-yjjAsKvKKoeclMFzEAzs0-ADYxISOynDluxX9qIBv_qDIbNz4ZCo3Zk",
+      "news": [
+        {
+          "title": "Sixers well positioned to extend winning streak against league-worst Kings",
+          "source": "Liberty Ballers",
+          "url": "https://www.libertyballers.com/76ers-game-previews/104568/league-worst-sacramento-kings-prime-opportunity-philadelphia-76ers-sixers-extend-nba-winning-streak"
+        },
+        {
+          "title": "76ers at Kings odds, picks and predictions",
+          "source": "Sportsbook Wire",
+          "url": "https://sportsbookwire.usatoday.com/story/sports/nba/2026/12/29/76ers-at-kings-odds-picks-and-predictions/93413981007/"
+        },
+        {
+          "title": "Kings vs. 76ers Preview: Is there a process?",
+          "source": "The Kings Herald",
+          "url": "https://kingsherald.com/articles/kings-vs-76ers-preview-is-there-a-process/"
         }
       ]
     },
@@ -343,12 +418,12 @@
       "traffic": "20000+",
       "trafficValue": 20000,
       "publishedAt": "2026-12-30T02:30:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ8g6oxp2dapge3O2sVk3jmRz8n7R8bGQRbjs_4P1FKVYDg-8-nr1hOqjZzJPI",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSzenDua_8bOuSBNKWa52FFrh40XntxSva6e88UxQuM5BhFrQh_vS9lL-XZxhc",
       "news": [
         {
-          "title": "Walker Kessler gets real on Rockets challenge while expressing confidence in Lakers",
+          "title": "Luka Doncic gets great news for Lakers-Rockets matchup",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/articles/walker-kessler-gets-real-rockets-013635249.html"
+          "url": "https://sports.yahoo.com/nba/articles/luka-doncic-gets-great-news-023240513.html"
         },
         {
           "title": "Luka Dončić (quad) will be available against HOU",
@@ -363,60 +438,35 @@
       ]
     },
     {
-      "term": "bulls game",
-      "country": "US",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "2026-12-30T02:30:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS5qR-UBwvYyjgTujXVfJ5R_CK50Kqn84NFPeqyTyYXYlD_ty94CuiiKARUgzo",
-      "news": [
-        {
-          "title": "76ers 119-117 Clippers (Dec 27, 2026) Final Score",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/game/_/gameId/401910205/76ers-clippers"
-        },
-        {
-          "title": "Thunder 119-102 Rockets (Dec 27, 2026) Final Score",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/game/_/gameId/401910195/thunder-rockets"
-        },
-        {
-          "title": "Magic 113-92 Bucks (Dec 27, 2026) Final Score",
-          "source": "ESPN",
-          "url": "https://www.espn.com/nba/game/_/gameId/401910199/bucks-magic"
-        }
-      ]
-    },
-    {
       "term": "jon bernthal",
       "country": "US",
       "traffic": "500+",
       "trafficValue": 500,
       "publishedAt": "2026-12-30T02:30:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTvgaA3vD_yHued0roRxausd2HatUne8BW3apKIy1yndbwa-QZfKCatzhIAzbA",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQiueWoJrand0Rcvqphod6Qflw8y6iBYwprq-Ybv0e7USuTl7H-dOoKd5c6pxE",
       "news": [
+        {
+          "title": "Jon Bernthal & Florence Pugh’s 145-Minute Action Sequel Is Crowned One of the Year’s Biggest Films",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/entertainment/movies/articles/jon-bernthal-florence-pugh-145-140021644.html"
+        },
         {
           "title": "Jon Bernthal's Near-Perfect Action Epic Is Officially One of the Biggest Movies of the Year",
           "source": "IMDb",
           "url": "https://www.imdb.com/news/ni66168998/?ref_=nm_nwr_2"
         },
         {
-          "title": "Jon Bernthal & Florence Pugh's 145-Minute Action Sequel Is Crowned One of the Year's Biggest Films",
-          "source": "MovieWeb",
-          "url": "https://movieweb.com/spider-man-brand-new-day-imdb-most-popular-2026/"
-        },
-        {
-          "title": "Why No One Will Admit This Is Their Favorite 2026 Movie",
-          "source": "The Daily Beast",
-          "url": "https://www.thedailybeast.com/obsessed/why-no-one-will-admit-the-odyssey-is-their-favorite-2026-movie"
+          "title": "Spider-Man: Brand New Day Becomes Highest-Grossing US Film Ever",
+          "source": "The Movie Blog",
+          "url": "https://www.themovieblog.com/2026/12/spider-man-brand-new-day-highest-grossing-film/"
         }
       ]
     },
     {
       "term": "charles david costanza",
       "country": "US",
-      "traffic": "1000+",
-      "trafficValue": 1000,
+      "traffic": "2000+",
+      "trafficValue": 2000,
       "publishedAt": "2026-12-30T02:20:00.000Z",
       "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRNCo04y0GrKsYfBFGnS_6p-Wj9vAPhFWS9u_mTrQkRLf8NTG9j0RWCSJPK5Ho",
       "news": [
@@ -459,56 +509,6 @@
           "title": "Former Raiders CB Signs Contract With Ravens",
           "source": "Yahoo Sports",
           "url": "https://sports.yahoo.com/nfl/articles/former-raiders-cb-signs-contract-040614161.html"
-        }
-      ]
-    },
-    {
-      "term": "lidom",
-      "country": "US",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "2026-12-30T02:20:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyZxOep_zdozxxfBDSU4DJ1Mb__Qpd6NaDgKsakZHphbJoxV40I4KeRV3ImV0",
-      "news": [
-        {
-          "title": "Erik González repite como Caballero del Año de Lidom",
-          "source": "Listín Diario",
-          "url": "https://listindiario.com/el-deporte/beisbol/20261229/erik-gonzalez-repite-caballero-ano-lidom_935451.html"
-        },
-        {
-          "title": "Erik González hace historia al repetir como Caballero del Año en la LIDOM",
-          "source": "El Seis - Canal 6",
-          "url": "https://elseis.do/noticias/erik-gonzalez-hace-historia-al-repetir-como-caballero-del-ano-en-la-lidom"
-        },
-        {
-          "title": "Erik González hace historia al repetir como Caballero del Año de la Lidom",
-          "source": "Diario Libre",
-          "url": "https://www.diariolibre.com/deportes/beisbol/2026/12/29/lidom-erik-gonzalez-hace-historia-al-repetir-como-caballero-del-ano/3761700"
-        }
-      ]
-    },
-    {
-      "term": "cooper flagg age",
-      "country": "US",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2026-12-30T02:20:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCXu_GsBSXykbKiaVitlD9G5w4agTtiUhTi5RLmSUADYktI-Mk1OM3E4MPLdE",
-      "news": [
-        {
-          "title": "Cooper Flagg becomes youngest player in NBA history with at least 40 points, 15 assists in a game to lead Mavericks past Suns",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nba/breaking-news/article/cooper-flagg-becomes-youngest-player-in-nba-history-with-at-least-40-points-15-assists-in-a-game-to-lead-mavericks-past-suns-041344266.html"
-        },
-        {
-          "title": "Cooper Flagg's Minutes Addressed by Dusty May as Mavs Star Makes NBA History and Breaks Records",
-          "source": "Bleacher Report",
-          "url": "https://bleacherreport.com/articles/25549465-cooper-flaggs-minutes-addressed-dusty-may-mavs-star-makes-nba-history-and-breaks-records"
-        },
-        {
-          "title": "Final Five: Breaking down the Mavericks’ clutch 117-109 win over the Phoenix Suns",
-          "source": "Mavs Moneyball",
-          "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/64978/mavericks-clutch-117-109-win-over-suns-cooper-flagg-history-caleb-martin"
         }
       ]
     },
@@ -643,22 +643,22 @@
       "traffic": "200+",
       "trafficValue": 200,
       "publishedAt": "2026-12-29T23:40:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRMVmaivRk9CLPx7w1FaKW6ZkUlVisCPor5b9roZKJqxHKkEHAJPYvGjfjJOdk",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQoDiOC1yjkQk-yaoTvbSFS2W34_58MqkuNNV0XunrPkq-Vx3MQUC9YzeoNSWk",
       "news": [
         {
-          "title": "Prevén endurecer uso de pirotecnia",
-          "source": "Reforma",
-          "url": "https://www.reforma.com/preven-endurecer-uso-de-pirotecnia/ar3340030"
+          "title": "Llaman a prevenir el uso de pirotecnia para evitar accidentes",
+          "source": "El Informador",
+          "url": "https://www.informador.mx/mexico/llaman-a-prevenir-el-uso-de-pirotecnia-para-evitar-accidentes-20261229-0091.html"
         },
         {
-          "title": "EN ENERO SE TENDRÁ YA EN ESTA CIUDAD UN PROTOCOLO INTERINSTITUCIONAL CONTRA USO DE PIROTECNIA, ANUNCIA CLARA BRUGADA, Y ADVIERTE: “VAMOS A APLICAR LA LEY” PARA EVITAR RIESGOS",
-          "source": "Certeza Diario",
-          "url": "https://certezadiario.com/en-enero-se-tendra-ya-en-esta-ciudad-un-protocolo-interinstitucional-contra-uso-de-pirotecnia-anuncia-clara-brugada-y-advierte-vamos-a-aplicar-la-ley-para-evitar-riesgos/"
+          "title": "Pirotecnia: Los Riesgos de los Cohetes Más Allá de Quemaduras e Incendios",
+          "source": "N+",
+          "url": "https://www.nmas.com.mx/sociedad/foro-tv-video-pirotecnia-los-riesgos-de-los-cohetes-mas-alla-de-quemaduras-e-incendios/"
         },
         {
-          "title": "Clara Brugada pide celebrar el año nuevo sin pirotecnia en CdMx",
-          "source": "Milenio",
-          "url": "https://www.milenio.com/videos/politica/clara-brugada-pide-celebrar-ano-pirotecnia"
+          "title": "Pese a prohibición persiste venta ilegal de pirotecnia en Colima",
+          "source": "Meganoticias.mx",
+          "url": "https://www.meganoticias.mx/colima/noticia/pese-a-prohibici%C3%B3n-persiste-venta-ilegal-de-pirotecnia-en-colima/801830"
         }
       ]
     },
@@ -738,27 +738,27 @@
       ]
     },
     {
-      "term": "clube desportivo santa clara",
+      "term": "taça da liga",
       "country": "PT",
-      "traffic": "200+",
-      "trafficValue": 200,
+      "traffic": "500+",
+      "trafficValue": 500,
       "publishedAt": "2026-12-29T22:50:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ4N7EEAHcg3VKNftvFmgL7CSZOI-indcZNj34ggV7nl_miJCKaYfw93v8IrrE",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoFP-viYYzRumcmjsQ6mWRZlAWYXdRtN5foaolHpvGK5KpKkeiixCxcffQu3g",
       "news": [
         {
-          "title": "Simão Mousinho distinguido com Prémio Fair Play",
-          "source": "Açoriano Oriental",
-          "url": "https://www.acorianooriental.pt/noticia/simao-mousinho-distinguido-com-premio-fair-play-383245"
-        },
-        {
-          "title": "Baixa de peso no Sporting para a receção ao Santa Clara",
+          "title": "Foi uma questão de horas: sócios do FC Porto esgotam bilhetes para o clássico",
           "source": "A Bola",
-          "url": "https://www.abola.pt/noticias/baixa-de-peso-no-sporting-para-a-rececao-ao-santa-clara-2026122921112762533"
+          "url": "https://www.abola.pt/noticias/foi-uma-questao-de-horas-socios-do-fc-porto-esgotam-bilhetes-para-o-classico-2026122916575618295"
         },
         {
-          "title": "Atenção, Sporting: Suárez vê amarelo e falha receção ao Santa Clara",
+          "title": "Taça da Liga: FC Porto anuncia bilhetes esgotados para o Benfica",
           "source": "CNN Portugal",
-          "url": "https://cnnportugal.iol.pt/liga/luis-suarez/atencao-sporting-suarez-ve-amarelo-e-falha-rececao-ao-santa-clara"
+          "url": "https://cnnportugal.iol.pt/fc-porto/taca-da-liga/taca-da-liga-fc-porto-anuncia-bilhetes-esgotados-na-propria-plataforma"
+        },
+        {
+          "title": "Jorge Jesus será homenageado na final four da Allianz Cup em Leiria",
+          "source": "Record",
+          "url": "https://www.record.pt/futebol/futebol-nacional/allianz-cup/detalhe/jorge-jesus-sera-homenageado-na-final-four-da-allianz-cup-em-leiria?ref=Autores_Ultimas"
         }
       ]
     },
@@ -776,14 +776,14 @@
           "url": "https://www.nbcsports.com/fantasy/basketball/news/dynasty-basketball-stock-watch-baba-miller-rises-michael-porter-jr-falls"
         },
         {
-          "title": "Baba Miller Gains Dynasty Value as Michael Porter Jr. Struggles",
-          "source": "Limapagi",
-          "url": "https://www.limapagi.id/en/baba-miller-dynasty-stock-risers"
-        },
-        {
           "title": "Jusuf Nurkic (foot) ruled out Wednesday",
           "source": "FantasyPros",
           "url": "https://www.fantasypros.com/nba/news/630130/jusuf-nurkic-foot-ruled-out-wednesday.php"
+        },
+        {
+          "title": "Al Horford (back) off injury report Wednesday",
+          "source": "FantasyPros",
+          "url": "https://www.fantasypros.com/nba/news/630126/al-horford-back-off-injury-report-wednesday.php"
         }
       ]
     },
@@ -793,22 +793,22 @@
       "traffic": "200+",
       "trafficValue": 200,
       "publishedAt": "2026-12-30T01:40:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS6cc6PAVOBxJQpkWMu0BYsCZQF8tsXdZsebdJjP4R_FTSFMFC_8uCG-ukmGvQ",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR2SHw-bIwX8dRrwWuAZyj5V1D3H8AiidK7Wq6VGzSPjptxT2cFBRW6lgDhkhM",
       "news": [
         {
-          "title": "NBA: Miami Heat at Dallas Mavericks",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/nba-miami-heat-at-dallas-mavericks/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODA5NzA"
+          "title": "【NBA HIGHLIGHTS】++ Dallas vs Miami: Top Plays and Big Moments",
+          "source": "Steady",
+          "url": "https://steady.page/en/live-sports-tv/posts/33bb9f36-73b0-4a38-a561-d25f4a6ef36b"
+        },
+        {
+          "title": "$70 Polymarket Promo Code “CUSE” for Heat-Mavericks expires tomorrow",
+          "source": "Syracuse.com",
+          "url": "https://www.syracuse.com/prediction-markets/2026/12/70-polymarket-promo-code-cuse-for-heat-mavericks-expires-tomorrow.html"
         },
         {
           "title": "Fanatics Sportsbook promo code FOXNEWS unlocks $1000 FanCash bonus for Lakers vs Rockets",
           "source": "Fox News",
           "url": "https://www.foxnews.com/outkick-betting/fanatics-sportsbook-promo-code-foxnews-unlocks-1000-fancash-bonus-lakers-vs-rockets"
-        },
-        {
-          "title": "MMBets Game of the Week: Can Dallas continue their winning ways against desperate Miami Heat?",
-          "source": "Mavs Moneyball",
-          "url": "https://www.mavsmoneyball.com/dallas-mavericks-game-coverage/65024/miami-heat-at-dallas-mavericks-fanduel-sportsbook-betting-preview-picks-predictions-cooper-flagg-giannis-antetokounmpo"
         }
       ]
     },
@@ -831,9 +831,9 @@
           "url": "https://steady.page/en/nba-game/posts/de162d53-f53d-48dd-97dd-c003a53818b4"
         },
         {
-          "title": "It’s time for Basketball: San Antonio Spurs at Memphis Grizzlies",
-          "source": "Pounding The Rock",
-          "url": "https://www.poundingtherock.com/spurs-discussion-threads/112948/its-time-for-basketball-san-antonio-spurs-at-memphis-grizzlies"
+          "title": "NBA: San Antonio Spurs at Memphis Grizzlies",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/nba-san-antonio-spurs-at-memphis-grizzlies/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODE1OTA"
         }
       ]
     },
@@ -901,14 +901,14 @@
           "url": "https://www.marca.com/en/basket/nba/hawks-bulls/2026/12/30/02_0202_20261230_7407_7408-live.html"
         },
         {
-          "title": "Free NBA Pick of the Day (Dec 29): Chicago Bulls vs Atlanta Hawks — Chicago Bulls moneyline",
-          "source": "AccuScore",
-          "url": "https://www.accuscore.com/articles/us-gold-2026-12-29-chi-atl"
-        },
-        {
           "title": "Atlanta Hawks, Chicago Bulls meet for conference showdown | Watch on ANF",
           "source": "Atlanta News First",
           "url": "https://www.atlantanewsfirst.com/2026/12/29/atlanta-hawks-chicago-bulls-meet-conference-showdown-watch-anf/"
+        },
+        {
+          "title": "Bulls' Nic Claxton: Upgraded to probable",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/bulls-nic-claxton-upgraded-to-probable/"
         }
       ]
     },
@@ -943,13 +943,8 @@
       "traffic": "500+",
       "trafficValue": 500,
       "publishedAt": "2026-12-29T23:10:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRoLTnkLSxQlvqf_-H7ZnJQf9xAcIu_3_Nl04nx7yiOma_DJDRg8rPzFHZdJSw",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQaVV08DobcWMYV5PAWwncejpqcNgPRvTtYLUF2JEEkn8Qvl6BdPhWSSQBtHFA",
       "news": [
-        {
-          "title": "Benfica vs Sporting CP: Portuguese Primeira Liga stats & head-to-head",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/cq9vvn4nreldt"
-        },
         {
           "title": "Preview: Benfica vs Sporting Lisbon - prediction, team news, lineups",
           "source": "Sports Mole",
@@ -959,6 +954,11 @@
           "title": "'Game's back' - Viewers in awe as fans light flares to welcome bus for derby",
           "source": "The Sun",
           "url": "https://www.thesun.co.uk/sport/41548624/sporting-benfica-bus-derby-fans-flares-liga-portugal/"
+        },
+        {
+          "title": "Licensable picture: Soccer 2026: SL Benfica 2:1 Sporting CP Liga",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/soccer-2026-sl-benfica-21-sporting-cp-liga/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVpVTUEwMDBYQkxNUUo"
         }
       ]
     },
@@ -1151,9 +1151,9 @@
           "url": "https://abcnews.com/GMA/News/yellowstone-actor-marlin-boots-southerland-dies-80/story?id=139218887"
         },
         {
-          "title": "Marlin “Boots” Southerland’s Cause Of Death Revealed; ‘Yellowstone’ Actor Was 80",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/marlin-southerland-cause-of-death-yellowstone-actor-1237259871/"
+          "title": "'Yellowstone' actor Marlin 'Boots' Southerland cause of death revealed",
+          "source": "USA Today",
+          "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/29/marlin-boots-southerland-cause-of-death-yellowstone/93416508007/"
         },
         {
           "title": "Remembering 4 ‘Yellowstone’ Stars Who Died",
@@ -1176,14 +1176,14 @@
           "url": "https://www.nba.com/news/nba-players-of-the-week-cooper-flagg-brandon-miller-week-10"
         },
         {
-          "title": "Carmelo Anthony honestly breaks down Cooper Flagg’s impact on Mavericks outside of scoring",
-          "source": "ClutchPoints",
-          "url": "https://clutchpoints.com/nba/dallas-mavericks/mavericks-news-carmelo-anthony-breaks-down-cooper-flagg-impact-outside-scoring"
+          "title": "Bill Simmons Tells Mavericks Fans 15 Years Of Flagg Await",
+          "source": "Dallas Hoops Journal",
+          "url": "https://dallassportsjournal.com/bill-simmons-mavericks-fans-15-years-cooper-flagg-doncic-trade/"
         },
         {
-          "title": "Cooper Flagg Joins Tatum, Giannis In ESPN MVP Tier Above Jokić",
-          "source": "Yardbarker",
-          "url": "https://www.yardbarker.com/nba/articles/cooper_flagg_joins_tatum_giannis_in_espn_mvp_tier_above_joki/s1_17810_44773828"
+          "title": "The Victor Wembanyama and Cooper Flagg Era Has Arrived",
+          "source": "LWOSports",
+          "url": "https://lwosports.com/the-victor-wembanyama-cooper-flagg-era-has-arrived/"
         }
       ]
     },
@@ -1243,22 +1243,47 @@
       "traffic": "100+",
       "trafficValue": 100,
       "publishedAt": "2026-12-30T02:10:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT5eXcglGNqcKmdLarkmP_o5iWlShJnl1yglYWDm_sZoiikMFxismjLMPuykkY",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcR_NakKOwJruMtt3ce2dl-S_J2ijulI5YqNxQSONsibIpdp_Ikm42WbQcXSF7w",
       "news": [
+        {
+          "title": "Licensable picture: Oregon quarterback Dante Moore, left, and future offensive coordinator Chip Kelly walk down the tunnel as the Oregon Ducks face",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/oregon-quarterback-dante-moore-left-and-future-offensive-coordinator-chip-kelly-walk-down-the-tunnel-as-the-oregon-ducks-face/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA2ODA3Njc"
+        },
         {
           "title": "Valero Energy Gains National Spotlight as Alamo Bowl Matchup Kicks Off in San Antonio",
           "source": "재경일보",
           "url": "https://news.jkn.co.kr/editions/english/post/1210863"
         },
         {
-          "title": "Oregon vs. Houston Prediction: Can Keisean Henderson Pull Off Another Comeback in the Alamo Bowl?",
-          "source": "Pro Football Network",
-          "url": "https://www.profootballnetwork.com/cfb/oregon-houston-bowl-game-prediction-2026/"
+          "title": "Matayo Uiagalelei breaks Oregon's all-time sack record",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/matayo-uiagalelei-breaks-oregons-time-024359228.html"
+        }
+      ]
+    },
+    {
+      "term": "lakers - rockets",
+      "country": "AR",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2026-12-30T02:50:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ0NqBihoa5Gc4lo949Hl-d0OvZEyoOBLjNGXB_jU7nDg3LbJ8rEH8eA3Jsomo",
+      "news": [
+        {
+          "title": "Los Angeles Lakers vs Houston Rockets: How to watch, Live Stream, TV Channel and Time for 2026-27 NBA regul...",
+          "source": "Bolavip US",
+          "url": "https://bolavip.com/en/nba/los-angeles-lakers-vs-houston-rockets-how-to-watch-live-stream-tv-channel-and-time-for-2026-27-nba-regular-season-game-on-december-29"
         },
         {
-          "title": "Keisean Henderson's early ascent gives UH football a head start on its next era",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/keisean-hendersons-early-ascent-gives-001931606.html"
+          "title": "Luka Dončić (quad) will be available against HOU",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2026-12-29/luka-doncic-quad-will-be-available-against-hou"
+        },
+        {
+          "title": "Luka Doncic participates in shootaround before Houston",
+          "source": "TalkBasket.net",
+          "url": "https://www.talkbasket.net/237029-luka-doncic-participates-in-shootaround-before-houston"
         }
       ]
     },
@@ -1315,8 +1340,8 @@
     {
       "term": "hernán coronel",
       "country": "AR",
-      "traffic": "500+",
-      "trafficValue": 500,
+      "traffic": "1000+",
+      "trafficValue": 1000,
       "publishedAt": "2026-12-30T01:50:00.000Z",
       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQT1fPX9WchYvgYrhoivHXFje5JzUHNrN73urYA4m2BhGmVoZ_wVnWeRVeSWDg",
       "news": [
@@ -1363,6 +1388,31 @@
       ]
     },
     {
+      "term": "sedán",
+      "country": "AR",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2026-12-30T01:50:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5r5wgKwrY2pLwWw7t1f005Ej5dEzJAP05nHJmf6sxCsBrR37D83lovp2-_As",
+      "news": [
+        {
+          "title": "4 Hybrid Sedans More Reliable Than A Toyota Corolla Hybrid",
+          "source": "SlashGear",
+          "url": "https://www.slashgear.com/2353717/hybrid-sedans-more-reliable-than-toyota-corolla/"
+        },
+        {
+          "title": "5 Sedans From the 1990s That Were Quicker Than Some of the Decade's Coolest Sports Cars",
+          "source": "autoevolution",
+          "url": "https://www.autoevolution.com/news/5-sedans-from-the-1990s-that-were-quicker-than-some-of-the-decade-s-coolest-sports-cars-280561.html"
+        },
+        {
+          "title": "Low Maintenance, High Luxury: The Most Reliable Sedan Of The Last 10 Years Is Built Like A Vault",
+          "source": "CarBuzz",
+          "url": "https://carbuzz.com/lexus-es-most-reliable-sedan-over-last-10-years/"
+        }
+      ]
+    },
+    {
       "term": "maru botana",
       "country": "AR",
       "traffic": "200+",
@@ -1388,42 +1438,17 @@
       ]
     },
     {
-      "term": "sedán",
-      "country": "AR",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2026-12-30T01:50:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcS5r5wgKwrY2pLwWw7t1f005Ej5dEzJAP05nHJmf6sxCsBrR37D83lovp2-_As",
-      "news": [
-        {
-          "title": "4 Hybrid Sedans More Reliable Than A Toyota Corolla Hybrid",
-          "source": "SlashGear",
-          "url": "https://www.slashgear.com/2353717/hybrid-sedans-more-reliable-than-toyota-corolla/"
-        },
-        {
-          "title": "5 Sedans From the 1990s That Were Quicker Than Some of the Decade's Coolest Sports Cars",
-          "source": "autoevolution",
-          "url": "https://www.autoevolution.com/news/5-sedans-from-the-1990s-that-were-quicker-than-some-of-the-decade-s-coolest-sports-cars-280561.html"
-        },
-        {
-          "title": "Low Maintenance, High Luxury: The Most Reliable Sedan Of The Last 10 Years Is Built Like A Vault",
-          "source": "CarBuzz",
-          "url": "https://carbuzz.com/lexus-es-most-reliable-sedan-over-last-10-years/"
-        }
-      ]
-    },
-    {
       "term": "german martitegui",
       "country": "AR",
       "traffic": "200+",
       "trafficValue": 200,
       "publishedAt": "2026-12-30T01:40:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTWRpc4Pd6b7BCnE2cfiNZo5FQsQoKV5IAYg728AH52H4GVyMbUqqzl8ABkplM",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhc2MTGScYrpYXZFAr8jyR9tFoiPgUiXrHG6ov-BmvkNYRmI9u947tD5Klr5w",
       "news": [
         {
-          "title": "Cinco regresos, tres debuts y una ventaja clave: así empezó el repechaje de Masterchef Celebrity",
+          "title": "Llega el repechaje a Masterchef Celebrity Argentina 2026/27",
           "source": "Telefe",
-          "url": "https://www.mitelefe.com/masterchef-celebrity/noticias/cinco-regresos-tres-debuts-y-una-ventaja-clave-asi-empezo-el-repechaje-de-masterchef-celebrity-pid2575900"
+          "url": "https://www.mitelefe.com/masterchef-celebrity/noticias/llega-el-repechaje-a-masterchef-celebrity-argentina-2026-27-pid2575720"
         },
         {
           "title": "Quiénes son los 8 participantes confirmados para el repechaje de Masterchef Celebrity",
@@ -1443,47 +1468,22 @@
       "traffic": "200+",
       "trafficValue": 200,
       "publishedAt": "2026-12-30T01:40:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR-RuT_xDFDAqi0s7e9uh7obUy1wLIJehypMFcx8DZWSK3zhvrLvf0VLzen_AU",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZR2179CXro75i1OeSSiFnSSqhqjkkuxbuDQ98p5pp3mFDBpUego3KcBbKyp8",
       "news": [
         {
-          "title": "Hallaron un joven muerto con un tiro en la cabeza en barrio Santa Rosa de Lima",
-          "source": "El Litoral",
-          "url": "https://www.ellitoral.com/sucesos/hallaron-joven-asesinado-tiro-cabeza-barrio-santa-rosa-lima_0_b4MYX7mXib.html"
+          "title": "El adolescente atacado en Navidad en Maciel mostró una leve mejoría: \"Abrió los ojos\"",
+          "source": "Cadena 3 Argentina",
+          "url": "https://www.cadena3.com/noticia/radioinforme-3-rosario/el-adolescente-atacado-en-navidad-en-maciel-mostro-una-leve-mejoria-abrio-los-ojos_625772"
         },
         {
-          "title": "Santa Fe: identificaron al hombre hallado sin vida cerca de las vías en barrio Roma",
-          "source": "Aire de Santa Fe",
-          "url": "https://www.airedesantafe.com.ar/policiales/santa-fe-identificaron-al-hombre-hallado-vida-cerca-las-vias-barrio-roma-n681710"
+          "title": "\"Nadie vio nada\": piden testigos por el joven agredido en Maciel",
+          "source": "La Capital",
+          "url": "https://www.lacapital.com.ar/la-region/nadie-vio-nada-piden-testigos-el-joven-agredido-maciel-n10300112.html"
         },
         {
-          "title": "Identificaron a Diego Fleitas, el hombre asesinado a balazos en barrio Roma: había cumplido una condena por homicidio",
-          "source": "Diario Uno Santa Fe",
-          "url": "https://www.unosantafe.com.ar/policiales/identificaron-diego-fleitas-el-hombre-asesinado-balazos-barrio-roma-habia-cumplido-una-condena-homicidio-n10300158.html"
-        }
-      ]
-    },
-    {
-      "term": "vinicius",
-      "country": "AR",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "2026-12-30T01:20:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRC4OH0CPmQvKdKetgRO0wnR65M--m5PP45IT7CvKcFKwSeNiGFyhdWEKDkSnQ",
-      "news": [
-        {
-          "title": "Conmoción en Brasil: el arquero del Santos está desaparecido tras un fatal accidente que involucró a dos lanchas",
-          "source": "Infobae",
-          "url": "https://www.infobae.com/deportes/2026/12/30/conmocion-en-brasil-el-arquero-del-santos-esta-desaparecido-tras-un-fatal-accidente-que-involucro-a-dos-lanchas/"
-        },
-        {
-          "title": "Tragedia en Buzios: murieron la madre y el bebé de 11 meses del arquero de Santos que sigue desaparecido",
-          "source": "TN",
-          "url": "https://tn.com.ar/deportes/futbol/2026/12/29/tragedia-en-buzios-murieron-la-madre-y-el-bebe-de-11-meses-del-arquero-de-santos-que-sigue-desaparecido/"
-        },
-        {
-          "title": "Conmoción en Brasil: el arquero de Santos, desaparecido tras un accidente de lanchas que totaliza tres muertos",
-          "source": "TyC Sports",
-          "url": "https://www.tycsports.com/futbol-de-brasil/conmocion-en-brasil-el-arquero-de-santos-desaparecido-tras-un-accidente-de-lanchas-que-totaliza-tres-muertos-id776693.html"
+          "title": "Marcha en Maciel por Dylan: familiares y amigos reclaman justicia y piden que aparezcan testigos",
+          "source": "Rosario3",
+          "url": "https://www.rosario3.com/informaciongeneral/marcha-en-maciel-por-dylan-familiares-y-amigos-reclaman-justicia-y-piden-que-aparezcan-testigos-20261229-0084.html"
         }
       ]
     },
@@ -1581,9 +1581,9 @@
           "url": "https://wideleft.football/p/the-protect-college-sports-act-is-political-theater-aaron-sorkin-would-be-proud-of"
         },
         {
-          "title": "Trump will sign the college sports bill into law at the White House on Monday",
-          "source": "The Daily Review",
-          "url": "https://www.thedailyreview.com/ap/business/trump-will-sign-the-college-sports-bill-into-law-at-the-white-house-on-monday/article_ad12a1e8-2fb4-5912-8ffc-ed3a4cbdbe18.html"
+          "title": "Geno Auriemma revisits Protect College Sports Act, international player cap: ‘That’s not going to stay the same’",
+          "source": "UConn Daily Campus",
+          "url": "https://dailycampus.com/2026/12/29/geno-auriemma-revisits-protect-college-sports-act-international-player-cap-thats-not-going-to-stay-the-same/"
         }
       ]
     },
@@ -1601,14 +1601,14 @@
           "url": "https://www.sportsgambler.com/betting-tips/basketball/milwaukee-bucks-vs-oklahoma-city-thunder-prediction-odds-6020022/"
         },
         {
-          "title": "Gilgeous-Alexander Faces Day-to-Day Status Before Bucks Game",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/gilgeous-alexander-ankle-injury-bucks"
+          "title": "Shai Gilgeous-Alexander's return to action presents Thunder with unexpected dilemma",
+          "source": "Thunderous Intentions",
+          "url": "https://thunderousintentions.com/shai-gilgeous-alexander-s-return-action-presents-thunder-unexpected-dilemma"
         },
         {
-          "title": "LIVESTREAMs!!FREEIIHF NBA BASketball Live Streams: Thunder Vs Bucks…",
-          "source": "Steady",
-          "url": "https://steady.page/en/nba-game/posts/8977672a-68c0-4ee0-8014-945638adb80e"
+          "title": "SGA, Jaquez & Kuzma's status for Bucks-Thunder: Injuries, Odds, How to Watch & Starters",
+          "source": "Sports Illustrated",
+          "url": "https://www.si.com/nba/bucks/onsi/sga-jaquez-kuzma-s-status-for-bucks-thunder-injuries-odds-how-to-watch-starters-01mb167aq7rp"
         }
       ]
     },
@@ -1631,9 +1631,9 @@
           "url": "https://www.imdb.com/news/ni66170194/?ref_=nmnw_art_perm"
         },
         {
-          "title": "Mckenna Grace Builds Friendship With Hunger Games Co-Star",
-          "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/mckenna-grace-joseph-zada-friendship"
+          "title": "Mckenna Grace and Joseph Zada Form Friendship on Hunger Games Set",
+          "source": "BeritaJejaring.co.id",
+          "url": "https://beritajejaring.co.id/en/grace-zada-hunger-games-friendship"
         }
       ]
     },
@@ -1701,9 +1701,9 @@
           "url": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-memphis-grizzlies-prediction-odds-6020021/"
         },
         {
-          "title": "LIVESTREAMs!!FREEIIHF NBA BASketball Live Streams: Spurs Vs Grizzlies…",
-          "source": "Steady",
-          "url": "https://steady.page/en/nba-game/posts/de162d53-f53d-48dd-97dd-c003a53818b4"
+          "title": "Spurs Grizzlies Basketball",
+          "source": "Corsicana Daily Sun",
+          "url": "https://www.corsicanadailysun.com/sports/national_sports/spurs-grizzlies-basketball/image_2b3a3e29-c8be-5354-bbf7-0c254f85c0fe.html"
         },
         {
           "title": "Grizzlies Await Victor Wembanyama Update Before Spurs Rematch",
@@ -1763,10 +1763,94 @@
       ]
     },
     {
-      "term": "ఆంధ్ర ప్రదేశ్",
+      "term": "lakers vs rockets",
       "country": "IN",
       "traffic": "200+",
       "trafficValue": 200,
+      "publishedAt": "2026-12-30T02:50:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQGqyJqxq0hULENpVONPB-FkmxpaDWgiORri7qEsuwI9FTXmNxg24Wb_AFLc-M",
+      "news": [
+        {
+          "title": "Rockets Face Lakers In Los Angeles In Top Three Clash",
+          "source": "The Dream Shake",
+          "url": "https://www.thedreamshake.com/rockets-schedule/43310/rockets-face-lakers-in-los-angeles-in-top-three-clash"
+        },
+        {
+          "title": "Polymarket launches $70 NBA Promo Code “SILIVE” for Rockets-Lakers",
+          "source": "SILive.com",
+          "url": "https://www.silive.com/prediction-markets/2026/12/polymarket-launches-70-nba-promo-code-silive-for-rockets-lakers.html"
+        },
+        {
+          "title": "Underdog Promo Code UDTD2: Get $50 Bonus for Rockets vs. Lakers (Dec. 29)",
+          "source": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/800773/underdog-promo-code-udtd2-50-bonus-rockets-vs-lakers-december-29-2026/"
+        }
+      ]
+    },
+    {
+      "term": "दैनिक जागरण",
+      "country": "IN",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2026-12-30T02:50:00.000Z",
+      "image": "",
+      "news": []
+    },
+    {
+      "term": "दिल्ली पुलिस",
+      "country": "IN",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2026-12-30T02:50:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSJ2ML1dWYcZCwqWuWtz9kkIH_6SzdLrvoC3TxR8aO_YSPJ_s43KyYCZElqiGo",
+      "news": [
+        {
+          "title": "नए साल से पहले दिल्ली पुलिस में बड़ा फेरबदल, 38 IPS-DANIPS अधिकारियों के तबादले; देखें पूरी लिस्ट",
+          "source": "Jagran",
+          "url": "https://www.jagran.com/delhi/new-delhi-city-delhi-police-reshuffle-38-ips-danips-officers-transferred-40485460.html"
+        },
+        {
+          "title": "मधुर वर्मा साउथ तो विजय कुमार को सेंट्रल रेंज की जिम्मेदारी; नए साल से पहले दिल्ली पुलिस के 38 अफसरों के तब...",
+          "source": "News18 Hindi",
+          "url": "https://hindi.news18.com/news/delhi/madhur-verma-southern-range-vijay-kumar-central-range-delhi-police-38-ips-danips-transfers-promotions-11094125.html"
+        },
+        {
+          "title": "दिल्ली पुलिस में बड़ा फेरबदल, 38 IPS और दानिप्स अधिकारियों के तबादले",
+          "source": "Navodaya Times",
+          "url": "https://www.navodayatimes.in/news/delhi-ncr/major-reshuffle-in-delhi-police-38-ips-and-danips-officers-transferred/306240/"
+        }
+      ]
+    },
+    {
+      "term": "డేటా సెంటర్",
+      "country": "IN",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2026-12-30T02:50:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3QGmDbM_qfqzqwuzGPF7Typ0PtfEQv2a4IIy-3WdQcNU_yO9QMuCCYBb1yCI",
+      "news": [
+        {
+          "title": "డేటా సెంటర్లలో రెండో స్థానానికి హైదరాబాద్‌",
+          "source": "Eenadu",
+          "url": "https://www.eenadu.net/telugu-news/business/general/0199/126238431"
+        },
+        {
+          "title": "డిస్కమ్‌ల నడ్డివిరిచేలా.. డాటా సెంటర్లకు రెడ్‌కార్పెట్‌!",
+          "source": "Namasthe Telangana",
+          "url": "https://www.ntnews.com/telangana/proposed-deemed-license-and-sez-status-for-data-centers-seen-hurting-discoms-2596133"
+        },
+        {
+          "title": "తెలంగాణలో 7 డేటా సెంటర్లు.. బూమ్‌ వెనుక దాగిన ముప్పు!",
+          "source": "Sakshi",
+          "url": "https://www.sakshi.com/telugu-news/business/telangana-data-centres-it-investment-looming-water-crisis-jobs-environmental"
+        }
+      ]
+    },
+    {
+      "term": "ఆంధ్ర ప్రదేశ్",
+      "country": "IN",
+      "traffic": "500+",
+      "trafficValue": 500,
       "publishedAt": "2026-12-30T02:40:00.000Z",
       "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSX0yk_a8bXYdkiBHOgJSWtlvX_evlmi_AG4eHEXhg9CxJIJjVwS0O-aSvcfNQ",
       "news": [
@@ -1863,31 +1947,6 @@
       ]
     },
     {
-      "term": "ഫഹദ് ഫാസില്",
-      "country": "IN",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2026-12-30T02:40:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT959yknkeOaB2Uaf1hs6kYqPk2YT51Kr_FMqgRurdhhLSSnkPO4eNoL1WCcdc",
-      "news": [
-        {
-          "title": "രാഷ്ട്രീയ നേതാവുമായി സാമ്യം; ഫഹദ് ഫാസിലിന്റെ തമിഴ് ചിത്രം 'അശരീരി' സെൻസർ അനിശ്ചിതത്വത്തിൽ | Fahadh Faasil Asareeri Censor Delay",
-          "source": "Mathrubhumi",
-          "url": "https://www.mathrubhumi.com/movies-music/news/fahadh-faasil-asareeri-censor-delay-emeu8fia"
-        },
-        {
-          "title": "രാഷ്ട്രീയ നേതാവുമായി കഥാപാത്രത്തിന് സാമ്യം; ഫഹദ് ഫാസിൽ ചിത്രം 'അശരീരി' പ്രതിസന്ധിയില്‍",
-          "source": "Reporter Tv",
-          "url": "https://www.reporterlive.com/topnews/national/2026/12/29/fahadh-faasil-ashareeri-movie-political-character-resemblance"
-        },
-        {
-          "title": "‘എന്ന വേണം ഉനക്ക്?’; ഞെട്ടിച്ച് ഫഹദ്, ‘അശരീരി’ ട്രെയിലർ",
-          "source": "The Cue",
-          "url": "https://www.thecue.in/videos/entertainment/film-news/asareeri-trailer-out"
-        }
-      ]
-    },
-    {
       "term": "સરકાર",
       "country": "IN",
       "traffic": "100+",
@@ -1913,31 +1972,6 @@
       ]
     },
     {
-      "term": "spirit movie prabhas",
-      "country": "IN",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2026-12-30T02:40:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTJlNF9kU8aEh5zvgV-ATXFdCOyL0RYD3JbAmcA_W1pq8OaPH7ziZF6yD32oQQ",
-      "news": [
-        {
-          "title": "Prabhas Hits 86 Kilos for Sandeep Vanga’s Spirit; New Look Goes Viral | Filmfare.com",
-          "source": "Filmfare",
-          "url": "https://www.filmfare.com/news/south/prabhas-hits-86-kilos-for-sandeep-vangas-spirit-new-look-goes-viral-87858.html"
-        },
-        {
-          "title": "'Spirit' 1st look gets UA 13+ certificate before Diwali release",
-          "source": "NewsBytes",
-          "url": "https://www.newsbytesapp.com/news/entertainment/spirit-1st-look-gets-ua-13-certificate-before-diwali-release/tldr"
-        },
-        {
-          "title": "Sandeep Reddy Vanga to announce New Year surprise for 'Spirit'?",
-          "source": "FlipItMoney",
-          "url": "https://flipit.money/flips/sandeep-reddy-vanga-to-announce-new-year-surprise-for-spirit"
-        }
-      ]
-    },
-    {
       "term": "सोलापूर",
       "country": "IN",
       "traffic": "100+",
@@ -1945,40 +1979,6 @@
       "publishedAt": "2026-12-30T02:40:00.000Z",
       "image": "",
       "news": []
-    },
-    {
-      "term": "स्तर",
-      "country": "IN",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2026-12-30T02:40:00.000Z",
-      "image": "",
-      "news": []
-    },
-    {
-      "term": "ಕ್ರಿಕೆಟ್",
-      "country": "IN",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "2026-12-30T02:30:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcStYHaXBEMNHzAe44Utjzl4IZzU5sXiUry_D5V3L1eaE0hIbYhOzI7eA8lc8-U",
-      "news": [
-        {
-          "title": "india u19 women | ಭಾರತ ಯು-19 ಮಹಿಳಾ ಕ್ರಿಕೆಟ್ ತಂಡಕ್ಕೆ ಕರ್ನಾಟಕದ ಉಮಾ ಕಶ್ವಿ, ಶ್ರೇಯಾ ಚವಾಣ್ ಆಯ್ಕೆ",
-          "source": "Prajavani",
-          "url": "https://www.prajavani.net/sports/cricket/karnataka-players-uma-kashvi-and-shreya-chavan-selected-for-india-u19-womens-cricket-team-4497916"
-        },
-        {
-          "title": "'ಬಾಬರ್ ಅಜಂಗೂ ಸ್ವಲ್ಪ ಹಣ ಕೊಡಿ': PSL ಉರಿಯುವ ಬೆಂಕಿಗೆ ತುಪ್ಪ ಸುರಿದ ಐಪಿಎಲ್ ಟೀಮ್ ಓನರ್!",
-          "source": "Asianet News Kannada",
-          "url": "https://kannada.asianetnews.com/cricket-sports/ipl-owner-parth-jindal-psl-pay-parity-babar-azam-shaheen-afridi-kvn/articleshow-wm6g08c"
-        },
-        {
-          "title": "ಬಿಸಿಸಿಐಗೆ ಸವಾಲು ಹಾಕಲು ಹೋಗಿ ವಿಶ್ವ ಕ್ರಿಕೆಟ್‌ನಲ್ಲಿ PCB ಏಕಾಂಗಿ : ಮಾಜಿ ಪಾಕ್ ಕ್ಯಾಪ್ಟನ್",
-          "source": "Vijay Karnataka",
-          "url": "https://vijaykarnataka.com/sports/cricket/news/challenging-bcci-pcb-isolated-mohd-hafeez-foreign-cricket-player-noc/articleshow/137133810.cms"
-        }
-      ]
     }
   ]
 }
