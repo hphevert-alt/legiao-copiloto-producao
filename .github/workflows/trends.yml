@@ -1,0 +1,40 @@
+name: Atualizar Radar de Tendências
+
+on:
+  schedule:
+    - cron: '0 * * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: trends-json-update
+  cancel-in-progress: false
+
+jobs:
+  update-trends:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Baixar repositório
+        uses: actions/checkout@v4
+
+      - name: Configurar Node.js
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+
+      - name: Buscar tendências do Google Trends
+        run: node scripts/fetch-trends.mjs
+
+      - name: Commitar trends.json apenas se mudou
+        run: |
+          if [ -z "$(git status --porcelain public/trends.json)" ]; then
+            echo "Sem alterações em public/trends.json."
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add public/trends.json
+          git commit -m "chore: atualizar trends.json"
+          git push

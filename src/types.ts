@@ -6,6 +6,7 @@ export type ModuleId =
   | 'agenda'
   | 'prompts'
   | 'metricas'
+  | 'radar'
   | 'exportar';
 
 export interface PermanentRuleItem {

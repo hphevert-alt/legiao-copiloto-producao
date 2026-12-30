@@ -18,6 +18,7 @@ import {
   LogOut,
   Menu,
   MessageSquare,
+  Radar,
   Sparkles,
   Upload,
   X,
@@ -57,6 +58,7 @@ import { SourcesFacts } from './components/SourcesFacts';
 import { AntiDupSchedule } from './components/AntiDupSchedule';
 import { PromptGenerator } from './components/PromptGenerator';
 import { Metrics1h } from './components/Metrics1h';
+import { TrendsRadar } from './components/TrendsRadar';
 import { MuseExport } from './components/MuseExport';
 import { ExportSummaryModal, ImportSummaryModal } from './components/BackupModals';
 import { PWAInstallButton } from './components/PWAInstallButton';
@@ -130,6 +132,14 @@ const MODULES: NavModuleMeta[] = [
     title: 'Analytics',
     description: 'Fusão de views, inscritos, temas, formato, tempo, retenção, comentários e compartilhamentos, com as 3 perguntas antes de criar.',
     icon: BarChart3,
+  },
+  {
+    id: 'radar',
+    label: 'Radar de tendências',
+    shortLabel: 'Radar',
+    title: 'Radar de tendências',
+    description: 'Tendências gratuitas do Google Trends em 8 países, classificadas por nicho (Instagram e YouTube).',
+    icon: Radar,
   },
   {
     id: 'exportar',
@@ -570,6 +580,8 @@ export default function App() {
         return state.prompts.plataforma === 'Google Flow' ? 'Flow' : 'Firefly';
       case 'metricas':
         return String(state.metrics.length);
+      case 'radar':
+        return '8 países';
       case 'exportar':
         return '.md';
     }
@@ -1035,6 +1047,8 @@ export default function App() {
               onChange={(metrics) => setState((prev) => ({ ...prev, metrics }))}
             />
           )}
+
+          {activeModule === 'radar' && <TrendsRadar />}
 
           {activeModule === 'exportar' && (
             <MuseExport state={state} onOpenImport={() => setImportModalOpen(true)} />
