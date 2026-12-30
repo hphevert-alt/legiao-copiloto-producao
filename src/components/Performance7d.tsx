@@ -42,7 +42,28 @@ export default function Performance7d() {
   const [rows, setRows] = useState<Row[]>(load);
   const [msg, setMsg] = useState('');
   const fileRef = useRef<HTMLInputElement>(null);
-  useEffect(() => { try { localStorage.setItem(KEY, JSON.stringify(rows)); } catch {} }, [rows]);
+  const didMountRef = useRef(false);
+  const skipNextChangedRef = useRef(false);
+  useEffect(() => {
+    try { localStorage.setItem(KEY, JSON.stringify(rows)); } catch {}
+    if (!didMountRef.current) {
+      didMountRef.current = true;
+      return;
+    }
+    if (skipNextChangedRef.current) {
+      skipNextChangedRef.current = false;
+      return;
+    }
+    window.dispatchEvent(new CustomEvent('legiao-perf7d-changed'));
+  }, [rows]);
+  useEffect(() => {
+    const onRemote = () => {
+      skipNextChangedRef.current = true;
+      setRows(load());
+    };
+    window.addEventListener('legiao-perf7d-remote', onRemote);
+    return () => window.removeEventListener('legiao-perf7d-remote', onRemote);
+  }, []);
   const max = Math.max(1, ...rows.map((d) => Math.max(num(d.igViews), num(d.ytViews))));
   const sumIg = rows.reduce((s, d) => s + num(d.igViews), 0);
   const sumYt = rows.reduce((s, d) => s + num(d.ytViews), 0);
