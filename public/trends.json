@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2027-01-01T18:37:30.947Z",
+  "updatedAt": "2027-01-02T00:20:29.928Z",
   "source": "Google Trends",
   "countries": [
     "BR",
@@ -13,1924 +13,1944 @@
   ],
   "items": [
     {
-      "term": "ministro",
-      "country": "BR",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "2027-01-01T18:20:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRsSYdFgSfnpcY-7aAEBRCB3qADJX0mx0mIgodLGecaAK47JJLUPghBWvq4HLo",
-      "news": [
-        {
-          "title": "Fux sugere fim das turmas do STF, limite para decisões individuais e mudança em sistema de votação do plenário",
-          "source": "O GLOBO",
-          "url": "https://oglobo.globo.com/politica/noticia/2027/01/01/fux-sugere-fim-das-turmas-do-stf-limite-para-decisoes-individuais-e-mudanca-em-sistema-de-votacao-do-plenario.ghtml"
-        },
-        {
-          "title": "Fachin diz que 'ética' no STF será central em 2027 e fala em 'choque republicano'",
-          "source": "Folha de S.Paulo",
-          "url": "https://www1.folha.uol.com.br/poder/2026/12/fachin-diz-que-etica-no-stf-e-fortalecimento-da-colegialidade-serao-centrais-em-2027.shtml"
-        },
-        {
-          "title": "Ministro Fux apresenta proposta de emenda para concentrar decisões no Plenário",
-          "source": "stf noticias",
-          "url": "https://noticias.stf.jus.br/postsnoticias/ministro-fux-apresenta-proposta-de-emenda-para-concentrar-decisoes-no-plenario/"
-        }
-      ]
-    },
-    {
-      "term": "regina duarte",
+      "term": "centro-oeste paulista",
       "country": "BR",
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:20:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTr0QREqO5Ydr1HRUyeB9x9HaI117jhwX-ZsXh2Z1nkYW3325ViffazxHKWJDA",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTmqafj0L3fm5QWKVmtnTEIdVRLz81JRe2e2gmql1-Qjs_xrURI_LSxKKwIrTw",
       "news": [
         {
-          "title": "Gabriela Duarte e Regina Duarte tomam banho de cachoeira no último dia do ano",
-          "source": "Globo",
-          "url": "https://revistaquem.globo.com/noticias/famosos-na-praia/noticia/2026/12/gabriela-duarte-e-regina-duarte-tomam-banho-de-cachoeira-no-ultimo-dia-do-ano.ghtml"
-        },
-        {
-          "title": "Gabriela e Regina Duarte se despedem de 2026 com banho de cachoeira",
-          "source": "UOL",
-          "url": "https://www.uol.com.br/splash/noticias/2026/12/31/gabriela-e-regina-duarte-se-despedem-de-2026-com-banho-de-cachoeira.ghtm"
-        },
-        {
-          "title": "Gabriela e Regina Duarte se despedem de 2026 com banho de cachoeira – GS Notícias",
-          "source": "Portal Gilberto Silva",
-          "url": "https://portalgilbertosilva.com.br/2027/01/01/gabriela-e-regina-duarte-se-despedem-de-2026-com-banho-de-cachoeira-ghtm/"
-        }
-      ]
-    },
-    {
-      "term": "mandaca",
-      "country": "BR",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2027-01-01T18:00:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTbojbmK5bAYalDiHUCp5qcWfEbdliK52spFkk2v2YYQpyofEHpqcxHeOz5cmA",
-      "news": [
-        {
-          "title": "Grêmio oficializa contratação do volante Mandaca, ex-Juventude",
-          "source": "ge",
-          "url": "https://ge.globo.com/rs/futebol/times/gremio/noticia/2027/01/01/gremio-oficializa-contratacao-do-volante-mandaca-ex-juventude.ghtml"
-        },
-        {
-          "title": "Como foi Mandaca, novo reforço do Grêmio, nos jogos contra o Tricolor",
-          "source": "GZH",
-          "url": "https://gauchazh.clicrbs.com.br/esportes/gremio/noticia/2027/01/como-foi-mandaca-novo-reforco-do-gremio-nos-jogos-contra-o-tricolor-cmq5tzl5500fm0173ajzndumy.html"
-        },
-        {
-          "title": "Grêmio oficializa contratação do volante paraibano Mandaca",
-          "source": "Jornal da Paraíba",
-          "url": "https://jornaldaparaiba.com.br/esportes/gremio-oficializa-contratacao-do-volante-paraibano-mandaca"
-        }
-      ]
-    },
-    {
-      "term": "lima duarte",
-      "country": "BR",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "2027-01-01T17:50:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTKWaEN_KlgzEaXonCV8-u-ZtnvuY2BjceC7H6kJ5TV0MMHbHFF4h0qtMHIAGo",
-      "news": [
-        {
-          "title": "Nem Lima Duarte, nem Ary Fontoura: Só um ator da Globo esteve sempre no ar desde a década de 1970",
-          "source": "AdoroCinema",
-          "url": "https://www.adorocinema.com/noticias/series/noticia-1000239116/"
-        },
-        {
-          "title": "Tony Ramos: quase 50 anos sem sair do ar na Globo",
-          "source": "SpaceMoney",
-          "url": "https://www.spacemoney.com.br/celebridades/tony-ramos-quase-50-anos-globo/"
-        },
-        {
-          "title": "Roda Viva reexibe entrevista com Tony Ramos nesta segunda-feira, 28/12",
-          "source": "O POVO",
-          "url": "https://www.opovo.com.br/noticias/politica/2026/12/28/roda-viva-reexibe-entrevista-com-o-ator-tony-ramos.html"
-        }
-      ]
-    },
-    {
-      "term": "sorveteria",
-      "country": "BR",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "2027-01-01T17:40:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRd2TcmixRiBcyfXJv_8yS1O7FZwhHykCcl3p6pWVnZxMd5lCWwxPD1ppfkRxQ",
-      "news": [
-        {
-          "title": "Oito casas são arrombadas na mesma localidade durante a madrugada em Venâncio",
-          "source": "Folha do Mate",
-          "url": "https://folhadomate.com/noticias/policia/oito-casas-sao-arrombadas-na-mesma-localidade-durante-a-madrugada-em-venancio/"
-        },
-        {
-          "title": "Seis residências são alvo de furtos no interior de Venâncio Aires - GAZ - Notícias de Santa Cruz do Sul e Região",
-          "source": "GAZ",
-          "url": "https://www.gaz.com.br/seis-residencias-sao-alvo-de-furtos-no-interior-de-venancio-aires/"
-        },
-        {
-          "title": "Na virada do ano: indivíduos arrombam estabelecimento comercial no Centro de Venâncio Aires logo após a meia-noite",
-          "source": "Rádio Independente",
-          "url": "https://www.independente.com.br/artigo/na-virada-do-ano-individuos-arrombam-estabelecimento-comercial-no-centro-de-venancio-aires-logo-apos-a-meia-noite"
-        }
-      ]
-    },
-    {
-      "term": "titanic",
-      "country": "BR",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T17:40:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPdE5EZ6i7tBRYD0MUDrzY9Iqxb64UNnMsNLSbMxt8lLGISMf6oI7pSZGx-Dk",
-      "news": [
-        {
-          "title": "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/"
-        },
-        {
-          "title": "Weekend Box Office: Avengers: Doomsday Continues Its Reign Over Christmas Weekend",
-          "source": "Rotten Tomatoes",
-          "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Officially Overtakes Another James Cameron Movie 1 Day After Beating ‘Titanic’",
-          "source": "Collider",
-          "url": "https://collider.com/avengers-doomsday-overtakes-avatar-the-way-of-water-black-panther-domestic-box-office-700-million/"
-        }
-      ]
-    },
-    {
-      "term": "al nasr",
-      "country": "BR",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2027-01-01T17:30:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTwUvVHObxBIBuXp9kGt6F0n-2iIUnnnk7CGTOVp65gSqMQJ2ggbNmmuT19h6Y",
-      "news": [
-        {
-          "title": "How to get Ajman vs Al-Nasr SC tickets: ADNOC Pro League prices, fixture information, last-minute sales & more",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en-ae/tickets-travel/match/ajman-al-nasr-sc-tickets/A~blt62bc5c43b8799e07"
-        },
-        {
-          "title": "How to buy Al-Wasl vs Al-Nasr ADNOC Pro League tickets?",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en-ca/tickets-travel/match/al-wasl-al-nasr-sc-tickets/A~blt53445bfbca5be9f5"
-        },
-        {
-          "title": "Tempo Real | Al Nasr Riyadh x Al Hilal",
-          "source": "LANCE!",
-          "url": "https://www.lance.com.br/temporeal/partida/liga-20262027-01-01-2027-al-nasr-riyadhxal-hilal"
-        }
-      ]
-    },
-    {
-      "term": "bento",
-      "country": "BR",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2027-01-01T17:30:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSLpJYhG0-CVb2sPlcwraXJKFVqEParEZIS829Hdu9MFdeT4qvHPiPJZrnGFBE",
-      "news": [
-        {
-          "title": "Ex-Globo e MTV, Bento Ribeiro polemiza ao dizer a TV \"não existe mais\"; vídeo",
-          "source": "NaTelinha",
-          "url": "https://natelinha.uol.com.br/famosos/2026/12/31/ex-globo-e-mtv-bento-ribeiro-polemiza-ao-dizer-a-tv-nao-existe-mais-video-252639.php"
-        },
-        {
-          "title": "Ex-Globo, Bento Ribeiro causa ao dizer que a TV 'não existe mais'",
-          "source": "iG Gente",
-          "url": "https://gente.ig.com.br/celebridades/2027-01-01/ex-globo--bento-ribeiro-causa-ao-dizer-que-a-tv--nao-existe-mais-.html"
-        },
-        {
-          "title": "Depois de 25 anos, Câmara de Bento Gonçalves terá mulher à frente da presidência",
-          "source": "GZH",
-          "url": "https://gauchazh.clicrbs.com.br/pioneiro/colunistas/andre-fiedler/noticia/2026/12/depois-de-25-anos-camara-de-bento-goncalves-tera-mulher-a-frente-da-presidencia-cmy7ivh3x005w015rclwm1xab.html"
-        }
-      ]
-    },
-    {
-      "term": "quantos gols cristiano ronaldo tem",
-      "country": "BR",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2027-01-01T17:30:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnQNqDvMTcWUEv17V_61TilR154ZW0e-wqXKDi2hnNi-e6TZXMDc4K23ONwLo",
-      "news": [
-        {
-          "title": "Cristiano Ronaldo says reaching 1000 goals will eclipse first Ballon d’Or, calls for ‘end to wars’ - The Athletic",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7894658/2026/12/28/cristiano-ronaldo-goals-ballon-dor-champions-league-achievement/"
-        },
-        {
-          "title": "Cristiano Ronaldo puts 1,000-goal mission aside as Al-Nassr captain makes one promise to teammates before S...",
-          "source": "World Soccer Talk",
-          "url": "https://worldsoccertalk.com/news/cristiano-ronaldo-puts-1000-goal-mission-aside-as-al-nassr-captain-makes-one-promise-to-teammates-before-saudi-super-cup-glory/"
-        },
-        {
-          "title": "Cristiano Ronaldo: Portuguese says scoring 1,000 goals would be better than winning Ballon d'Or",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/articles/c8kggyk2q14do"
-        }
-      ]
-    },
-    {
-      "term": "pis 2027",
-      "country": "BR",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2027-01-01T17:30:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwgmAdJXqmhtQoFEY--J8IyWZObYdxDctLZhUh2ohjbGXoTwc0XBxAyylugUY",
-      "news": [
-        {
-          "title": "Prazo para sacar abono salarial do PIS/Pasep termina nesta quarta-feira (30)",
+          "title": "Copinha começa neste domingo com jogos em sedes da região do Centro-Oeste e Oeste Paulista",
           "source": "G1",
-          "url": "https://g1.globo.com/to/tocantins/videos-ja-2-edicao-to/video/prazo-para-sacar-abono-salarial-do-pispasep-termina-nesta-quarta-feira-30-15374009.ghtml"
+          "url": "https://g1.globo.com/sp/bauru-marilia/videos-tem-noticias-1-edicao/video/copinha-comeca-neste-domingo-com-jogos-em-sedes-da-regiao-do-centro-oeste-e-oeste-paulista-15377062.ghtml"
         },
         {
-          "title": "Abono salarial: prazo para saque termina nesta quarta-feira",
+          "title": "Tabela de jogos do Bahia na Copa São Paulo de Juniores – Copinha 2027",
+          "source": "Olimpíada Todo Dia",
+          "url": "https://www.olimpiadatododia.com.br/futebol/790174-bahia-copinha-2027-tabela-jogos/"
+        },
+        {
+          "title": "Copinha 2027: Guia sobre",
+          "source": "VAVEL.com",
+          "url": "https://www.vavel.com/br/futebol/2026/12/30/1285598-copinha-2027-conheca-o-grupo-11-da-principal-competicao-de-juniores-do-pais.html"
+        }
+      ]
+    },
+    {
+      "term": "pistons x magic",
+      "country": "BR",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ01zERIobslm42_B9Zyptymr3_p-MMuuaRtgQ2OzKDmJ722LVvSJX0Tv44z70",
+      "news": [
+        {
+          "title": "Magic de Tristan da Silva visita Detroit no Ano-Novo",
+          "source": "O Fluminense",
+          "url": "https://ofluminense.com.br/orlando-magic-detroit-pistons-tristan-da-silva-1-janeiro-2027/"
+        },
+        {
+          "title": "Palpite Detroit Pistons x Orlando Magic - NBA, 01/01/2027",
+          "source": "SportyTrader",
+          "url": "https://www.sportytrader.com/pt-br/palpites/detroit-pistons-orlando-magic-397801/"
+        },
+        {
+          "title": "Pistons x Magic: onde assistir e horário do jogo da NBA",
+          "source": "Revista Oeste",
+          "url": "https://revistaoeste.com/esporte/pistons-magic-onde-assistir-01-01-2027/"
+        }
+      ]
+    },
+    {
+      "term": "bucks x 76ers",
+      "country": "BR",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcT3ztjgNtYxPU3QU9wcDW29dPpvltSNIUd1A8-qsh23tJR1i5E1xsKI59GmJzs",
+      "news": [
+        {
+          "title": "76ers visitam Bucks e buscam reação na NBA",
+          "source": "O Fluminense",
+          "url": "https://ofluminense.com.br/76ers-bucks-nba-1-janeiro-2027-horario/"
+        },
+        {
+          "title": "Tyrese Maxey reencontra arena onde marcou 54 pontos; relembre a atuação que entrou para a história dos 76ers",
+          "source": "Site GLP4",
+          "url": "https://glp4.com/noticia/76ers-x-bucks-philadelphia-encerra-sequencia-de-cinco-jogos-fora-de-casa-nesta-sexta-feira"
+        },
+        {
+          "title": "LeBron joga contra o Bucks? O que se sabe do descanso",
+          "source": "Hoop78",
+          "url": "https://www.hoop78.com/artigos/lebron_joga_contra_o_bucks_o_que_se_sabe_do_descanso"
+        }
+      ]
+    },
+    {
+      "term": "reino unido",
+      "country": "BR",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTlxCLkRHSajmVKSaG4kkSzLBpI3h1hhYONBKWOcLv3931AcOrfUzncYr9Hl-s",
+      "news": [
+        {
+          "title": "Reino Unido anuncia retirada de pessoal diplomático do Irã 'por precaução'",
+          "source": "UOL Notícias",
+          "url": "https://noticias.uol.com.br/ultimas-noticias/afp/2027/01/01/reino-unido-anuncia-retirada-de-pessoal-diplomatico-do-ira.htm"
+        },
+        {
+          "title": "Reino Unido retira funcionários do Irã por preocupações com segurança",
+          "source": "CNN Brasil",
+          "url": "https://www.cnnbrasil.com.br/internacional/reino-unido-retira-funcionarios-do-ira-por-preocupacoes-com-seguranca/"
+        },
+        {
+          "title": "Reino Unido decide esvaziar embaixada no Irã por \"questões de segurança\"",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/mundo/reino-unido-decide-esvaziar-embaixada-no-ira-por-questoes-de-seguranca"
+        }
+      ]
+    },
+    {
+      "term": "tempestade",
+      "country": "BR",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "2027-01-01T23:50:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTkbbDgbUYk1TkShlSXM6w1xiEB_uz4WkO8K4N9m2AbYlmzeTJ3spOHcvJv_1s",
+      "news": [
+        {
+          "title": "Inmet emite aviso de perigo para tempestade neste sábado em 21 estados",
           "source": "Agência Brasil",
-          "url": "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/abono-salarial-prazo-para-saque-termina-nesta-quarta-feira"
+          "url": "https://agenciabrasil.ebc.com.br/meio-ambiente/noticia/2027-01/inmet-emite-aviso-de-perigo-para-tempestade-neste-sabado-em-21-estados"
         },
         {
-          "title": "Trabalhadores têm até hoje para sacar Abono Salarial PIS/Pasep 2026; saiba como fazer",
-          "source": "GZH",
-          "url": "https://gauchazh.clicrbs.com.br/viral/noticia/2026/12/trabalhadores-tem-ate-hoje-para-sacar-abono-salarial-pis-pasep-2026-saiba-como-fazer-cmy9z5yrf00pg017u05x3qa50.html"
+          "title": "Inmet emite alerta de tempestade para o próximo domingo nos estados de SP, MG, Goiás e outros nove estados",
+          "source": "O GLOBO",
+          "url": "https://oglobo.globo.com/brasil/noticia/2027/01/01/inmet-emite-alerta-de-tempestade-para-o-proximo-domingo-nos-estados-de-sp-mg-goias-e-outros-nove-estados.ghtml"
+        },
+        {
+          "title": "Inmet emite alerta de tempestades para a Bahia e outros 20 estados",
+          "source": "Jornal Correio",
+          "url": "https://www.correio24horas.com.br/salvador/inmet-emite-alerta-de-tempestades-para-a-bahia-e-outros-20-estados-0127"
         }
       ]
     },
     {
-      "term": "tony diaz",
+      "term": "atlético-mg",
+      "country": "BR",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "2027-01-01T23:50:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR79iMExLZAcgwyxLW6_Gc1Y2ufdBDsfY2hu1yGlKr7f7qiL-MPOJ4voXFOK84",
+      "news": [
+        {
+          "title": "Atlético-MG comunica saída de trio, e cria do São Paulo fica livre no mercado",
+          "source": "ge",
+          "url": "https://ge.globo.com/futebol/times/atletico-mg/noticia/2027/01/01/atletico-mg-comunica-saida-de-trio-e-cria-do-sao-paulo-fica-livre-no-mercado.ghtml"
+        },
+        {
+          "title": "Atlético-MG anuncia saídas de três jogadores do elenco; veja lista",
+          "source": "UOL",
+          "url": "https://www.uol.com.br/esporte/futebol/ultimas-noticias/2027/01/01/atletico-mg-saida-trio.ghtm"
+        },
+        {
+          "title": "Após Júnior Santos, Atlético-MG anuncia saída de trio para 2027: 'Boa sorte na sequência de suas carreiras'",
+          "source": "ESPN Brasil",
+          "url": "https://www.espn.com.br/futebol/atletico-mg/artigo/_/id/17692471/apos-junior-santos-atletico-mg-anuncia-saida-trio-para-2027-boa-sorte-na-sequencia-suas-carreiras"
+        }
+      ]
+    },
+    {
+      "term": "raptors x clippers",
+      "country": "BR",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T23:50:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTFz2YqHtC6gi8WWySoBcJUGeUgv0iz3b6xYRasYm1PzaLErPFe4D_oqjkPaSc",
+      "news": [
+        {
+          "title": "Raptors recebem Clippers em Toronto no primeiro dia do ano",
+          "source": "O Fluminense",
+          "url": "https://ofluminense.com.br/clippers-raptors-nba-1-janeiro-2027-horario/"
+        },
+        {
+          "title": "Palpite Toronto Raptors x LA Clippers - NBA, 01/01/2027",
+          "source": "SportyTrader",
+          "url": "https://www.sportytrader.com/pt-br/palpites/toronto-raptors-la-clippers-397804/"
+        },
+        {
+          "title": "Raptors x Clippers: onde assistir, horário e local",
+          "source": "Revista Oeste",
+          "url": "https://revistaoeste.com/esporte/raptors-clippers-onde-assistir-01-01-2027/"
+        }
+      ]
+    },
+    {
+      "term": "gta 6 no pc",
+      "country": "BR",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T23:50:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRTS0FA-wJDR8zBlN1qF9CuBxvWiksKwI6i-RU6YwoG8PSBWTUB74ztm9uMEF0",
+      "news": [
+        {
+          "title": "GTA 6 | Rockstar registra marca SixM, sugerindo roleplay para o Online do jogo",
+          "source": "Omelete",
+          "url": "https://www.omelete.com.br/games/gta-6-online-rockstar-registra-marca"
+        },
+        {
+          "title": "GTA 6: pedido de registro de marca reforça rumores sobre modo RP",
+          "source": "Metrópoles",
+          "url": "https://www.metropoles.com/colunas/metropoles-games/gta-6-pedido-de-registro-de-marca-reforca-rumores-sobre-modo-rp"
+        },
+        {
+          "title": "Fãs esperam novidades sobre GTA 6 para PC ou GTA Online na apresentação principal do CEO da Take-Two na CES 2027",
+          "source": "Notebookcheck.info",
+          "url": "https://www.notebookcheck.info/Fas-esperam-novidades-sobre-GTA-6-para-PC-ou-GTA-Online-na-apresentacao-principal-do-CEO-da-Take-Two-na-CES-2027.1494091.0.html"
+        }
+      ]
+    },
+    {
+      "term": "bruno guimarães",
+      "country": "BR",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T23:50:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQVvGsqcgakosseAXC0QbT98CTRs0lwCDtmsddDokSKqTuN_trvpLNh-DlbZUA",
+      "news": [
+        {
+          "title": "Arsenal volta à carga por meia que ‘dispensou’ para contratar Bruno Guimarães",
+          "source": "Trivela",
+          "url": "https://trivela.com.br/inglaterra/arsenal-volta-a-carga-por-meia-que-dispensou-para-contratar-bruno-guimaraes/"
+        },
+        {
+          "title": "Trivela: Bruno Guimarães é a peça que faltava no meio-campo do Arsenal",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/pt/article/100113851"
+        },
+        {
+          "title": "Arsenal intensifica interesse em Alex Scott e rivaliza com o Chelsea",
+          "source": "Flashscore.pt",
+          "url": "https://www.flashscore.pt/noticias/futebol-premier-league-arsenal-intensifica-interesse-em-alex-scott-e-rivaliza-com-o-chelsea/p6BPD8pL/"
+        }
+      ]
+    },
+    {
+      "term": "fernanda lima",
+      "country": "BR",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T23:50:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcROVAvn_qhVGN9Ezhnbt79Bp94_itPHQP1ErzOdgDrpZUXCHagwNTGhq9htioU",
+      "news": [
+        {
+          "title": "Fernanda Lima compara fotos com e sem IA em passeio na praia",
+          "source": "UOL",
+          "url": "https://f5.folha.uol.com.br/celebridades/2027/01/fernanda-lima-compara-fotos-com-e-sem-ia-em-passeio-na-praia.shtml"
+        },
+        {
+          "title": "Fernanda Lima começa 2027 com 'cavalgada' em tronco de biquíni e web brinca: 'Rodrigo que esculpiu?'",
+          "source": "Globo",
+          "url": "https://revistaquem.globo.com/noticias/noticia/2027/01/fernanda-lima-comeca-2027-com-cavalgada-em-tronco-e-brinca-sobre-ceu-mais-azul-com-ia.ghtml"
+        },
+        {
+          "title": "Fernanda Lima começa 2027 com \"cavalgada\" em tronco de biquíni",
+          "source": "Jornal O Sul",
+          "url": "https://www.osul.com.br/fernanda-lima-comeca-2027-com-cavalgada-em-tronco-de-biquini/"
+        }
+      ]
+    },
+    {
+      "term": "76ers vs bucks",
+      "country": "US",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQeWlOUZckyZvMSdQg7nyXmkmKDRTJn3r1U5nF5mwQ-pgnCKFfDvUfFVYMJ-0Y",
+      "news": [
+        {
+          "title": "Warriors 106-105 Rockets (Dec 30, 2026) Final Score",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/game/_/gameId/401910225/rockets-warriors"
+        },
+        {
+          "title": "Thunder 116-104 Bucks (Dec 29, 2026) Final Score",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/game/_/gameId/401910216/bucks-thunder"
+        },
+        {
+          "title": "Hawks 112-111 Bulls (Dec 29, 2026) Final Score",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nba/game/_/gameId/401910211/bulls-hawks"
+        }
+      ]
+    },
+    {
+      "term": "cuba strikes",
+      "country": "US",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTD4nUZu0A1IEQSjkj_fZFDKq69kotl3M7AtRzpKsfjVp2AHbK-SdGYkn3J7nM",
+      "news": [
+        {
+          "title": "A tour of the Cuban military base attacked by Trump suggests US had little to fear",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/world/2027/jan/01/tour-cuba-military-base-drones"
+        },
+        {
+          "title": "Is this the reason Trump chose to strike Cuba now?",
+          "source": "Vox",
+          "url": "https://www.vox.com/podcasts/515935/trump-cuba-strikes-why-now-explained"
+        },
+        {
+          "title": "In Havana's bombed shipyard, collapsed roofs and crushed appliances are scattered across the scene",
+          "source": "AP News",
+          "url": "https://apnews.com/article/cuba-us-strikes-shipyard-c92542bfcca78420620fc92a6e3bb33a"
+        }
+      ]
+    },
+    {
+      "term": "ohio state buckeyes football",
+      "country": "US",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQQQuzBQN838Pdz0G1PAdCTrg2RFR_s0BpuM5KoWDwZOdo8GsSKW09A67kBjYw",
+      "news": [
+        {
+          "title": "Jeremiah Smith $20M Ohio State NIL Contract Floated by Mark Ingram Amid 2027 NFL Draft Rumors",
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25550015-jeremiah-smith-20m-ohio-state-nil-contract-floated-mark-ingram-amid-2027-nfl-draft-rumors"
+        },
+        {
+          "title": "Pre-Portal Roster Reset: Jeremiah Smith’s Decision Will Determine Whether Ohio State Needs A Transfer Wide Receiver",
+          "source": "Eleven Warriors",
+          "url": "https://www.elevenwarriors.com/ohio-state-football/2026/12/166467/pre-portal-roster-reset-jeremiah-smith-s-decision-will-determine-whether-ohio-state-needs-a-transfer-wide-receiver"
+        },
+        {
+          "title": "Jeremiah Smith leaving Ohio State could result in the Buckeyes signing one of these 5 transfer portal players",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/college-football/articles/jeremiah-smith-leaving-ohio-state-152446909.html"
+        }
+      ]
+    },
+    {
+      "term": "truth social",
       "country": "US",
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "2027-01-01T18:20:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSjq9cLe5PkDEVrM5A3a1lQiw2GOqnEb1u--lD3sXEsasCyf9y0xWi8Dvop7Nw",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTT0zkjd207aNhZz0otjDF55T4TyS58ccN8iu8PSLL_t7WvPJXl60MeNXmsCMo",
       "news": [
         {
-          "title": "Tony Diaz’s full circle football career lands him back at AT&T Stadium for the Cotton Bowl",
-          "source": "The Gazette",
-          "url": "https://www.thegazette.com/sports/college/iowa-football/tony-diaz-s-full-circle-football-career-lands-him-back-at-at-t-stadium-for/article_699b9f01-3fc8-476f-8886-f23b18935046.html"
+          "title": "Opinion | Trump’s Truth Social posts aren’t perks for paying subscribers. They belong to the public.",
+          "source": "MS NOW",
+          "url": "https://www.ms.now/opinion/trump-truth-social-cuba-public-records"
         },
         {
-          "title": "Toughest test yet awaits Iowa's Tony Diaz, Reece Vander Zee | Leistikow",
-          "source": "Hawk Central",
-          "url": "https://www.hawkcentral.com/story/sports/college/iowa/football/2026/12/28/iowa-football-wide-receivers-reece-vander-zee-tony-diaz-notre-dame/93381866007/"
+          "title": "Trump ‘Likely’ Violated Constitution by Charging Users for Early Access to Truth Social Posts, Rules Judge",
+          "source": "Time Magazine",
+          "url": "https://time.com/article/2026/12/30/paid-access-to-trump-s-truth-social-posts-likely-violates-constitution-rules-judge/"
         },
         {
-          "title": "Hawkeyes’ dynamic duo at wide receiver gives them an extra edge",
-          "source": "OurQuadCities",
-          "url": "https://www.ourquadcities.com/sports/hawkeye-headquarters/hawkeyes-dynamic-duo-at-wide-receiver-gives-them-an-extra-edge/"
-        }
-      ]
-    },
-    {
-      "term": "adria arjona",
-      "country": "US",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:20:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSsn2zBu5iWv2odHUNj_d4Wmdx5YTpAHa2Yt6yqZXL3nFsAMyWLZbqb3ogBUqc",
-      "news": [
-        {
-          "title": "James Gunn’s Man Of Tomorrow First Look At Adria Arjona’s Mystery Character Unveiled",
-          "source": "ScreenRant",
-          "url": "https://screenrant.com/superman-man-of-tomorrow-adria-arjona-photo/"
-        },
-        {
-          "title": "Man Of Tomorrow Will Feature [Spoiler] And [Spoiler]; Has Adria Arjona Revealed Who She's Playing?",
-          "source": "IMDb",
-          "url": "https://www.imdb.com/news/ni66173896/?ref_=tt_nwr_2"
-        },
-        {
-          "title": "Man Of Tomorrow Will Feature [Spoiler] And [Spoiler]; Has Adria Arjona Revealed Who She's Playing?",
-          "source": "ComicBookMovie.com",
-          "url": "https://comicbookmovie.com/superman/man-of-tomorrow/man-of-tomorrow-will-feature-spoiler-and-spoiler-has-adria-arjona-revealed-who-shes-playing-a231797"
-        }
-      ]
-    },
-    {
-      "term": "tony diaz iowa",
-      "country": "US",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:20:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS8v-enmhw9eEP7XXZfPNr1Gl_DNcFR-SYz1fB1fEsKiPMYDMLrbD874ks7fYk",
-      "news": [
-        {
-          "title": "Iowa Defensive Tackle Emmanuel Olagbaju Plans to Enter Transfer Portal",
-          "source": "247Sports",
-          "url": "https://247sports.com/college/iowa/article/iowa-defensive-tackle-emmanuel-olagbaju-plans-to-enter-transfer-portal-294806795/"
-        },
-        {
-          "title": "Iowa Football Transfer Portal Target Already Has Strong Hawkeye Ties",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/iowa-football-transfer-portal-target-122002607.html"
-        },
-        {
-          "title": "The transfer portal has claimed its first player before Iowa's season officially ends",
-          "source": "Dear Old Gold",
-          "url": "https://dearoldgold.com/the-transfer-portal-has-claimed-its-first-player-before-iowa-s-season-officially-ends-01mar9wc19gk"
-        }
-      ]
-    },
-    {
-      "term": "panthers vs predators",
-      "country": "US",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "2027-01-01T18:10:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlZWU9UlgU_M2ivJapjJvARReyO_D7wzWSo0bLumct7Vl-s5Bjr3YJ1pESlc",
-      "news": [
-        {
-          "title": "Panthers at Predators projected lineups",
-          "source": "NHL.com",
-          "url": "https://www.nhl.com/news/florida-panthers-nashville-predators-game-preview-january-1-2027"
-        },
-        {
-          "title": "Panthers vs Predators Prediction, Pick, NHL Odds for Friday, January 1",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/betting/articles/panthers-vs-predators-prediction-pick-155330000.html"
-        },
-        {
-          "title": "Florida Panthers at Nashville Predators: Game Central, How To Watch, Injury Updates",
-          "source": "Sports Illustrated",
-          "url": "https://www.si.com/nhl/predators/onsi/news/florida-panthers-nashville-predators-game-central-how-watch-injury-updates"
-        }
-      ]
-    },
-    {
-      "term": "historical drama",
-      "country": "US",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "2027-01-01T18:10:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT_ZWhIfGV1JOmXHpU-kVxhlD6giYt0C1JpQhzjaHsIUvUdOMpm3OkwxUNx6EU",
-      "news": [
-        {
-          "title": "Netflix's 6-Episode Historical Drama Miniseries Is So Good, It Demands A Rewatch",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/tv/articles/netflixs-6-episode-historical-drama-220021198.html"
-        },
-        {
-          "title": "10 Years Later, Prime Video's 3-Part Historical Romance Series Is Still a Masterpiece",
-          "source": "Collider",
-          "url": "https://collider.com/victoria-tv-show-prime-video-historical-romance-masterpiece/"
-        },
-        {
-          "title": "The 17 Minutes Cut From A Historical Epic That Changed Everything",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/17-minutes-cut-historical-epic-042600802.html"
-        }
-      ]
-    },
-    {
-      "term": "elon musk spacex shares gift",
-      "country": "US",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:10:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTW4kqZcDwJiDrh2aYOWijIiPGdx8L5dLgQi7wWovB2l6Y1RLBFwfU0Lt7097c",
-      "news": [
-        {
-          "title": "Musk’s Trump Accounts gift reaches 13 million children. An automatic deposit would reach all 70 million",
-          "source": "Fortune",
-          "url": "https://fortune.com/article/trump-accounts-musk-spacex-stock-automatic-deposit-children/"
-        },
-        {
-          "title": "Elon Musk Calls It a Gift ‘From Me Personally’: Here’s What June 14 Means for SpaceX Investors",
-          "source": "Barchart.com",
-          "url": "https://www.barchart.com/story/news/9504481/elon-musk-calls-it-a-gift-from-me-personally-heres-what-june-14-means-for-spacex-investors"
-        },
-        {
-          "title": "Bessent, citing Musk’s deposits, says 4 million more Trump Accounts claimed",
-          "source": "The Hill",
-          "url": "https://thehill.com/homenews/administration/6306081-scott-bessent-elon-musk-trump-accounts-claimed/"
-        }
-      ]
-    },
-    {
-      "term": "buffington iowa football",
-      "country": "US",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:00:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT2a4xi5H-YOkBHy6F-5z-SIFdf8BzsfbmXQ3bfjR03N9pI5jOkT0u6NItxE_M",
-      "news": [
-        {
-          "title": "It’s been a journey for Iowa LB Cam Buffington, from 8-man football to the College Football Playoff",
-          "source": "Chicago Tribune",
-          "url": "https://www.chicagotribune.com/2026/12/30/cam-buffington-iowa-college-football-playoff/"
-        },
-        {
-          "title": "Iowa’s CFP Record-Setter Learned From NFL All-Pro",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/iowa-cfp-record-setter-learned-164406097.html"
-        },
-        {
-          "title": "Photo",
-          "source": "Northwest Arkansas Democrat-Gazette",
-          "url": "https://www.nwaonline.com/photos/2026/dec/29/4568531/"
-        }
-      ]
-    },
-    {
-      "term": "the take netflix",
-      "country": "US",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "2027-01-01T17:50:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSH8656749Xv4XQ3GRV_cKvHi_LslgOnFMiGOqMNKHeHt10ypwytd6mk7PYXfI",
-      "news": [
-        {
-          "title": "Robert Pattinson’s Very R-Rated Heist Thriller Sets Netflix Release Date",
-          "source": "Collider",
-          "url": "https://collider.com/robert-pattinson-thriller-the-take-release-date-netflix-january-2027/"
-        },
-        {
-          "title": "Netflix Brings In James Bond for New 2027 Heist Thriller Releasing in 3 Weeks",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/movies/articles/netflix-brings-james-bond-2027-223012009.html"
-        },
-        {
-          "title": "Netflix Sets January 15 Debut for Robert Pattinson Heist Thriller",
-          "source": "BeritaJejaring.co.id",
-          "url": "https://beritajejaring.co.id/en/netflix-take-january-2027-release"
-        }
-      ]
-    },
-    {
-      "term": "the take movie",
-      "country": "US",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "2027-01-01T17:50:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPV-z2mKekkALgoXRhfUyidrOw_QM_LUXuhLmY56u6ezoPgJar4LNri-CLhIY",
-      "news": [
-        {
-          "title": "Hollywood Minute: January movies bring action, drama and more",
+          "title": "Judge rules Trump Media’s $100,000 early access plan for president’s posts is likely unconstitutional",
           "source": "CNN",
-          "url": "https://www.cnn.com/2027/01/01/entertainment/video/entertainment-showbiz-hollywood-minute-january-movies-artificial-children-blood-beekeeper-lords-war-tangles-iron-boy-air-bud"
-        },
-        {
-          "title": "January Movies Preview: ‘Slayground,’ ‘The Take,’ ‘A Long Winter,’ ‘The Beekeeper 2’ & More",
-          "source": "The Playlist",
-          "url": "https://theplaylist.net/january-movies-slayground-the-take-a-long-winter-20270101/"
-        },
-        {
-          "title": "Poll: Vote For Your Most Anticipated Movies Of January",
-          "source": "Rotten Tomatoes",
-          "url": "https://editorial.rottentomatoes.com/article/most-anticipated-movies-of-january-2027/"
+          "url": "https://www.cnn.com/2026/12/29/politics/trump-truth-social-likely-unconstitutional"
         }
       ]
     },
     {
-      "term": "nfl mock draft 2027",
+      "term": "notre dame coach faith conversion",
+      "country": "US",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "2027-01-01T23:50:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQdC-EJVeskoAMDGemEUxUwdNVRH0gVZ0KO_8mnHxpko_WE8P6HOks-uC3m7tY",
+      "news": [
+        {
+          "title": "Notre Dame HC Marcus Freeman Tried To Keep A Life-Changing Decision Private & The Way Everyone Found Out Is Wild",
+          "source": "NewsBreak: Local News & Alerts",
+          "url": "https://www.newsbreak.com/total-pro-sports-313944020/5103010902555-notre-dame-hc-marcus-freeman-tried-to-keep-a-life-changing-decision-private-the-way-everyone-found-out-is-wild"
+        },
+        {
+          "title": "Notre Dame Coach Marcus Freeman Announced Religion Change",
+          "source": "The Spun",
+          "url": "https://thespun.com/college-football/notre-dame-coach-marcus-freeman-announced-religion-change"
+        },
+        {
+          "title": "Notre Dame HC Marcus Freeman Tried To Keep A Life-Changing Decision Private & The Way Everyone Found Out Is Wild",
+          "source": "Yardbarker",
+          "url": "https://www.yardbarker.com/general_sports/articles/notre_dame_hc_marcus_freeman_tried_to_keep_a_life_changing_decision_private_the_way_everyone_found_out_is_wild/s1_17759_44787241"
+        }
+      ]
+    },
+    {
+      "term": "breaking news",
+      "country": "US",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "2027-01-01T23:50:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTaIggjtPCoVIWqOperwxJ8ISYZce4GGb18nMc0CAlmK4g0h0PrpBYsxTkFhLE",
+      "news": [
+        {
+          "title": "Cuba strike exposes Japan’s caution as Vietnam and Malaysia object",
+          "source": "Yahoo",
+          "url": "https://www.yahoo.com/news/world/articles/cuba-strike-exposes-japan-caution-022112368.html"
+        },
+        {
+          "title": "Japan says U.S., Cuba need to ease tensions through diplomacy",
+          "source": "Japan Today",
+          "url": "https://japantoday.com/category/politics/update1-diplomatic-de-escalation-of-u.s.-cuba-tensions-vital-japan-foreign-chief"
+        },
+        {
+          "title": "BREAKING NEWS: Trump says U.S. struck Iran in missile, aerial and drone attack",
+          "source": "Japan Wire by Kyodo News",
+          "url": "https://english.kyodonews.net/articles/-/96031"
+        }
+      ]
+    },
+    {
+      "term": "alex sarr",
+      "country": "US",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T23:50:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTjQ7KmxKOo7YppImfT9nHD4f1H_NYGHRuKRnnHmax24ZjBpd9ZptYAo8DfE8A",
+      "news": [
+        {
+          "title": "Wizards' Alex Sarr: Listed as available Friday",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/wizards-alex-sarr-listed-as-available-friday/"
+        },
+        {
+          "title": "Alex Sarr DTD For Jan. 1 Against Spurs Due To Thumb Injury",
+          "source": "FanDuel",
+          "url": "https://www.fanduel.com/research/nba/player-news/injuries/alex-sarr-dtd-january-1-2027-against-spurs-thumb"
+        },
+        {
+          "title": "Alex Sarr (thumb) questionable Friday",
+          "source": "FantasyPros",
+          "url": "https://www.fantasypros.com/nba/news/630353/alex-sarr-thumb-questionable-friday.php"
+        }
+      ]
+    },
+    {
+      "term": "oil prices",
+      "country": "US",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "2027-01-01T23:40:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSG1J5NCu47l3tethXrNpBjdqg4uJe7gv-gklM-NalpDoLngWNj7Co2QNuV4DQ",
+      "news": [
+        {
+          "title": "Trump expected to meet with senior officials to discuss next steps as he says Iran is ‘misbehaving’",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2026/12/31/politics/trump-iran-attack-strike"
+        },
+        {
+          "title": "Trump’s Advisers Were Divided Over Renewed Attack",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news/card/trump-s-advisers-were-divided-over-renewed-attack-YedP5LuTreO3xaIcLsp6"
+        },
+        {
+          "title": "Trump says he’s considering new strikes against Cuba and Iran",
+          "source": "NBC News",
+          "url": "https://www.nbcnews.com/politics/donald-trump/trump-considers-new-strikes-cuba-iran-drones-leadership-rcna617392"
+        }
+      ]
+    },
+    {
+      "term": "giants claim carson wentz",
       "country": "US",
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "2027-01-01T17:50:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQZgBLkL2e-2MTwsyxJzwamBXrWEbv7AUlPesNv13-wJ5dqvzxuDYeUTvQ6irk",
+      "publishedAt": "2027-01-01T23:40:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRuHQCtve11QvA8FkrfKfUM7aQ_uGs2n-jSxvlRkUG4AJE4Q9xpvvXj952YjLE",
       "news": [
         {
-          "title": "2027 NFL Mock Draft: Drew Mestemaker Or Austin Simmons No. 1? 4 QBs Go In Top 10",
-          "source": "FOX Sports",
-          "url": "https://www.foxsports.com/stories/nfl/2027-nfl-mock-draft-drew-mestemaker-austin-simmons-no-1-4-qbs-go-top-10"
+          "title": "Giants get an extra benefit from adding Carson Wentz, if they face Vikings in postseason",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/giants-get-an-extra-benefit-from-adding-carson-wentz-if-they-face-vikings-in-postseason"
         },
         {
-          "title": "2027 NFL mock draft roundup as top half of draft order becomes clearer",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/story/sports/nfl/draft/2026/12/31/2027-nfl-mock-draft-roundup/93410186007/"
+          "title": "The Giants claim Carson Wentz off waivers and place J.J. McCarthy on IR",
+          "source": "kare11.com",
+          "url": "https://www.kare11.com/article/syndication/associatedpress/the-giants-claim-carson-wentz-off-waivers-and-place-jj-mccarthy-on-ir/616-13380ffb-49cd-4ae3-b6c1-889e71ed4f5c"
         },
         {
-          "title": "Dolphins Could Strike Gold by Trading No. 1 Pick in 2027 Draft",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/nfl/articles/dolphins-could-strike-gold-trading-200048995.html"
-        }
-      ]
-    },
-    {
-      "term": "reality show",
-      "country": "PT",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:00:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTyR1UYCGg7HFumTHiw4ptV4OLZcryN9AoQkJxGXkUNvgOOVdEd1_eb-IIOcDM",
-      "news": [
-        {
-          "title": "‘Raising The Cannons’ Becomes Netflix’s Biggest New Reality Show Of 2026",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/raising-the-cannons-netflix-biggest-new-reality-show-2026-1237259729/"
-        },
-        {
-          "title": "Netflix’s Polarizing New 8-Part Series Hits A Rare Achievement In 3 Days",
-          "source": "ScreenRant",
-          "url": "https://screenrant.com/netflix-raising-the-cannons-streaming-success-december-2026/"
-        },
-        {
-          "title": "Nick Cannon Called Mariah Carey’s Reality Show ‘Fake.’ Now She’s on His, and It Just Topped Netflix’s U.S. TV Chart",
-          "source": "AOL.com",
-          "url": "https://www.aol.com/articles/nick-cannon-called-mariah-carey-030051000.html"
-        }
-      ]
-    },
-    {
-      "term": "zicky té",
-      "country": "PT",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "2027-01-01T17:50:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSoXqz976c7swaaCs2BmOfRp2yX4SZ5_zsyzbYCfXZl1XQd6tQzyuvHGmuh8ew",
-      "news": [
-        {
-          "title": "Cazaques voltam à carga por Zicky Té em plena fase decisiva da recuperação",
-          "source": "A Bola",
-          "url": "https://www.abola.pt/noticias/cazaques-voltam-a-carga-por-zicky-te-em-plena-fase-decisiva-da-recuperacao-2027010115335596071"
-        },
-        {
-          "title": "Zicky Té mais perto da saída do Sporting: Semey avança pelo pivô",
-          "source": "zerozero.pt",
-          "url": "https://www.zerozero.pt/noticias/zicky-te-mais-perto-da-saida-do-sporting-semey-avanca-pelo-pivo/1300153"
-        },
-        {
-          "title": "Zicky Té recusa oferta de renovação do Sporting e está na mira de emblema europeu",
-          "source": "Bola na Rede",
-          "url": "https://bolanarede.pt/nacional/sporting/zicky-te-recusa-oferta-de-renovacao-do-sporting-e-esta-na-mira-de-emblema-europeu/"
-        }
-      ]
-    },
-    {
-      "term": "feriados 2027",
-      "country": "PT",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T17:50:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQT4dHSiKwqfpQjGISjGa_II0nxUOnzfU_RQR6WXlsZuguBPio-zt7KuF200vc",
-      "news": [
-        {
-          "title": "Calendário para 2027: com estes feriados e pontes é possível ter mais dias de descanso",
-          "source": "SIC Notícias",
-          "url": "https://sicnoticias.pt/pais/2027-01-01-calendario-para-2027-com-estes-feriados-e-pontes-e-possivel-ter-mais-dias-de-descanso-b3aa3b9e"
-        },
-        {
-          "title": "Três dias de férias, 12 de descanso: o calendário de 2027 esconde um truque",
-          "source": "Executive Digest",
-          "url": "https://executivedigest.sapo.pt/tres-dias-de-ferias-12-de-descanso-feriados-2027/"
-        },
-        {
-          "title": "Posse de Lula será feriado ou ponto facultativo? Veja o que muda",
-          "source": "Exame",
-          "url": "https://exame.com/brasil/posse-de-lula-sera-feriado-ou-ponto-facultativo-veja-o-que-muda/"
-        }
-      ]
-    },
-    {
-      "term": "titanic",
-      "country": "PT",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2027-01-01T17:50:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPdE5EZ6i7tBRYD0MUDrzY9Iqxb64UNnMsNLSbMxt8lLGISMf6oI7pSZGx-Dk",
-      "news": [
-        {
-          "title": "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/"
-        },
-        {
-          "title": "Weekend Box Office: Avengers: Doomsday Continues Its Reign Over Christmas Weekend",
-          "source": "Rotten Tomatoes",
-          "url": "https://editorial.rottentomatoes.com/article/weekend-box-office-avengers-doomsday-week-2/"
-        },
-        {
-          "title": "‘Avengers: Doomsday’ Officially Overtakes Another James Cameron Movie 1 Day After Beating ‘Titanic’",
-          "source": "Collider",
-          "url": "https://collider.com/avengers-doomsday-overtakes-avatar-the-way-of-water-black-panther-domestic-box-office-700-million/"
-        }
-      ]
-    },
-    {
-      "term": "gripe",
-      "country": "PT",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T17:30:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRtlKw7fC1qyFBV5mHXQ0DkzCMnO1JqH6wPn0C4t-_qmfD8Sdk_0lCASVy5N4U",
-      "news": [
-        {
-          "title": "Gripe das aves espalha-se: mais três explorações e uma ave selvagem. 28 focos",
-          "source": "ZAP Notícias",
-          "url": "https://zap.aeiou.pt/gripe-aves-mais-focos-confirmados-783487"
-        },
-        {
-          "title": "Número de focos de gripe das aves em Portugal sobe para 28, há 2,4 milhões de animais infectados",
-          "source": "Público",
-          "url": "https://www.publico.pt/2026/12/30/ciencia/noticia/numero-focos-gripe-aves-portugal-sobe-28-ha-24-milhoes-animais-infectados-2199845"
-        },
-        {
-          "title": "Mais dois focos de gripe das aves confirmados e 110.000 animais infetados",
-          "source": "CNN Portugal",
-          "url": "https://cnnportugal.iol.pt/gripe-das-aves/santarem/mais-dois-focos-de-gripe-das-aves-confirmados-e-110-000-animais-infetados/20261228/6b3272190cf29f111c0f8526"
-        }
-      ]
-    },
-    {
-      "term": "tony carreira",
-      "country": "PT",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "2027-01-01T17:00:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUAMeH3HeIRavQgveC3WUho2icdkFXPs9_CnD7wCROV9CoZL3lupNisTLTQ7U",
-      "news": [
-        {
-          "title": "O pacto de aniversário de Tony Carreira e Dolores Aveiro: \"Celebramos juntos, pelos nossos meninos!\"",
-          "source": "Correio da Manhã",
-          "url": "https://www.cmjornal.pt/vidas/detalhe/o-pacto-de-aniversario-de-tony-carreira-e-dolores-aveiro-celebramos-juntos-pelos-nossos-meninos"
-        },
-        {
-          "title": "Tony Carreira celebra 63 anos! A promessa especial de Lili Caneças ao cantor",
-          "source": "Flash.pt",
-          "url": "https://www.flash.pt/celebridades/nacional/detalhe/tony-carreira-celebra-63-anos-a-promessa-especial-de-lili-canecas-ao-cantor"
-        },
-        {
-          "title": "A mensagem de carinho de Lili Caneças para Tony Carreira",
-          "source": "Notícias ao Minuto",
-          "url": "https://www.noticiasaominuto.com/fama/3106810/a-mensagem-de-carinho-de-lili-canecas-para-tony-carreira"
-        }
-      ]
-    },
-    {
-      "term": "jaden umeh",
-      "country": "PT",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "2027-01-01T16:50:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQyMjcmPOgfUHRQ2IVrbZh7ZXKsBuzIlf_84TbS3IXL1H9_R21xmsH1NHZkuP4",
-      "news": [
-        {
-          "title": "Jaden Umeh não renova e Benfica pondera queixa à FIFA",
-          "source": "A Bola",
-          "url": "https://www.abola.pt/noticias/jaden-umeh-nao-renova-e-benfica-pondera-queixa-a-fifa-2027010115240876501"
-        },
-        {
-          "title": "Jaden Umeh entra na reta final de contrato e não vai renovar",
-          "source": "Maisfutebol",
-          "url": "https://maisfutebol.iol.pt/benfica/jaden-umeh/jaden-umeh-entra-na-reta-final-de-contrato-e-nao-vai-renovar"
-        },
-        {
-          "title": "Jaden Umeh recusa renovar com o Benfica e passa a treinar com os Sub-23",
-          "source": "Record",
-          "url": "https://www.record.pt/futebol/futebol-nacional/liga-betclic/benfica/detalhe/jaden-umeh-recusa-renovar-e-passa-a-treinar-com-os-sub-23"
-        }
-      ]
-    },
-    {
-      "term": "campeonato saudita",
-      "country": "PT",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "2027-01-01T16:50:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTLI6TLiDGyLFZPD7c7AjFT4zawzDPSZy587MR1VWDGsjAIvRk8OFahheocjXQ",
-      "news": [
-        {
-          "title": "Jogo de loucos a acabar o ano 'trama' Danilo Pereira e Richard Ríos",
-          "source": "A Bola",
-          "url": "https://www.abola.pt/noticias/jogo-de-loucos-a-acabar-o-ano-trama-danilo-pereira-e-richard-rios-2026123119180640277"
-        },
-        {
-          "title": "Ex-adjunto do Benfica furioso com jogador do Al Ittihad: \"Não pode acontecer!\"",
-          "source": "Maisfutebol",
-          "url": "https://maisfutebol.iol.pt/arabia-saudita/internacional/ex-adjunto-do-benfica-furioso-com-jogador-do-al-ittihad-nao-pode-acontecer"
-        },
-        {
-          "title": "Al Ittihad, de Danilo Pereira, empata com Al Taawoun e deixa escapar vitória nos descontos",
-          "source": "O Jogo",
-          "url": "https://www.ojogo.pt/internacional/artigo/al-ittihad-de-danilo-pereira-empata-com-al-taawoun-e-deixa-escapar-vitoria-nos-descontos/18164608"
-        }
-      ]
-    },
-    {
-      "term": "código da estrada",
-      "country": "PT",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "2027-01-01T16:20:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcStxCyO6rAcPcCfv2Ofd4Qvp4rpMA3LrA4K7Xwgov9xDgQj81qMW-qKGpyHAZU",
-      "news": [
-        {
-          "title": "Sobe para 21 o número de mortos nas estradas durante operação Natal e Ano Novo",
-          "source": "RTP",
-          "url": "https://www.rtp.pt/noticias/pais/sobe-para-21-o-numero-de-mortos-nas-estradas-durante-operacao-natal-e-ano-novo_n1788869"
-        },
-        {
-          "title": "Acidentes nas estradas portuguesas causaram 21 mortes na quadra festiva",
-          "source": "Público",
-          "url": "https://www.publico.pt/2027/01/01/sociedade/noticia/acidentes-estradas-portuguesas-causaram-21-mortes-quadra-festiva-2199937"
-        },
-        {
-          "title": "Passagem de Ano: GNR detetou 326 condutores alcoolizados em apenas quatro horas",
-          "source": "CNN Portugal",
-          "url": "https://cnnportugal.iol.pt/gnr/passagem-de-ano/passagem-de-ano-gnr-detetou-326-condutores-alcoolizados-em-apenas-quatro-horas/20270101/6b37b3bf0cf26fcef58ba62b"
-        }
-      ]
-    },
-    {
-      "term": "al-nassr - al-hilal",
-      "country": "PT",
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "2027-01-01T15:50:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSx3eNBlNI8finxcQJvmuEWmqDEKJx-aSQ7iPzZ5FdoO4X7gMX55vbjrgH_dIU",
-      "news": [
-        {
-          "title": "Al Nassr-Al Hilal: jogo do título no primeiro dia do ano",
-          "source": "A Bola",
-          "url": "https://www.abola.pt/futebol/jogo/al-nassr-al-hilal-11284084/liveblog"
-        },
-        {
-          "title": "O golo que colocou Cristiano Ronaldo e companhia a perder a abrir 2027",
-          "source": "Notícias ao Minuto",
-          "url": "https://www.noticiasaominuto.com/desporto/3107526/o-golo-que-colocou-cristiano-ronaldo-e-companhia-a-perder-a-abrir-2027"
-        },
-        {
-          "title": "Atenção, Ronaldo, Félix e Samú: Al Hilal atualiza situação de Inzaghi antes do dérbi",
-          "source": "SAPO Mag",
-          "url": "https://sapo.pt/artigo/atencao-ronaldo-felix-e-samu-al-hilal-atualiza-situacao-de-inzaghi-antes-do-derbi-6b36babf8a37cc8e25e97a3c"
-        }
-      ]
-    },
-    {
-      "term": "al nassr",
-      "country": "ES",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "2027-01-01T18:10:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqM7AUhGQcoxVuu0bCEOjJkq_t-9b30W2OO1Jw3EV5FtiBLBmmgy87K6bOCqE",
-      "news": [
-        {
-          "title": "Another painful blow: Al-Hilal deprive Al-Nassr of João Félix",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en-in/news/another-painful-blow-al-hilal-deprive-al-nassr-of-joao-felix/blt8d64e88bd596ec47"
-        },
-        {
-          "title": "Licensable picture: New Year celebrations in Barcelona",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/new-year-celebrations-in-barcelona/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX1JDMkJKUEFSODRGRw"
-        },
-        {
-          "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-hilal/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExQzdaMU0"
-        }
-      ]
-    },
-    {
-      "term": "robinio vaz",
-      "country": "ES",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:00:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQ3wdoMRxulYcOTUqqu8t3XIbhPwmgl1rPktR0ovWpl30FHzhKHFAwhX3jrrsU",
-      "news": [
-        {
-          "title": "Derrière la « disparition » de Robinio Vaz, un échec à Hull et un départ très probable",
-          "source": "L'Équipe",
-          "url": "https://www.lequipe.fr/Football/Actualites/Derriere-la-disparition-de-robinio-vaz-un-echec-a-hull-et-un-depart-tres-probable/1754124"
-        },
-        {
-          "title": "«Je ne l’ai pas vu depuis le 19 décembre», l’ancien Marseillais Robinio Vaz est porté disparu",
-          "source": "Foot Mercato",
-          "url": "https://www.footmercato.net/a2356941721011568280-hull-city-lancien-marseillais-robinio-vaz-est-porte-disparu"
-        },
-        {
-          "title": "Robinio Vaz est désormais introuvable pour son entraîneur !",
-          "source": "Le Phocéen",
-          "url": "https://www.lephoceen.fr/infos-om/vdm/robinio-vaz-est-desormais-introuvable-pour-son-entraineur-240697"
-        }
-      ]
-    },
-    {
-      "term": "las pensiones",
-      "country": "ES",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "2027-01-01T17:40:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR5RNdGksZx1r79jSsCe4A9-f_FmMy87zh1MsCNDR4z0MEzLqLdlCgFNvExYls",
-      "news": [
-        {
-          "title": "Un abogado alerta sobre la subida del 3,5% en las pensiones de 2027 desde el 1 de enero: «No se les aplica»",
-          "source": "ABC",
-          "url": "https://www.abc.es/economia/cuentas-corrientes/abogado-alerta-sobre-subida-pensiones-2027-enero-20261230010113-nt.html"
-        },
-        {
-          "title": "La cuenta atrás para jubilarse se alarga en 2027: la edad ordinaria alcanza los 67 años",
-          "source": "El Economista",
-          "url": "https://www.eleconomista.es/economia/noticias/14039941/12/26/la-cuenta-atras-para-jubilarse-se-alarga-en-2027-la-edad-ordinaria-alcanza-los-67-anos.html"
-        },
-        {
-          "title": "Así quedará tu pensión en 2027 si cobras 1.200, 1.500, 2.000 o 3.000 euros al mes",
-          "source": "Las Provincias",
-          "url": "https://www.lasprovincias.es/economia/pensiones/pension-2027--20261227084032-nt.html"
-        }
-      ]
-    },
-    {
-      "term": "arturo pérez-reverte",
-      "country": "ES",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "2027-01-01T17:30:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmQGheM8KfvsbBWjBxcFNM8vwa8HH32KTLSI3ANWwjpuDoB5VEcDoODXu57Cg",
-      "news": [
-        {
-          "title": "Arturo Pérez-Reverte reflexiona sobre la generación de cristal: \"Estamos criando generaciones de jóvenes que no están preparados para cuando venga el iceberg del Titanic\"",
-          "source": "Vanitatis",
-          "url": "https://www.vanitatis.elconfidencial.com/famosos/2026-12-29/arturo-perez-reverte-reflexiona-sobre-la-generacion-de-cristal_4420753/"
-        },
-        {
-          "title": "Arturo Pérez-Reverte, escritor de 75 años: «Todos los chicos de 14 años están enfadados, porque los hemos e...",
-          "source": "OkDiario",
-          "url": "https://okdiario.com/curiosidades/arturo-perez-reverte-escritor-75-anos-todos-chicos-14-anos-estan-enfadados-porque-hemos-educado-mundo-que-no-real-21479255"
-        },
-        {
-          "title": "Arturo Pérez-Reverte: “Estamos educando críos indefensos, ya que están en inferioridad de condiciones que los de otros países. No están preparados para el iceberg del Titanic, están confortados en un mundo irreal”",
-          "source": "Lecturas",
-          "url": "https://www.lecturas.com/actualidad/arturo-perez-reverte-estamos-educando-crios-indefensos-ya-que-estan-inferioridad-condiciones-que-otros-paises-no-estan-preparados-para-iceberg-titanic-estan-confortados-mundo-irreal_203359"
-        }
-      ]
-    },
-    {
-      "term": "narnia",
-      "country": "ES",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T17:10:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQmkGH0DniVmwqi6jri5yxS7ycStm1cJlN1XOWH4TYOqtT8Jo6hW3YXWB83fr4",
-      "news": [
-        {
-          "title": "Star Wars: Starfighter to Frozen 3: 16 of the most exciting films coming up in 2027",
-          "source": "BBC",
-          "url": "https://www.bbc.com/culture/article/20261230-16-of-the-most-exciting-films-coming-up-in-2027"
-        },
-        {
-          "title": "'Narnia' to 'Spaceballs,' here are 32 movies to watch in 2027",
-          "source": "KCRA",
-          "url": "https://www.kcra.com/article/from-narnia-to-spaceballs-here-are-32-of-the-most-anticipated-movies-of-2027/74824657"
-        },
-        {
-          "title": "The Most Anticipated Movies of 2027",
-          "source": "The Hollywood Reporter",
-          "url": "https://www.hollywoodreporter.com/lists/most-anticipated-movies-films-2027/"
-        }
-      ]
-    },
-    {
-      "term": "drew barrymore",
-      "country": "ES",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "2027-01-01T17:00:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQB2svb2vlNVFA7oExXBIpk9wXDGfj3xw4d-Xuo5YZq0rvpxYInGl9W05yJmBM",
-      "news": [
-        {
-          "title": "Drew Barrymore says this face mask gave her ‘a little extra confidence’: ‘So good and glowy’",
-          "source": "Page Six",
-          "url": "https://pagesix.com/2026/12/29/style/drew-barrymore-raved-about-glowbar-face-masks-so-good-and-glowy/"
-        }
-      ]
-    },
-    {
-      "term": "presidente",
-      "country": "ES",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "2027-01-01T17:00:00.000Z",
-      "image": "",
-      "news": []
-    },
-    {
-      "term": "iker casillas",
-      "country": "ES",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "2027-01-01T16:50:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSZAo4wQcOebLbJ8FBKNijJWZyfLbH_mcplgxZuyCpsgeqdfMWT2c-iH4oC9jY",
-      "news": [
-        {
-          "title": "Iker Casillas (45 años): \"Si eso es ser agarrado, pues entonces lo soy. Los caprichos no van conmigo. Me puede gustar mucho un reloj o un coche, pero soy más de otra idea\"",
-          "source": "Heraldo de Aragón",
-          "url": "https://www.heraldo.es/noticias/deportes/futbol/2026/12/27/iker-casillas-ser-agarrado-entonces-soy-caprichos-no-conmigo-gustar-mucho-reloj-coche-soy-otra-idea-2079542.html"
-        },
-        {
-          "title": "Iker Casillas: \"A mí un coche me tiene que llevar y que traer, y a lo mejor prefiero un todoterreno, que es mucho más seguro que un Ferrari\"",
-          "source": "El Confidencial",
-          "url": "https://www.elconfidencial.com/deportes/futbol/2026-12-21/iker-casillas-exfutbolista-de-espana-y-del-real-madrid_4488931/"
-        },
-        {
-          "title": "Iker Casillas prefiere un 4x4 seguro y evita invertir su dinero en bolsa",
-          "source": "MUNDIARIO",
-          "url": "https://www.mundiario.com/gente/iker-casillas-defiende-fama-agarrado-aplica-filosofia-negocios/20261224062309460342.html"
-        }
-      ]
-    },
-    {
-      "term": "schnee",
-      "country": "ES",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2027-01-01T16:50:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSR31slJK1oZUp5wRppLtbgscSc6wprVsDB02hczfbmXAVUjbhvlbxAJzgdWT0",
-      "news": [
-        {
-          "title": "POL-HSK: Gefährliche Driftmanöver im Schnee - Polizei kontrolliert am Wochenende in Winterberg",
-          "source": "Presseportal",
-          "url": "https://www.presseportal.de/blaulicht/pm/65847/6418466"
-        },
-        {
-          "title": "Neujahr im Schnee: Freude in Winterberg, stockender Verkehr auf der Autobahn",
-          "source": "WAZ",
-          "url": "https://www.waz.de/lokales/article414076692/wetter-in-nrw-schnee-sorgt-fuer-verkehrsbehinderungen-auf-a45.html"
-        },
-        {
-          "title": "Polizei plant Sondereinsatz gegen Drifter",
-          "source": "Radio Sauerland",
-          "url": "https://www.radiosauerland.de/artikel/polizei-plant-sondereinsatz-gegen-drifter-2843812"
-        }
-      ]
-    },
-    {
-      "term": "valsemana",
-      "country": "ES",
-      "traffic": "1000+",
-      "trafficValue": 1000,
-      "publishedAt": "2027-01-01T16:30:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRxITh-We_rnnoiuczWTF_IftQ8phSbO7zDp5C-ejuRs9dK8jll9NJ1yIwEAQo",
-      "news": [
-        {
-          "title": "The Department guarantees care for the black grouse in Valsemana and denies layoffs at the Foundation",
-          "source": "Demócrata",
-          "url": "https://www.democrata.es/en/agriculture-food/the-department-guarantees-care-for-the-black-grouse-in-valsemana-and-denies-layoffs-at-the-foundation/"
-        }
-      ]
-    },
-    {
-      "term": "crysencio summerville",
-      "country": "MX",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2027-01-01T18:30:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTAvIOJagqyOjSzsRD3JJxY1afSVsGgGopNcb3_JQ-uEeiIV27pK8JSnpnbiVI",
-      "news": [
-        {
-          "title": "Al Hilal deelt tik uit aan Al Nassr, assist Summerville",
-          "source": "ESPN.nl",
-          "url": "https://www.espn.nl/voetbal/artikel/_/id/17692050/al-hilal-zege-op-al-nassr-assist-summerville-saudi"
-        },
-        {
-          "title": "Al-Hilal wint van Ronaldo's Al-Nassr door assist van Summerville",
-          "source": "VoetbalPrimeur",
-          "url": "https://www.voetbalprimeur.nl/nieuws/2176161/al-hilal-wint-van-ronaldo-s-al-nassr-door-assist-van-summerville.html"
-        },
-        {
-          "title": "Saudi Pro League: Seizoen Live & binnenkort Aflevering 29",
-          "source": "KIJK",
-          "url": "https://www.kijk.nl/programmas/saudi-pro-league/ewVXD24JMr7"
-        }
-      ]
-    },
-    {
-      "term": "burnley - sheffield united",
-      "country": "MX",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T17:50:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR5StyPCeR7aFtPgVZoql-2ZtTVf6XhKnnu0kcSPbk7FTSaZp9bXE9pb3HuI-I",
-      "news": [
-        {
-          "title": "Live Commentary - Burnley vs Sheff Utd | 01.01.2027",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/burnley-vs-sheffield-united/live/560788"
-        },
-        {
-          "title": "A change in attack and defence in United’s predicted XI vs Burnley",
-          "source": "The Star",
-          "url": "https://www.thestar.co.uk/sport/football/sheffield-united/sheffield-united-burnley-new-years-day-9534636"
-        },
-        {
-          "title": "Pick of the stats: Burnley v Sheffield United",
-          "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/general/articles/pick-stats-burnley-v-sheffield-114021214.html"
-        }
-      ]
-    },
-    {
-      "term": "yassine bounou",
-      "country": "MX",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T17:40:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRYYP8L8mBU4b_rsMLgLK7DliCqM7StAaCniSf2SkSWORVcVtgvUx-_1BhDuMU",
-      "news": [
-        {
-          "title": "Video: Ronaldo misses two chances in one minute and causes Bounou booking",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en-za/news/video-ronaldo-misses-two-chances-in-one-minute-and-causes-bounou-booking/blt9575a6562572c98c"
-        },
-        {
-          "title": "Cristiano Ronaldo enters 2027 chasing an unprecedented career milestone vs Al Hilal",
-          "source": "Bolavip US",
-          "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-enters-2027-chasing-an-unprecedented-career-milestone-vs-al-hilal"
-        },
-        {
-          "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-hilal/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExRU5JMVU"
-        }
-      ]
-    },
-    {
-      "term": "posiciones de bristol city contra west ham",
-      "country": "MX",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "2027-01-01T17:30:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDGhq0y0SqxBTsLelp4tmTspqC3HSLdpZAL5GaSmzs14P2tHOs5Dq2uoMT7Vs",
-      "news": [
-        {
-          "title": "Bristol City 1-2 West Ham: Mohamadou Kante scores late winner",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/live/c8044nvd1nvlt"
-        },
-        {
-          "title": "Aaron Ramsey suffers defeat in Bristol City debut as West Ham strike late",
+          "title": "Vikings, with glut of QBs, waive veteran Carson Wentz",
           "source": "ESPN",
-          "url": "https://www.espn.com/soccer/story/_/id/50938820/aaron-ramsey-bristol-city-west-ham"
-        },
-        {
-          "title": "Live Commentary - Burnley vs Sheff Utd | 01.01.2027",
-          "source": "Sky Sports",
-          "url": "https://www.skysports.com/football/burnley-vs-sheffield-united/live/560788"
+          "url": "https://www.espn.com/nfl/story/_/id/50931510/vikings-glut-qbs-waive-veteran-carson-wentz"
         }
       ]
     },
     {
-      "term": "ncaaf",
-      "country": "MX",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2027-01-01T17:30:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrIIE2ty5dDqhtnmKE0kLggZMlI1EBFOHXxMIjuZQeje0L4FFyNSullvY9Ze4",
+      "term": "elijah griffin",
+      "country": "US",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "2027-01-01T23:40:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcR4OmfW83KbVWzjju7ks8qFT10w8C98kd3mBgkSHEbBnmBBqCnFEvp7n9WeTsk",
       "news": [
         {
-          "title": "Eight ejected in ugly Mizzou-Baylor brawl after late onside kick in Texas Bowl",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50935462/seven-ejected-missouri-baylor-brawl-texas-bowl"
+          "title": "Georgia starting defensive lineman Elijah Griffin injured in Peach Bowl against BYU",
+          "source": "247Sports",
+          "url": "https://247sports.com/college/georgia/article/georgia-football-elijah-griffin-injury-update-byu-peach-bowl-295146480/"
         },
         {
-          "title": "Baylor-Missouri on-field fight leads to 8 ejections near end of Texas Bowl",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/7901962/2027/01/01/baylor-missouri-fight-texas-bowl-multiple-ejections/"
-        },
-        {
-          "title": "Baylor player unleashes violent curb stomp during ugly college football brawl and fans want him banned forever",
-          "source": "Fox News",
-          "url": "https://www.foxnews.com/outkick-sports/baylor-player-unleashes-violent-curb-stomp-ugly-college-football-brawl-fans-want-banned-forever"
-        }
-      ]
-    },
-    {
-      "term": "rose bowl 2027",
-      "country": "MX",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T17:20:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSBaH8x4-WHo42g7czgZ_Eoa2NPDp2kQ4TYABfSXw4jbr2VxJueiqV24yAtUAk",
-      "news": [
-        {
-          "title": "Weather Updates",
-          "source": "Tournament of Roses",
-          "url": "https://tournamentofroses.com/weather-updates/"
-        },
-        {
-          "title": "Rose Bowl weather allows teams to scrap usual game-ball rule",
+          "title": "The latest on Georgia football DL Elijah Griffin's injury in Peach Bowl",
           "source": "Yahoo Sports",
-          "url": "https://sports.yahoo.com/college-football/articles/rose-bowl-weather-allows-teams-181012455.html"
+          "url": "https://sports.yahoo.com/college-football/articles/latest-georgia-football-dl-elijah-231336318.html"
         },
         {
-          "title": "El Niño’s Havoc in California Is ‘Just the Beginning,’ Scientists Say",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/2026/12/31/climate/el-nino-atmospheric-river-extreme-weather.html"
+          "title": "Georgia Loses Elijah Griffin to Knee Injury Against BYU",
+          "source": "Peradaban.id",
+          "url": "https://peradaban.id/en/elijah-griffin-knee-injury-byu"
         }
       ]
     },
     {
-      "term": "ollie watkins",
-      "country": "MX",
+      "term": "cher",
+      "country": "PT",
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "2027-01-01T17:10:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcR6ZzTmXLsjgp8h8a1JOB07rfLN249edFyvlzpraRXFmkt95PdguPweA3rmtiA",
+      "publishedAt": "2027-01-01T23:50:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR4YmRk2Ak7EsSzym1-dXoYhwKH-e7IjZDMD6cWuP6SmAPGo5EpQZbje8aQL-c",
       "news": [
         {
-          "title": "“We have to mention…” – Fabrizio Romano teases potential Man United transfer deal",
-          "source": "CaughtOffside",
-          "url": "https://www.caughtoffside.com/2026/12/30/man-united-interested-in-ollie-watkins-transfer-says-romano/"
+          "title": "Cher, 80, Cut Dairy 30 Years Ago and Eats Like People Tied to 29% Lower Death Risk",
+          "source": "Yahoo Health",
+          "url": "https://health.yahoo.com/wellness/healthy-aging/longevity/articles/cher-80-cut-dairy-30-160700717.html"
         },
         {
-          "title": "Fabrizio Romano '100% sure' Man Utd have made concrete approach for Al-Nassr's Mohamed Simakan",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/en/news/500837"
-        },
-        {
-          "title": "Stefan Borson rates Man United's chances of signing Ollie Watkins and Ivan Toney in January",
-          "source": "Football Insider",
-          "url": "https://www.footballinsider247.com/manchester-united/stefan-borson-rates-man-uniteds-chances-of-signing-ollie-watkins-and-ivan-toney-in-january"
-        }
-      ]
-    },
-    {
-      "term": "al nassr",
-      "country": "MX",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "2027-01-01T17:00:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTqM7AUhGQcoxVuu0bCEOjJkq_t-9b30W2OO1Jw3EV5FtiBLBmmgy87K6bOCqE",
-      "news": [
-        {
-          "title": "Another painful blow: Al-Hilal deprive Al-Nassr of João Félix",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en-in/news/another-painful-blow-al-hilal-deprive-al-nassr-of-joao-felix/blt8d64e88bd596ec47"
-        },
-        {
-          "title": "Cristiano Ronaldo enters 2027 chasing an unprecedented career milestone vs Al Hilal",
-          "source": "Bolavip US",
-          "url": "https://bolavip.com/en/soccer/cristiano-ronaldo-enters-2027-chasing-an-unprecedented-career-milestone-vs-al-hilal"
-        },
-        {
-          "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-hilal/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExRU5JMVU"
-        }
-      ]
-    },
-    {
-      "term": "iowa vs notre dame",
-      "country": "MX",
-      "traffic": "5000+",
-      "trafficValue": 5000,
-      "publishedAt": "2027-01-01T16:50:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRUSPNojoBiQgPrH6JIIm7UANY4UPWQaB-dtrJn-5Qa2DVffW6tEyhD439XzFY",
-      "news": [
-        {
-          "title": "Iowa vs. Notre Dame live updates: College Football Playoff Cotton Bowl score, predictions, odds and latest",
-          "source": "The New York Times",
-          "url": "https://www.nytimes.com/athletic/live-blogs/iowa-vs-notre-dame-live-updates-score-college-football-playoff-cotton-bowl-result/GhBIyDwHmyUF/"
-        },
-        {
-          "title": "How to Watch Iowa vs. Notre Dame: CFP Cotton Bowl TV Channel, Live Stream, Time",
-          "source": "FOX Sports",
-          "url": "https://www.foxsports.com/stories/college-football/how-to-watch-iowa-vs-notre-dame-tv-channel-live-stream-time-jan-01-2027"
-        },
-        {
-          "title": "QB Carr '100 percent' in for Irish CFP quarterfinal game with Iowa",
-          "source": "ESPN",
-          "url": "https://www.espn.com/college-football/story/_/id/50933078/cj-carr-notre-dame-cfp-quarterfinal-iowa"
-        }
-      ]
-    },
-    {
-      "term": "arthur sales",
-      "country": "MX",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "2027-01-01T16:40:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSMUpJ09uF_8oLju-C2fspoGOcSg0ySPYOP2EHMcamkmDONJs_oHVoT5-ISOQ",
-      "news": [
-        {
-          "title": "Orlando Pirates coach Abdeslam Ouaddou pays tribute to Arthur Sales",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/en/article/100114875"
-        },
-        {
-          "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/sports/soccer/sundowns-brazilian-forward-sales-dies-after-training-ground-injury-2027-01-01/"
-        },
-        {
-          "title": "Vasco Mourn Academy Graduate Arthur Sales, Dead at 24",
-          "source": "jadwallive.com",
-          "url": "https://jadwallive.com/en/news/24055"
-        }
-      ]
-    },
-    {
-      "term": "misiones",
-      "country": "AR",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2027-01-01T17:30:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTMNP6TAxPL-_G2zIe4Xpo-k-dwfMWeMoJu6BsfYfb_KtCtc3kKQmaFS_9wrek",
-      "news": [
-        {
-          "title": "Fin de Año en Misiones: ¿mesa afuera o habrá que festejar bajo techo?",
-          "source": "Primera Edición",
-          "url": "https://www.primeraedicion.com.ar/nota/101172885/fin-de-ano-en-misiones-mesa-afuera-o-habra-que-festejar-bajo-techo/"
-        },
-        {
-          "title": "Posadas rozó los 41°C de térmica y espera tormentas antes del alivio del jueves",
-          "source": "El Territorio",
-          "url": "https://www.elterritorio.com.ar/noticias/2026/12/29/936465-posadas-rozo-los-41c-de-termica-y-espera-tormentas-antes-del-alivio-del-jueves"
-        },
-        {
-          "title": "Lunes inestable en Misiones: esperan tormentas y temperaturas de hasta 34 °C",
-          "source": "MisionesOnline",
-          "url": "https://misionesonline.net/2026/12/28/tiempo-misiones-132/"
-        }
-      ]
-    },
-    {
-      "term": "leeds",
-      "country": "AR",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2027-01-01T17:20:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcThqYcK-foklxeJvXP1QpcthdE_osuGkqFOj0-Xw7eaBNUUfW3Rxwq2PMWDl_g",
-      "news": [
-        {
-          "title": "Opposition report: In-form Leeds United present a stern start to 2027",
-          "source": "ToffeeWeb",
-          "url": "https://www.toffeeweb.com/season/26-27/news/opposition-report-in-form-leeds-united-present-a-stern-start-to-2027/"
-        },
-        {
-          "title": "Watch: Moises Caicedo's Player of the Matchweek performance v Ipswich",
-          "source": "Premier League",
-          "url": "https://www.premierleague.com/en/video/4815100/watch-moises-caicedos-player-of-the-matchweek-performance-v-ipswich"
-        },
-        {
-          "title": "New Year's Day boost! David Moyes confirms 'fine' Harrison Armstrong and Jack Grealish are ready for Leeds United test",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/david-moyes-harrison-armstrong-jack-grealish-everton-leeds-united/blta715e11b88018e16"
-        }
-      ]
-    },
-    {
-      "term": "manchester united football club",
-      "country": "AR",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T17:00:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQu2829vzg9fHBQVyyzlpKJLl0il2JeHSGNHIrEzy4eO-jB16HYK73mdDPoPLw",
-      "news": [
-        {
-          "title": "Official Statement: JJ Gabriel",
-          "source": "Real Madrid CF | Web Oficial",
-          "url": "https://www.realmadrid.com/en-US/news/club/announcements/comunicado-oficial-jj-gabriel-31-12-2026"
-        },
-        {
-          "title": "JJ Gabriel seals Real Madrid move as Manchester United get fee and sell-on clause",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/football/2026/dec/31/jj-gabriel-seals-real-madrid-move-manchester-united-fee-sell-on-clause"
-        },
-        {
-          "title": "JJ Gabriel transfer: Real Madrid agree deal to sign 16-year-old from Manchester United",
-          "source": "BBC",
-          "url": "https://www.bbc.com/sport/football/articles/cjy566g6ggvro"
-        }
-      ]
-    },
-    {
-      "term": "arthur sales",
-      "country": "AR",
-      "traffic": "2000+",
-      "trafficValue": 2000,
-      "publishedAt": "2027-01-01T16:40:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRSMUpJ09uF_8oLju-C2fspoGOcSg0ySPYOP2EHMcamkmDONJs_oHVoT5-ISOQ",
-      "news": [
-        {
-          "title": "Orlando Pirates coach Abdeslam Ouaddou pays tribute to Arthur Sales",
-          "source": "懂球帝",
-          "url": "https://m.dongqiudi.com/en/article/100114875"
-        },
-        {
-          "title": "Sundowns’ Brazilian forward Sales dies after training-ground injury",
-          "source": "Reuters",
-          "url": "https://www.reuters.com/sports/soccer/sundowns-brazilian-forward-sales-dies-after-training-ground-injury-2027-01-01/"
-        },
-        {
-          "title": "Vasco Mourn Academy Graduate Arthur Sales, Dead at 24",
-          "source": "jadwallive.com",
-          "url": "https://jadwallive.com/en/news/24055"
-        }
-      ]
-    },
-    {
-      "term": "jubilaciones",
-      "country": "AR",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T16:30:00.000Z",
-      "image": "",
-      "news": []
-    },
-    {
-      "term": "comisario",
-      "country": "AR",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T16:20:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQ7bjuD8rTmmigBA79QJPSQG0t8B4rZg15NJIfB-M0fZynMKQ-3BPV1jBgDX7M",
-      "news": [
-        {
-          "title": "La Jefatura dispuso un amplio recambio de destinos en la Policía de La Pampa",
-          "source": "El Diario de la Pampa",
-          "url": "https://www.eldiariodelapampa.com.ar/la-pampa/85166/la-jefatura-dispuso-un-amplio-recambio-de-destinos-en-la-policia-de-la-pampa"
-        },
-        {
-          "title": "Cambios en la Policía pampeana: Tacchini asumirá la conducción en Parera y Jensen será segundo jefe en Realicó",
-          "source": "InfoTec 4.0",
-          "url": "https://infotecrealico.com.ar/contenido/91584/cambios-en-la-policia-pampeana-tacchini-asumira-la-conduccion-en-parera-y-jensen"
-        },
-        {
-          "title": "Importantes cambios en la Policía de General Pico: habrá nuevos jefes en las Comisarías Primera y Tercera-Mira",
-          "source": "En Boca de Todos HD",
-          "url": "https://www.enbocadetodoshd.com.ar/locales/2026/12/26/importantes-cambios-en-la-policia-de-general-pico-habra-nuevos-jefes-en-las-comisarias-primera-y-tercera-mira-120575.html"
-        }
-      ]
-    },
-    {
-      "term": "kiefer sutherland",
-      "country": "AR",
-      "traffic": "100+",
-      "trafficValue": 100,
-      "publishedAt": "2027-01-01T16:10:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQAarXxrM1a1xgB18EtyZCJ2ijz5hwr_Ha9Ky_Ll-fUdI8JrsQTnj2S1Kd5XE0",
-      "news": [
-        {
-          "title": "Actor Kiefer Sutherland facing charges in alleged assault on Uber driver",
-          "source": "BBC",
-          "url": "https://www.bbc.com/news/articles/cmwyynz2qyvlo"
-        },
-        {
-          "title": "Kiefer Sutherland will not face felony charges in alleged assault of rideshare driver, DA says",
-          "source": "NBC News",
-          "url": "https://www.nbcnews.com/pop-culture/pop-culture-news/kiefer-sutherland-will-not-face-felony-charges-alleged-assault-rcna616360"
-        },
-        {
-          "title": "Kiefer Sutherland Case Referred to City Attorney After Alleged Uber Altercation",
-          "source": "TMZ",
-          "url": "https://www.tmz.com/2026/12/24/kiefer-sutherland-case-passed-to-city-attorney/"
-        }
-      ]
-    },
-    {
-      "term": "al-nassr - al hilal",
-      "country": "AR",
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "2027-01-01T15:50:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTSNCDKZQnEvlRi78nR44UPMO-Rhk-1zyqpy5rxa8ObUtWyhYzj0obOaIWxXvM",
-      "news": [
-        {
-          "title": "Licensable picture: Saudi Pro League - Al Nassr v Al Hilal",
-          "source": "Reuters Connect",
-          "url": "https://www.reutersconnect.com/item/saudi-pro-league-al-nassr-v-al-hilal/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX1VQMUVOMTExQjFTMUI"
-        },
-        {
-          "title": "Golden substitute: Sultan Mandash makes Riyadh derby history with number 10",
-          "source": "Goal.com",
-          "url": "https://www.goal.com/en/news/golden-substitute-sultan-mandash-makes-riyadh-derby-history-with-number-10/blt50b4d00202297b23"
-        },
-        {
-          "title": "Taib Highlights Al Hilal Depth and Names Summerville and Felix",
+          "title": "Cher Maintains Plant Focused Diet Linked to Longer Life",
           "source": "cwibc.co.id",
-          "url": "https://cwibc.co.id/en/taib-al-hilal-summerville-felix"
+          "url": "https://cwibc.co.id/en/cher-plant-diet-longevity-research"
+        },
+        {
+          "title": "Cher's Revenge Dress At The 1986 Oscars Stunned The World, But Her Confidence Made It Iconic",
+          "source": "Glam",
+          "url": "https://www.glam.com/2360493/cher-revenge-dress-1986-oscars-confidence-iconic/"
         }
       ]
     },
     {
-      "term": "benjamín vicuña",
-      "country": "AR",
-      "traffic": "500+",
-      "trafficValue": 500,
-      "publishedAt": "2027-01-01T15:20:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSIWtDyYX7-Jz2PH7a_3SQ_Q3f9DDMOKqfwfFgdhz9PAvHlEKj9yQ1eMORXzjg",
+      "term": "catarina miranda",
+      "country": "PT",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "2027-01-01T23:40:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTJqpXOeyAbFb5iGsTYv7xFB9jeb-Zd3Mdh73xQOefTeCPWSepWCDC_qWYOuRo",
       "news": [
         {
-          "title": "Zaira Nara habló del embarazo de la China Suárez y Mauro Icardi: “A veces creo en las coincidencias”",
-          "source": "La Nación",
-          "url": "https://www.lanacion.com.ar/espectaculos/personajes/zaira-nara-hablo-del-embarazo-de-la-china-suarez-y-mauro-icardi-a-veces-creo-en-las-coincidencias-nid22122026/"
+          "title": "Catarina Miranda vence 'Big Brother All Stars' com prémio milionário",
+          "source": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/vidas/detalhe/catarina-miranda-vence-big-brother-all-stars-com-premio-milionario"
         },
         {
-          "title": "Benjamín Vicuña rompió el silencio y habló del embarazo de la China Suárez con Mauro Icardi",
-          "source": "La Nación",
-          "url": "https://www.lanacion.com.ar/espectaculos/benjamin-vicuna-rompio-el-silencio-y-hablo-del-embarazo-de-la-china-suarez-con-mauro-icardi-nid17122026/"
+          "title": "Catarina Miranda é a grande vencedora do Big Brother All Stars",
+          "source": "SAPO Mag",
+          "url": "https://sapo.pt/artigo/catarina-miranda-e-a-grande-vencedora-do-big-brother-all-stars-6b383f778a37cc8e25049ba9"
         },
         {
-          "title": "Zaira Nara rompió el silencio sobre el embarazo de la China Suárez y Mauro Icardi: esto dijo no",
-          "source": "Los Andes",
-          "url": "https://www.losandes.com.ar/espectaculos/zaira-nara-rompio-el-silencio-el-embarazo-la-china-suarez-y-mauro-icardi-esto-dijo-no-n6018735"
+          "title": "Bronca em palco! Pai de Catarina Miranda apela ao fairplay, mas Miguel Vicente recusa abraço (vídeo)",
+          "source": "Portal Impala",
+          "url": "https://www.impala.pt/famosos/nacionais/bronca-em-palco-pai-de-catarina-miranda-apela-ao-fairplay-mas-miguel-vicente-recusa-abraco-video/"
         }
       ]
     },
     {
-      "term": "aerolínea",
+      "term": "euromilhões de sexta-feira",
+      "country": "PT",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-01T23:40:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQw-JJ56LoFDzxROwJPqLNhbvzycV6o3KVZ8qd4uX2IxNiyPgqTwV8PcdDWcRc",
+      "news": [
+        {
+          "title": "Euromilhões: veja aqui se ganhou 28 milhões de euros",
+          "source": "A Bola",
+          "url": "https://www.abola.pt/noticias/euromilhoes-veja-aqui-se-ganhou-28-milhoes-de-euros-2027010120452316447"
+        },
+        {
+          "title": "Veja aqui a primeira chave do Euromilhões sorteada em 2027",
+          "source": "Diário de Notícias",
+          "url": "https://www.dn.pt/sociedade/veja-aqui-a-primeira-chave-do-euromilhes-sorteada-em-2027"
+        },
+        {
+          "title": "Os números do Euromilhões que valem 25 milhões de euros",
+          "source": "Jornal de Notícias",
+          "url": "https://www.jn.pt/nacional/artigo/os-numeros-do-euromilhoes-que-valem-25-milhoes-de-euros/18164826"
+        }
+      ]
+    },
+    {
+      "term": "joana alvarenga",
+      "country": "PT",
+      "traffic": "5000+",
+      "trafficValue": 5000,
+      "publishedAt": "2027-01-01T23:10:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSCnVLeWmFmDsy-zOfZZtCXJzpFcvRVk90J4gCCkY82V071uh0YMz72sWsXm00",
+      "news": [
+        {
+          "title": "Dos concorrentes aos apresentadores: A 24 horas da estreia da Primeira Companhia, revelamos tudo o que já se sabe",
+          "source": "TVI",
+          "url": "https://tvi.iol.pt/primeiracompanhia/maria-cerqueira-gomes/claudio-ramos/dos-concorrentes-aos-apresentadores-e-instrutores-a-24-horas-da-estreia-da-primeira-companhia-revelamos-tudo-o-que-ja-se-sabe"
+        },
+        {
+          "title": "1ª Companhia: Reviravolta! Uma década depois do BB Famosos, não imagina quem acaba de entrar como recruta!",
+          "source": "SAPO Lifestyle",
+          "url": "https://sapo.pt/artigo/1-companhia-reviravolta-uma-decada-depois-do-bb-famosos-nao-imagina-quem-acaba-de-entrar-como-recruta-6b38304ea27590ca0e85eade"
+        },
+        {
+          "title": "Nova edição de \"1.ª Companhia\": Ex-participantes voltam com novo papel",
+          "source": "Notícias ao Minuto",
+          "url": "https://www.noticiasaominuto.com/fama/3106764/nova-edicao-de-1-companhia-ex-participantes-voltam-com-novo-papel"
+        }
+      ]
+    },
+    {
+      "term": "irao",
+      "country": "PT",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "2027-01-01T23:10:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS7zg6HPUD2-RriS1rf80_vssZpx7ehHUregKCzXvu41H38hj9nfoWkjJdTO6w",
+      "news": [
+        {
+          "title": "EUA e Israel voltam a atacar o Irão e terão como alvo o líder supremo",
+          "source": "Expresso",
+          "url": "https://expresso.pt/medio-oriente/conflito/2027-01-01-eua-e-israel-voltam-a-atacar-o-irao-e-terao-como-alvo-o-lider-supremo-33ef27a4"
+        },
+        {
+          "title": "Explosões ouvidas em Teerão e Mashhad",
+          "source": "Público",
+          "url": "https://www.publico.pt/2027/01/01/mundo/noticia/explosoes-ouvidas-teerao-mashhad-nao-sao-conhecidas-causas-2199970"
+        },
+        {
+          "title": "EUA e Israel lançam novos ataques contra o Irão. Explosões ouvidas em várias cidades",
+          "source": "Diário de Notícias",
+          "url": "https://www.dn.pt/internacional/eua-e-israel-lanam-novos-ataques-contra-o-iro-exploses-ouvidas-em-vrias-cidades"
+        }
+      ]
+    },
+    {
+      "term": "idoso",
+      "country": "PT",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "2027-01-01T22:40:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQXHRJiexo_wCWUnOQVfxhVJ6yWKrYRTICeHpUUkYo6uXA0ed1fy-Vgy9xHORM",
+      "news": [
+        {
+          "title": "Tem 89 anos, nasceu naquela casa e agora arrisca perdê-la",
+          "source": "LUSA",
+          "url": "https://sapo.pt/artigo/tem-89-anos-nasceu-naquela-casa-e-agora-arrisca-perde-la-6b382ba0425707e5ab7ea712"
+        },
+        {
+          "title": "Mais um idoso com ordem de despejo em Lisboa: Bloco de Esquerda pede intervenção urgente de Moedas",
+          "source": "Expresso",
+          "url": "https://expresso.pt/poder-local/2027-01-01-mais-um-idoso-com-ordem-de-despejo-em-lisboa-bloco-de-esquerda-pede-intervencao-urgente-de-moedas-1d16c7d0"
+        },
+        {
+          "title": "Montenegro disse que era impossível. Homem cego de 89 anos tem ordem de despejo da casa onde nasceu",
+          "source": "Esquerda.net",
+          "url": "https://www.esquerda.net/artigo/montenegro-disse-que-era-impossivel-homem-cego-de-89-anos-tem-ordem-de-despejo-da-casa-onde"
+        }
+      ]
+    },
+    {
+      "term": "marco fortes",
+      "country": "PT",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "2027-01-01T22:40:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcT8-VUbl8HPN-LG05WWJLtSU2QDDjlslkvX4-r-pseodDXcY0rvTw3KXOQKtKk",
+      "news": [
+        {
+          "title": "Maria Curado Ribeiro na 1.ª Companhia: Filha de Rita Ribeiro aceita desafio da TVI",
+          "source": "Infocul",
+          "url": "https://infocul.pt/maria-curado-ribeiro-na-1-a-companhia-filha-de-rita-ribeiro-aceita-desafio-da-tvi/"
+        },
+        {
+          "title": "1ª Companhia: Marco Fortes, o atleta olímpico vai para a tropa da TVI",
+          "source": "Dioguinho",
+          "url": "https://dioguinho.com/1a-companhia-marco-fortes-o-atleta-olimpico-vai-para-a-tropa-da-tvi/"
+        },
+        {
+          "title": "“1.ª Companhia”: Maria Curado Ribeiro e Marco Fortes são recrutas",
+          "source": "Hiper Fm",
+          "url": "https://www.hiper.fm/1-a-companhia-maria-curado-ribeiro-e-marco-fortes-sao-recrutas/"
+        }
+      ]
+    },
+    {
+      "term": "frança",
+      "country": "PT",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-01T22:30:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSn6skB38ABJ_Z8n8E2TC80U4_xMyc2NrKp28NoKg4HCu9gaxWVEICLQlvehJk",
+      "news": [
+        {
+          "title": "Tempestade deixa mais de meio milhão de casas sem eletricidade em França",
+          "source": "RTP",
+          "url": "https://www.rtp.pt/noticias/mundo/tempestade-deixa-mais-de-meio-milhao-de-casas-sem-eletricidade-em-franca_n1788934"
+        },
+        {
+          "title": "Depressão Eric deixa 550 mil sem luz em França e traz chuva para Portugal",
+          "source": "Diário de Notícias",
+          "url": "https://www.dn.pt/internacional/depresso-eric-deixa-550-mil-sem-luz-em-frana-e-traz-chuva-para-portugal"
+        },
+        {
+          "title": "Depressão Éric provoca dois feridos graves, rajadas de 177 km/h e deixa 550 mil sem luz em França",
+          "source": "CNN Portugal",
+          "url": "https://cnnportugal.iol.pt/depressao-eric/550-mil-clientes/depressao-eric-provoca-dois-feridos-graves-rajadas-de-177-km-h-e-deixa-550-mil-sem-luz-em-franca/20270101/6b37fae50cf2bb75e800f53c"
+        }
+      ]
+    },
+    {
+      "term": "wizards - spurs",
+      "country": "PT",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T22:20:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQMidV-f1fCJn6fpnMQ1cdcTMZLOPV_ueyq5zeihNyIzOnJpQCso85UYzpHlGk",
+      "news": [
+        {
+          "title": "San Antonio Spurs vs Washington Wizards Prediction, Picks & Odds | NBA Friday",
+          "source": "Sportsgambler",
+          "url": "https://www.sportsgambler.com/betting-tips/basketball/san-antonio-spurs-vs-washington-wizards-prediction-odds-6020089/"
+        },
+        {
+          "title": "It’s time for Basketball: San Antonio Spurs at Washington Wizards",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/time-basketball-san-antonio-spurs-213000917.html"
+        },
+        {
+          "title": "Kalshi Promo Code WCPVIP: Get $55 Bonus for New Year’s Day NBA (Jan. 1)",
+          "source": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/801258/kalshi-promo-code-wcpvip-55-bonus-new-years-day-nba-january-1-2027/"
+        }
+      ]
+    },
+    {
+      "term": "claudio ramos",
+      "country": "PT",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T21:40:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTVpHsYCUUU5apDuIGdiXKElug02NnttZ_TEaVLx6g57FHMgQ5khqcjnhOBsDk",
+      "news": [
+        {
+          "title": "Ágata Rodrigues espera o primeiro filho: \"Foi uma surpresa\"",
+          "source": "Correio da Manhã",
+          "url": "https://www.cmjornal.pt/vidas/detalhe/agata-rodrigues-espera-o-primeiro-filho-foi-uma-surpresa"
+        },
+        {
+          "title": "Cláudio Ramos surpreende ao revelar que apresentadora quer ver na TVI: “Gostava muito”",
+          "source": "Portal Impala",
+          "url": "https://www.impala.pt/famosos/nacionais/claudio-ramos-surpreende-ao-revelar-que-apresentadora-quer-ver-na-tvi-gostava-muito/"
+        },
+        {
+          "title": "Conhecida apresentadora está grávida! As imagens especiais para anunciar a novidade",
+          "source": "SAPO Lifestyle",
+          "url": "https://sapo.pt/artigo/conhecida-apresentadora-esta-gravida-as-imagens-especiais-para-anunciar-a-novidade-6b2fa63a8a37cc8e2558900c"
+        }
+      ]
+    },
+    {
+      "term": "cnn",
+      "country": "ES",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQOAg_4jrF8_x5sPH8z_SBLUX21k9unPFAW7iPsz3xoC7BWz_r8HVf-3VCJPgg",
+      "news": [
+        {
+          "title": "Andy Cohen and Anderson Cooper Host New Year’s Eve Live in N.Y.C., Plus Hailey Bieber and More",
+          "source": "People.com",
+          "url": "https://people.com/star-tracks-friday-january-1-2027-new-celebrity-photos-updated-daily-12436882"
+        },
+        {
+          "title": "Ringing in the New Year with Andy Cohen and Anderson Cooper",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2027/01/01/us/video/ringing-in-the-new-year-with-andy-cohen-and-anderson-cooper-digvid"
+        },
+        {
+          "title": "What Time Is CNN’s ‘New Year’s Eve Live’ 2027? How To Watch Andy And Anderson’s Boozy Special",
+          "source": "Forbes",
+          "url": "https://www.forbes.com/sites/monicamercuri/2026/12/31/what-time-is-cnns-new-years-eve-live-how-to-watch-andy-and-andersons-boozy-special/"
+        }
+      ]
+    },
+    {
+      "term": "mercado de fichajes",
+      "country": "ES",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTDAJGjGJjuFYmx-bi3Pe_7zyFV01gRcbk4I-rpAohLnHycn8EdmE5n-yFF1Js",
+      "news": [
+        {
+          "title": "Mercado de fichajes de invierno, en directo | Altas, bajas y última hora hoy en vivo",
+          "source": "MARCA",
+          "url": "https://www.marca.com/futbol/mercado-fichajes/2026/12/28/6b321d7406320bee026e1b03-directo.html"
+        },
+        {
+          "title": "Mercado de fichajes, en directo: rumores, altas y bajas de LaLiga, Premier, Serie A...",
+          "source": "Diario AS",
+          "url": "https://as.com/futbol/internacional/mercado-de-fichajes-en-directo-rumores-altas-y-bajas-de-laliga-premier-serie-a-f202612-d-29/"
+        },
+        {
+          "title": "Mercado de fichajes de fútbol, en directo hoy | Traspasos, cesiones y rumores en vivo y online",
+          "source": "Mundo Deportivo",
+          "url": "https://www.mundodeportivo.com/futbol/fichajes/20261228/1004267129/mercado-fichajes-futbol-directo-hoy-traspasos-cesiones-rumores.html"
+        }
+      ]
+    },
+    {
+      "term": "bancos europeos cortan banca online",
+      "country": "ES",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "2027-01-01T23:40:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRtZ32tzPAXDad5FCLkWndZx6FhfRyf5MdUD-zkglxgZSf5vKMj3KvJwGK8Yos",
+      "news": [
+        {
+          "title": "European banks shut off online services as cyberattacks surge",
+          "source": "The Record from Recorded Future News",
+          "url": "https://therecord.media/european-banks-shut-online-services-amid-ai-fears"
+        },
+        {
+          "title": "Belgian and Dutch banks continue to limit services due to cyber threats",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/technology/belgian-dutch-banks-continue-limit-services-due-cyber-threats-2026-12-30/"
+        },
+        {
+          "title": "Dutch Banks Facing ‘Sharp Increase’ in Cyber Incidents, DNB Says",
+          "source": "Bloomberg",
+          "url": "https://www.bloomberg.com/news/articles/2026-12-31/dutch-banks-facing-sharp-increase-in-cyber-incidents-dnb-says"
+        }
+      ]
+    },
+    {
+      "term": "spurs",
+      "country": "ES",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T23:10:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQht8_4EEoX2PHV0alb7V0X7lcgHg0SJybYE1_L1QX4gFJGD-doE9ZZldmNLvc",
+      "news": [
+        {
+          "title": "Ja’Kobi dialed from deep in his first career start 🎯 #spurs #nba",
+          "source": "BVM Sports",
+          "url": "https://bvmsports.com/2027/01/01/jakobi-dialed-from-deep-in-his-first-career-start-%F0%9F%8E%AF-spurs-nba/"
+        },
+        {
+          "title": "[ＬＩＶＥＳｔｒｅａｍ]!!] NBA at the Wizards vs Spurs Live Streams",
+          "source": "Buttondown",
+          "url": "https://buttondown.com/aznewz/archive/livestream-nba-at-the-wizards-vs-spurs-live/"
+        },
+        {
+          "title": "Kalshi Promo Code WCPVIP: Get $55 Bonus for New Year’s Day NBA (Jan. 1)",
+          "source": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/801258/kalshi-promo-code-wcpvip-55-bonus-new-years-day-nba-january-1-2027/"
+        }
+      ]
+    },
+    {
+      "term": "cuba estados unidos",
+      "country": "ES",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "2027-01-01T22:50:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTEh8w4Fk0ZiBDBRpXk2w7KwH9vO6UwMhzC_wSzTzPO8eF6B23A_AqRs_3LXAE",
+      "news": [
+        {
+          "title": "La ONU escenifica el aislamiento internacional de Trump en su ataque a Cuba",
+          "source": "EL PAÍS",
+          "url": "https://elpais.com/america/2026-12-29/la-onu-escenifica-el-aislamiento-internacional-de-trump-en-su-ataque-a-cuba.html"
+        },
+        {
+          "title": "Ataque de EE.UU. a Cuba, hoy en directo | Última hora de la ofensiva de Trump en La Habana, situación y reacciones",
+          "source": "La Vanguardia",
+          "url": "https://www.lavanguardia.com/internacional/20261230/11719052/ataque-estados-unidos-cuba-trump-la-habana-ultima-hora-hoy-en-directo.html"
+        },
+        {
+          "title": "Cómo Trump llegó a la conclusión de lanzar un disparo de advertencia contra Cuba tras una campaña de presión de 12 meses",
+          "source": "El Mundo",
+          "url": "https://www.elmundo.es/internacional/2026/12/29/6b33c84cfc6c83b4148b4588.html"
+        }
+      ]
+    },
+    {
+      "term": "el base estadounidense johnny davis confirma su fichaje por el real madrid de baloncesto tras finalizar su etapa en el korfez basket",
+      "country": "ES",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T22:50:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSUKI6A_iX-jIXADS2dQ7-lL6Qqt3oyKScSFt_m7p6eqbJ4xOcUfM_fDVq6klY",
+      "news": [
+        {
+          "title": "2022 NBA Draft top-10 pick confirms his move to Real Madrid",
+          "source": "BasketNews.com",
+          "url": "https://basketnews.com/news-262257-johnny-davis-confirms-his-move-to-real-madrid.html"
+        },
+        {
+          "title": "Johnny Davis joins Real Madrid after his NBA career",
+          "source": "KarloBag.eu",
+          "url": "https://karlobag.eu/en/sports/johnny-davis-confirms-real-madrid-move-as-former-nba-tenth-draft-pick-prepares-f-4o737/"
+        },
+        {
+          "title": "Real Madrid Eyes Johnny Davis from Turkish League",
+          "source": "piratasdelbasket",
+          "url": "https://piratasdelbasket.net/en/real-madrid-eyes-johnny-davis-from-turkish-league"
+        }
+      ]
+    },
+    {
+      "term": "luke littler",
+      "country": "ES",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "2027-01-01T22:30:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSyYUYR02tiS4mycp4_uUZu2gVjQFiI0CrwNjrdNn4Cu22devQrG-wCa6HFSfQ",
+      "news": [
+        {
+          "title": "World Darts Championship results: Smith dominates Anderson to face Joyce in semis",
+          "source": "BBC",
+          "url": "https://www.bbc.com/sport/darts/articles/cqdjj9g7pgg3o"
+        },
+        {
+          "title": "PDC world darts quarter-finals: Littler outfights Cross to set up semi-final clash with Humphries – live",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/sport/live/2027/jan/01/pdc-world-darts-quarter-finals-live-luke-littler-gary-anderson-ross-smith-luke-humphries"
+        },
+        {
+          "title": "World Darts Championship: Luke Littler books Luke Humphries semi-final after beating Rob Cross in Alexandra Palace thriller",
+          "source": "Sky Sports",
+          "url": "https://www.skysports.com/darts/news/13629113/world-darts-championship-luke-littler-books-luke-humphries-semi-final-after-beating-rob-cross-in-alexandra-palace-thriller"
+        }
+      ]
+    },
+    {
+      "term": "noticias granada",
+      "country": "ES",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "2027-01-01T22:00:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT54zL38pkj6QKA8BLiFL54dQFh7R-7zTMP8dqZWogi6NL3eyLeJUoc1fqpAdY",
+      "news": [
+        {
+          "title": "Unconfirmed earthquake or seismic-like event: 12 km south of Granada, Granada, Andalusia, Spain, Friday, Jan 1, 2027, at 08:14 pm (GMT +1)",
+          "source": "Volcano Discovery",
+          "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/24025842/quake-felt-Jan-1-2027-Near-Granada-Andalusia-Spain.html"
+        },
+        {
+          "title": "Minor mag. 1.0 earthquake - Spain: SE Armilla.Gr on Friday, Jan 1, 2027, at 06:25 pm (GMT +1)",
+          "source": "Volcano Discovery",
+          "url": "https://www.volcanodiscovery.com/earthquakes/quake-info/24025669/mag1quake-Jan-1-2027-Spain-SE-ArmillaGr.html"
+        },
+        {
+          "title": "Seismic-like event, possible earthquake, reported a few minutes ago near Granada, Andalusia, Spain",
+          "source": "Volcano Discovery",
+          "url": "https://www.volcanodiscovery.com/earthquakes/news/463535/Seismic-like-event-possible-earthquake-reported-a-few-minutes-ago-near-Granada-Andalusia-Spain.html"
+        }
+      ]
+    },
+    {
+      "term": "virus gripe",
+      "country": "ES",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "2027-01-01T21:40:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRmo5OpywxTKqqnQuTaicoeHsAYTMTQL0ebZ_-Q_CzPPftTqGk-6dErHEOwL1s",
+      "news": [
+        {
+          "title": "La \"gripe sin gripe\" que llena las Urgencias: el cóctel de virus que dispara un 22% las hospitalizaciones",
+          "source": "Redacción Médica",
+          "url": "https://www.redaccionmedica.com/politica/sanidad-hoy/20261229/la-gripe-sin-que-llena-las-urgencias-el-coctel-de-virus-dispara-un-hospitalizaciones/369316_0.html"
+        },
+        {
+          "title": "Salud llama a aplazar las visitas en Nochevieja ante síntomas de gripe",
+          "source": "NueveCuatroUno",
+          "url": "https://nuevecuatrouno.com/2026/12/29/salud-gripe-duplica-hospitalizaciones-rioja-nochevieja/"
+        },
+        {
+          "title": "Aumentan las infecciones respiratorias en España y sube la tasa de hospitalizaciones",
+          "source": "Diario Público",
+          "url": "https://www.publico.es/sociedad/sanidad/aumentan-infecciones-respiratorias-espana-sube-tasa-hospitalizaciones.html"
+        }
+      ]
+    },
+    {
+      "term": "wizards - spurs",
+      "country": "ES",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "2027-01-01T21:30:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRrHvJ08NErtKR7nDfheo_0YPoxGZ8dHPv-3VhZP4mzRqT8q1A-6j8blFlfH9k",
+      "news": [
+        {
+          "title": "[ＬＩＶＥＳｔｒｅａｍ]!!] NBA at the Wizards vs Spurs Live Streams",
+          "source": "Buttondown",
+          "url": "https://buttondown.com/aznewz/archive/livestream-nba-at-the-wizards-vs-spurs-live/"
+        },
+        {
+          "title": "Kalshi Promo Code WCPVIP: Get $55 Bonus for New Year’s Day NBA (Jan. 1)",
+          "source": "Washington City Paper",
+          "url": "https://washingtoncitypaper.com/article/801258/kalshi-promo-code-wcpvip-55-bonus-new-years-day-nba-january-1-2027/"
+        },
+        {
+          "title": "Spurs Wizards Basketball",
+          "source": "Idaho State Journal",
+          "url": "https://www.idahostatejournal.com/sports/national/spurs-wizards-basketball/image_647dd00f-06dc-5ac3-9920-db02b347f9ca.html"
+        }
+      ]
+    },
+    {
+      "term": "san antonio spurs",
+      "country": "MX",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-02T00:10:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcRnhSmF1FAj1XKP0hHr8RKp7J_rl9yNJcuXZLmmaDeQjK0lN2jdLrdxbGNF7c0",
+      "news": [
+        {
+          "title": "Licensable picture: Polar Bear Plunge participants sprint to the water during the Polar Bear Plunge, Friday, January 1, 2027, in Sheboygan, Wis.",
+          "source": "Reuters Connect",
+          "url": "https://www.reutersconnect.com/item/polar-bear-plunge-participants-sprint-to-the-water-during-the-polar-bear-plunge-friday-january-1-2027-in-sheboygan-wis/dGFnOnJldXRlcnMuY29tLDIwMjc6bmV3c21sX01UMVVTQVRPREFZMzA2OTc3NTM"
+        },
+        {
+          "title": "Smith-Njigba keeps pace for single-season receiving record with 121 yards",
+          "source": "ESPN",
+          "url": "https://www.espn.com/nfl/story/_/id/50882736/jsn-torches-all-pro-mcduffie-keeps-pace-all-record"
+        },
+        {
+          "title": "Jaxon Smith-Njigba, Emanuel Wilson help Seahawks move closer to playoffs, put Rams on brink of elimination from postseason race",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nfl/live/seahawks-rams-score-live-updates-highlights-stats-week-16-christmas-000506278.html"
+        }
+      ]
+    },
+    {
+      "term": "aj dybantsa",
+      "country": "MX",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR3V3xx6nxESG_78BPZFPqAfvWaL3YvFZGZXi6qNJM_d1RUPSN1HsSA87OgRH0",
+      "news": [
+        {
+          "title": "Wizards rumors: How AJ Dybantsa really feels about Draymond Green after Anthony Davis trade",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/wizards-rumors-aj-dybantsa-really-160709713.html"
+        },
+        {
+          "title": "Don't expect AJ Dybantsa and Draymond Green to play together",
+          "source": "BYU Cougars Wire",
+          "url": "https://byucougarswire.usatoday.com/story/sports/college/cougars/mens-basketball/2026/12/30/aj-dybantsa-watch-draymond-green-leave-washington-wizards/93421917007/"
+        },
+        {
+          "title": "Dybantsa Wants Draymond Green to Mentor Him in Washington",
+          "source": "Peradaban.id",
+          "url": "https://peradaban.id/en/dybantsa-green-wizards-mentorship"
+        }
+      ]
+    },
+    {
+      "term": "estadísticas de jugadores de partidos de washington wizards contra spurs",
+      "country": "MX",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T23:30:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQhJ1I03gCBYgST0AVcP6ycwhnYF8cVr1N1pwC21R10RSPJaJedRNTDYcTaQko",
+      "news": [
+        {
+          "title": "Spurs vs Wizards Game Overview, Match Player Stats, Injuries, Records - NBA Game on January 01, 2027",
+          "source": "Covers.com",
+          "url": "https://www.covers.com/sport/basketball/nba/matchup/388972"
+        },
+        {
+          "title": "Bulldogs to Host ETSU Saturday to Open New Year",
+          "source": "Samford University Athletics",
+          "url": "https://samfordsports.com/news/2027/1/1/mens-basketball-bulldogs-to-host-etsu-saturday-to-open-new-year"
+        },
+        {
+          "title": "Ward’s 21 and Mason’s last-second shot help East Tennessee State knock off Mercer 82-80",
+          "source": "WJHL",
+          "url": "https://www.wjhl.com/sports/college-sports-2/etsu-bucs/wards-21-and-masons-last-second-shot-help-east-tennessee-state-knock-off-mercer-82-80/"
+        }
+      ]
+    },
+    {
+      "term": "bill gates",
+      "country": "MX",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-01T23:30:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSaT4g_o_QDgIQqe3sNOdASEgArl-NEJ-OFGhkdiHZ6I6LHcb7ZUMy0bjUKxrQ",
+      "news": [
+        {
+          "title": "Bill Gates Reveals What Made Steve Jobs 'Genius' — and Why He Was Unlike Anyone Else",
+          "source": "NewsBreak: Local News & Alerts",
+          "url": "https://www.newsbreak.com/benzinga-520061/5102405686052-bill-gates-reveals-what-made-steve-jobs-genius-and-why-he-was-unlike-anyone-else"
+        },
+        {
+          "title": "Bill Gates Shares 5 Books That Made His 2026 Better: From Steve Jobs to Warren Buffett",
+          "source": "Benzinga",
+          "url": "https://www.benzinga.com/news/education/26/12/64440989/bill-gates-shares-5-books-that-made-his-2026-better-from-steve-jobs-to-warren-buffett"
+        },
+        {
+          "title": "Before Steve Jobs was a tech icon, he was a flop. Bill Gates says this book explains what changed",
+          "source": "The Star",
+          "url": "https://www.thestar.com.my/tech/tech-news/2026/12/26/before-steve-jobs-was-a-tech-icon-he-was-a-flop-bill-gates-says-this-book-explains-what-changed"
+        }
+      ]
+    },
+    {
+      "term": "trae young",
+      "country": "MX",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-01T23:20:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQmTcxSiZGqHDrYe82PIM0sC6hDCF5V_2C3GRaLyUdHqUD10BHyQLF4LS9CEFY",
+      "news": [
+        {
+          "title": "‘Will Regret for a Long, Long Time’ — ESPN Insider Hints Trae Young Trade Was Wizards’ Real Mistake",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/nba/articles/regret-long-long-time-espn-214238486.html"
+        },
+        {
+          "title": "How the Wizards can get out from under their Trae Young mistake",
+          "source": "FanSided",
+          "url": "https://fansided.com/nba/how-the-wizards-can-get-out-from-under-their-trae-young-mistake"
+        },
+        {
+          "title": "Wizards Explore Trade Options to Move Trae Young Contract",
+          "source": "Limapagi",
+          "url": "https://www.limapagi.id/en/wizards-trae-young-trade-options"
+        }
+      ]
+    },
+    {
+      "term": "iran",
+      "country": "MX",
+      "traffic": "2000+",
+      "trafficValue": 2000,
+      "publishedAt": "2027-01-01T23:10:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQ1_SGARt5lHF9LrAiw5Sw7VmlTxvoVjkH5xgOm-g5yC-gNW80KxIR6xD3l29k",
+      "news": [
+        {
+          "title": "U.S., Israel Launch New Strikes on Iran",
+          "source": "WSJ",
+          "url": "https://www.wsj.com/livecoverage/us-iran-war-latest-news"
+        },
+        {
+          "title": "Iranian state media reports explosions in Tehran and other cities as US-Iran tensions ratchet up",
+          "source": "AP News",
+          "url": "https://apnews.com/article/iran-us-strikes-explosions-3bc20ac4ffa4604c708d16c3c0dfce1a"
+        },
+        {
+          "title": "Trump says the U.S. has launched airstrikes against Iran",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2027/01/01/us-launches-airstrikes-against-iran.html"
+        }
+      ]
+    },
+    {
+      "term": "lionel messi",
+      "country": "MX",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T23:10:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcS3YKQv-Qhi-wMzaYDFa6aCi4ErjUk2iFpttOLRGPvzo-6-NUNnOfnL4NSaJYE",
+      "news": [
+        {
+          "title": "What titles can Cristiano Ronaldo and Lionel Messi win for the first time in 2027?",
+          "source": "Bolavip US",
+          "url": "https://bolavip.com/en/soccer/what-titles-can-cristiano-ronaldo-and-lionel-messi-win-for-the-first-time-in-2027"
+        },
+        {
+          "title": "Cristiano Ronaldo tips Barcelona teenage superstar to spearhead football's next generation: 'Fans will follow them as role models'",
+          "source": "Barca Universal",
+          "url": "https://barcauniversal.com/cristiano-ronaldo-tips-barcelona-teenage-superstar-to-spearhead-footballs-next-generation-fans-will-follow-them-as-role-models/"
+        },
+        {
+          "title": "Cristiano Ronaldo Says He and Lionel Messi Will 'Retire Soon,' Backs New Stars",
+          "source": "FOX Sports",
+          "url": "https://www.foxsports.com/stories/soccer/cristiano-ronaldo-lionel-messi-retirement-portugal-al-nassr"
+        }
+      ]
+    },
+    {
+      "term": "ja'kobi gillespie",
+      "country": "MX",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T22:50:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw4TIJ6RWkCKlAUuP-SAhe91SgX1BQPMchnRWT1h8zLBbUI8-KH_qQD5bv2Oo",
+      "news": [
+        {
+          "title": "SAS: Gillespie, Harper, Vassell, Bryant, Wemby",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/sas-gillespie-harper-vassell-bryant-wemby"
+        },
+        {
+          "title": "Spurs' Ja'Kobi Gillespie: Starting Friday in Washington",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-jakobi-gillespie-starting-friday-in-washington/"
+        },
+        {
+          "title": "What We Learned from the Spurs win over the Grizzlies",
+          "source": "Pounding The Rock",
+          "url": "https://www.poundingtherock.com/spurs-analysis/112987/what-we-learned-from-the-spurs-win-over-the-grizzlies"
+        }
+      ]
+    },
+    {
+      "term": "dylan harper",
+      "country": "MX",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T22:50:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTw4TIJ6RWkCKlAUuP-SAhe91SgX1BQPMchnRWT1h8zLBbUI8-KH_qQD5bv2Oo",
+      "news": [
+        {
+          "title": "SAS: Gillespie, Harper, Vassell, Bryant, Wemby",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/sas-gillespie-harper-vassell-bryant-wemby"
+        },
+        {
+          "title": "Carter Bryant News: Will start Friday",
+          "source": "RotoWire",
+          "url": "https://www.rotowire.com/basketball/headlines/carter-bryant-news-will-start-friday-546670"
+        },
+        {
+          "title": "Spurs' Carter Bryant: Will start Friday",
+          "source": "CBS Sports",
+          "url": "https://www.cbssports.com/fantasy/basketball/news/spurs-carter-bryant-will-start-friday/"
+        }
+      ]
+    },
+    {
+      "term": "spurs",
+      "country": "MX",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "2027-01-01T22:40:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQht8_4EEoX2PHV0alb7V0X7lcgHg0SJybYE1_L1QX4gFJGD-doE9ZZldmNLvc",
+      "news": [
+        {
+          "title": "Ja’Kobi dialed from deep in his first career start 🎯 #spurs #nba",
+          "source": "BVM Sports",
+          "url": "https://bvmsports.com/2027/01/01/jakobi-dialed-from-deep-in-his-first-career-start-%F0%9F%8E%AF-spurs-nba/"
+        },
+        {
+          "title": "Spurs, NBA's best at 30-0 before New Year, face Wizards after Anthony Davis trade to Warriors",
+          "source": "懂球帝",
+          "url": "https://m.dongqiudi.com/en/news/570059"
+        },
+        {
+          "title": "NBA Matchups: January 1",
+          "source": "Establish The Run",
+          "url": "https://establishtherun.com/nba-matchups-january-1-4/"
+        }
+      ]
+    },
+    {
+      "term": "fecha de cobro anses",
       "country": "AR",
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "2027-01-01T15:20:00.000Z",
+      "publishedAt": "2027-01-01T23:50:00.000Z",
       "image": "",
       "news": []
     },
     {
-      "term": "eastenders tonight",
-      "country": "GB",
+      "term": "nicolás domínguez",
+      "country": "AR",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-01T23:50:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTi62bXdfnBK2IN7BOJ3PVT-4pKfXJgFeFj4ASjz-qOQKwifWb5H77vg7MIdrk",
+      "news": [
+        {
+          "title": "Nicolás Domínguez reveló que recibió un llamado de River y anticipó que hará en su futuro",
+          "source": "La Página Millonaria",
+          "url": "https://lapaginamillonaria.com/river-plate/nicolas-dominguez-revelo-que-recibio-un-llamado-de-river-y-anticipo-que-hara-en-su-futuro"
+        },
+        {
+          "title": "Fue campeón con Messi, Ponzio lo quiere y contó qué pasó cuando lo llamó River",
+          "source": "El Intransigente",
+          "url": "https://elintransigente.com/2026/12/29/fue-campeon-messi-ponzio-quiere-conto-paso-cuando-llamo-river/"
+        },
+        {
+          "title": "River apuntó a un volante, pero le cerró la puerta: “Mi idea es seguir en Europa”",
+          "source": "Soy del Millo",
+          "url": "https://soydelmillo.com/mercado-de-pases/2026/12/29/river-apunto-volante-europa/"
+        }
+      ]
+    },
+    {
+      "term": "alpine f1 team",
+      "country": "AR",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T23:40:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcQL81avVC7z8_rwvBoC9TgG_aAKSodS-7mJ5pFEWRigvd3fkD6s5XhgoaBU54I",
+      "news": [
+        {
+          "title": "2026 Formula 1 team ratings, part one: Alpine to Cadillac",
+          "source": "RACER - Racing News",
+          "url": "https://racer.com/2026/12/29/2026-formula-1-team-ratings-part-one-alpine-to-cadillac"
+        },
+        {
+          "title": "The hidden reasons that affected Alpine's 2026 F1 season",
+          "source": "Motorsport.com",
+          "url": "https://www.motorsport.com/f1/news/the-hidden-factors-that-affected-alpines-2026-f1-season/10885195/"
+        },
+        {
+          "title": "Briatore Believes Alpine Can Catch F1’s Top Four, and McLaren Is His Proof",
+          "source": "Yahoo Sports",
+          "url": "https://sports.yahoo.com/f1/articles/briatore-believes-alpine-catch-f1-134000942.html"
+        }
+      ]
+    },
+    {
+      "term": "marte",
+      "country": "AR",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-01T23:00:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSDux5hfY-jD22uYAZWAQ4ogPSymgS--8vMVz-QTPQ0cF-f2YJos-sYq2a7JBI",
+      "news": [
+        {
+          "title": "MLB Trade Landing Spots For Ketel Marte, Teoscar Hernández and More Star Hitters",
+          "source": "Bleacher Report",
+          "url": "https://bleacherreport.com/articles/25549221-mlb-trade-landing-spots-ketel-marte-teoscar-hernandez-and-more-star-hitters"
+        },
+        {
+          "title": "This longstanding Braves trade rumor won't survive the lockout if it drags on",
+          "source": "House That Hank Built",
+          "url": "https://housethathankbuilt.com/longstanding-braves-trade-rumor-wont-survive-lockout-if-it-drags-on"
+        },
+        {
+          "title": "10 MLB trade package predictions on our Christmas wish list",
+          "source": "FanSided",
+          "url": "https://fansided.com/mlb/10-mlb-trade-package-predictions-on-our-christmas-wish-list"
+        }
+      ]
+    },
+    {
+      "term": "mercado cambiario",
+      "country": "AR",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T23:00:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTU7vHrcPmjj5E3VOKMwTiqsfPMr30MIjAPC0B4T_QaBoYyZk-81A2R-zEmY6Y",
+      "news": [
+        {
+          "title": "El euro sube en República Dominicana y UBS proyecta 2026",
+          "source": "Identidad Correntina",
+          "url": "https://www.identidadcorrentina.com.ar/noticia/50414_el-euro-sube-en-repblica-dominicana-y-ubs-proyecta-2026.htm"
+        },
+        {
+          "title": "Euro hoy en República Dominicana: cotización de cierre del 29 de diciembre",
+          "source": "Infobae",
+          "url": "https://www.infobae.com/noticias/2026/12/29/euro-hoy-en-republica-dominicana-cotizacion-de-cierre-del-29-de-diciembre/"
+        },
+        {
+          "title": "El euro sube en República Dominicana y UBS proyecta más presión cambiaria",
+          "source": "Identidad Correntina",
+          "url": "https://www.identidadcorrentina.com.ar/noticia/49725_el-euro-sube-en-repblica-dominicana-y-ubs-proyecta-ms-presin-cambiaria.htm"
+        }
+      ]
+    },
+    {
+      "term": "spurs",
+      "country": "AR",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-01T23:00:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTQzWC7bQyz_A2soDQ_s7C09m3kjGEw0Ds7npPTHER-9Z0XavcwSoV2_k5upUg",
+      "news": [
+        {
+          "title": "Spurs Rest Champagnie and Castle Against Wizards",
+          "source": "cwibc.co.id",
+          "url": "https://cwibc.co.id/en/spurs-rest-champagnie-castle-wizards"
+        },
+        {
+          "title": "LAC starts Wagler, Ingram, Gordon, Jackson, Lopez",
+          "source": "NBC Sports",
+          "url": "https://www.nbcsports.com/fantasy/basketball/player-news/2027-01-01/lac-starts-wagler-ingram-gordon-jackson-lopez"
+        },
+        {
+          "title": "Julian Champagnie (rest) ruled out Friday",
+          "source": "FantasyPros",
+          "url": "https://www.fantasypros.com/nba/news/630385/julian-champagnie-rest-ruled-out-friday.php"
+        }
+      ]
+    },
+    {
+      "term": "fin de semana",
+      "country": "AR",
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "2027-01-01T18:10:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT08aX33zLQrulgOsvllDvNlecNw4FiIAQUzGMqfolXkWcTq4W0qWnFj5UhPyk",
+      "publishedAt": "2027-01-01T22:30:00.000Z",
+      "image": "",
+      "news": []
+    },
+    {
+      "term": "estados unidos",
+      "country": "AR",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-01T22:30:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRdiP_D35w4W56j-tp9hhrOaqPvxoYY_AQ9xNa2VkqynGUViNzj_5fu5hs2Hss",
       "news": [
         {
-          "title": "19 EastEnders flashforward questions answered and 10 we need solved as New Year's Day 2027 finally arrives",
-          "source": "Radio Times",
-          "url": "https://www.radiotimes.com/tv/soaps/eastenders/eastenders-flashforward-questions-answered-unanswered-explained-list-newsupdate/"
+          "title": "El presidente cubano, Miguel Díaz-Canel, dice que \"Cuba nunca atacará a Estados Unidos\"",
+          "source": "DW.com",
+          "url": "https://www.dw.com/es/d%C3%ADaz-canel-dice-que-cuba-nunca-atacar%C3%A1-a-estados-unidos/live-80303211"
         },
         {
-          "title": "EastEnders' Callum and Elaine announce their futures as exits loom for two other characters",
-          "source": "Digital Spy",
-          "url": "https://www.digitalspy.com/soaps/eastenders/a74818734/eastenders-callum-elaine-futures-linda-johnny-exits/"
+          "title": "3 de los momentos más tensos de la turbulenta relación entre Cuba y EE.UU.",
+          "source": "BBC",
+          "url": "https://www.bbc.com/mundo/articles/cm3vvwz6v4wpo"
         },
         {
-          "title": "Max's New Year end sealed in gun showdown as EastEnders spoilers reveal what happens next",
-          "source": "Metro.co.uk",
-          "url": "https://metro.co.uk/2026/12/31/maxs-new-year-end-sealed-gun-showdown-eastenders-spoilers-reveal-happens-next-29867609/"
+          "title": "Eric Hershberg: “Estados Unidos tiene la capacidad de incinerar la isla entera, pero no la van a ocupar militarmente”",
+          "source": "La Nación",
+          "url": "https://www.lanacion.com.ar/estados-unidos/eric-hershberg-estados-unidos-tiene-la-capacidad-de-incinerar-la-isla-entera-pero-no-la-van-a-ocupar-nid29122026/"
         }
       ]
     },
     {
-      "term": "olivia colman",
-      "country": "GB",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:10:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSw6B2ZZ8z44j5ZhRy2rStFGOLs3fhqO7mYpecy2wme10aTnrNsmjuEkDm7ZCw",
-      "news": [
-        {
-          "title": "Olivia Colman, 52, used this simple photo habit to improve her diet – try the 3-day method for yourself",
-          "source": "Women's Health",
-          "url": "https://www.womenshealthmag.com/uk/food/healthy-eating/a74639134/olivia-colman-food-photo-diary-habit/"
-        },
-        {
-          "title": "“Olivia Colman at her best”: 9 \"5-star” TV shows & films to watch on 30 December on ITV, Netflix, BBC & more",
-          "source": "Good Housekeeping",
-          "url": "https://www.goodhousekeeping.com/uk/lifestyle/a74747795/best-tv-films-to-watch-30-december/"
-        },
-        {
-          "title": "Olivia Colman Wore Wide-Leg Jeans With a Blazer. One Detail Made Them Look Like Suit Pants",
-          "source": "Grazia",
-          "url": "https://graziamagazine.com/us/articles/olivia-colman-wide-leg-jeans-suit-pants/"
-        }
-      ]
-    },
-    {
-      "term": "the rookie season 9",
-      "country": "GB",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:10:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStdInfh--aKXu8wZEnScksk_dhFAGVvsshZ2am7OrAd2GIVmO-yZkkoZrnBlo",
-      "news": [
-        {
-          "title": "ABC Is Already Lining Up John Nolan's Replacement for The Rookie Season 9",
-          "source": "Comic Book Resources",
-          "url": "https://www.cbr.com/abc-the-rookie-setting-up-john-nolan-replacement/"
-        },
-        {
-          "title": "Nathan Fillion Confirms The Rookie Season 9 Giving Nolan Another Story Change",
-          "source": "ScreenRant",
-          "url": "https://screenrant.com/the-rookie-season-9-nolan-story-change-dog-partner-nathan-fillion/"
-        },
-        {
-          "title": "'The Rookie' S9: Eric Winter On Tim & Lucy's Post-Proposal Nightmare",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/the-rookie-season-9-eric-winter-tim-lucy-interview-1237257957/"
-        }
-      ]
-    },
-    {
-      "term": "daily russian troop losses ukraine",
-      "country": "GB",
+      "term": "trabajo",
+      "country": "AR",
       "traffic": "1000+",
       "trafficValue": 1000,
-      "publishedAt": "2027-01-01T18:10:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTIkPRYuoFzj4LYzj0AfoUZ6KlUrCuBo4cfUKgMp7Xgr-MGqb-2H4MN8LL2uJk",
+      "publishedAt": "2027-01-01T22:10:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSUNXuOlALG4YwyF_sGsElTr_emueerWNnjgfJZH4oSl4qP-VAGhrjDhO-YueA",
       "news": [
         {
-          "title": "How Russian war losses grew to one regiment a day",
-          "source": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/world-news/2027/01/01/how-russian-losses-grew-to-one-regiment-a-day/"
+          "title": "El trabajo que hace posible a la IA",
+          "source": "Página|12",
+          "url": "https://www.pagina12.com.ar/2026/12/29/el-trabajo-que-hace-posible-a-la-ia/"
         },
         {
-          "title": "Nearly five years after Russia launched its offensive in Ukraine, Putin's army struggles to recruit",
-          "source": "Le Monde.fr",
-          "url": "https://www.lemonde.fr/en/international/article/2026/12/29/war-in-ukraine-nearly-five-years-after-russia-launched-its-offensive-putin-s-army-struggles-to-recruit_6815206_4.html"
+          "title": "El boom del empleo tecnológico cambió, pero hay siete perfiles que son los más buscados por las empresas",
+          "source": "Perfil",
+          "url": "https://www.perfil.com/economia/el-boom-del-empleo-tecnologico-cambio-pero-hay-siete-perfiles-que-son-los-mas-buscados-por-las-empresas-aqlP20K4OGxV"
         },
         {
-          "title": "52,000 Lost, 42,000 Mobilized: Zelenskyy Reveals Why Russia’s Army Began Shrinking in 2026",
-          "source": "UNITED24 Media",
-          "url": "https://united24media.com/war-in-ukraine/52000-lost-42000-mobilized-zelenskyy-reveals-why-russias-army-began-shrinking-in-2026-25745"
+          "title": "La IA cambió el empleo en Argentina: cuáles son los puestos y habilidades que buscan las empresas",
+          "source": "El Cronista",
+          "url": "https://www.cronista.com/infotechnology/actualidad/la-ia-cambio-el-empleo-en-argentina-cuales-son-los-puestos-y-habilidades-que-buscan-las-empresas/"
         }
       ]
     },
     {
-      "term": "china ai safety draft laws",
-      "country": "GB",
+      "term": "copa libertadores 2027",
+      "country": "AR",
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:10:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcT9Cb8Kp_DUoZeFpGpT_6aBWbIX2t5T7ehQo28Tgao7ZhtUjoQvvSTwNdqRKaM",
+      "publishedAt": "2027-01-01T21:50:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSwe6UJiCA-Fi8cVbsntHwNKWTNCS-_MxXNVYvLgUIRVl6GjxBiH2f8LH81bIA",
       "news": [
         {
-          "title": "China threatens to destroy AI if it goes rogue",
-          "source": "The Telegraph",
-          "url": "https://www.telegraph.co.uk/business/2027/01/01/china-threatens-to-destroy-ai-if-it-goes-rogue/"
+          "title": "Copa Libertadores 2027: todos los clasificados, fechas y formato",
+          "source": "TyC Sports",
+          "url": "https://www.tycsports.com/copa-libertadores/copa-libertadores-2027-todos-los-clasificados-fechas-y-formato-id776585.html"
         },
         {
-          "title": "China proposes law to curb runaway AI models, raising hope of US safety pact",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/technology/2027/jan/01/china-proposes-law-curb-ai-hope-us-safety-pact"
+          "title": "Copa Libertadores | Palmeiras, Boca y River lideran los bombos del sorteo 2027, con al menos seis clubes argentinos en la fase de grupos",
+          "source": "MisionesOnline",
+          "url": "https://misionesonline.net/2026/12/26/copa-libertadores-palmeiras-boca-y-river-lideran-los-bombos-del-sorteo-2027-con-al-menos-seis-clubes-argentinos-en-la-fase-de-grupos/"
         },
         {
-          "title": "China calls on AI developers to ‘control extreme risks’",
-          "source": "Financial Times",
-          "url": "https://www.ft.com/content/7d4760de-a28f-4aba-804f-4adae6beb946?syn-25a6b1a6=1"
-        }
-      ]
-    },
-    {
-      "term": "ben affleck",
-      "country": "GB",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:10:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTZ_fzEjo-SGEAmZeBMj8kEVTHmGYlEUKgN3afwnSBIDKqPJFUXiIUnddb-mXg",
-      "news": [
-        {
-          "title": "Fans React To Internet Reports That Ben Affleck And Jennifer Lopez Are Hooking Up Again: 'Can't Tell If This Is My Dream Or Nightmare'",
+          "title": "Copa Libertadores 2027: cuándo empieza y qué equipos argentinos la jugarán",
           "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/fans-react-internet-reports-ben-120059644.html"
-        },
-        {
-          "title": "Jennifer Lopez and Ben Affleck Spark Reconciliation Rumors After Divorce as Source Says ‘Their Chemistry Has Always Been Insane’: Experts Weigh In",
-          "source": "NewsBreak: Local News & Alerts",
-          "url": "https://www.newsbreak.com/ok-magazine-561398/5097739963910-jennifer-lopez-and-ben-affleck-spark-reconciliation-rumors-after-divorce-as-source-says-their-chemistry-has-always-been-insane-experts-weigh-in"
-        },
-        {
-          "title": "Jennifer Lopez and Ben Affleck Spark Reconciliation Rumors After Divorce as Source Says 'Their Chemistry Has Always Been Insane': Experts Weigh In",
-          "source": "AOL.com",
-          "url": "https://www.aol.com/articles/jennifer-lopez-ben-affleck-spark-180240000.html"
+          "url": "https://es-us.noticias.yahoo.com/deportes/copa-libertadores-2027-cu%C3%A1ndo-empieza-185855089.html"
         }
       ]
     },
     {
-      "term": "alejandro garnacho",
+      "term": "uae",
       "country": "GB",
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:10:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTxzBTnXpt3Yz6QOa-gWjaCbKthKbYUSJc6bOeCu-OVQWJMhmb8vVODHemfNV4",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSdikRLFbHMNv6alhJWOEqqAxpdFRqUskXbvJS-8WfzUAQ00cBs8aQuawbQIkw",
       "news": [
         {
-          "title": "Alejandro Garnacho agrees deal with Serie A giants to escape Aston Villa – journalist",
-          "source": "Football365",
-          "url": "https://www.football365.com/news/alejandro-garnacho-agrees-deal-roma-aston-villa-escape"
-        },
-        {
-          "title": "Alejandro Garnacho: Unai Emery says Argentina forward wants to leave Aston Villa in January",
+          "title": "Flydubai co-pilot to stand trial in UAE on hijacking and terrorism charges",
           "source": "BBC",
-          "url": "https://www.bbc.co.uk/sport/football/articles/ckx22vxv7l0xo"
+          "url": "https://www.bbc.co.uk/news/articles/ckwyydy89njyo"
         },
         {
-          "title": "Garnacho says 'yes' to Roma but Chelsea risk repeating £43m Aston Villa transfer mistake",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/chelsea/transfer-talk/news/garnacho-agrees-roma-move-as-chelsea-risk-repeat-of-gbp43m-mistake_612247.html"
+          "title": "UAE orders terror charges against copilot who tried to hijack flydubai flight to Israel",
+          "source": "The Times of Israel",
+          "url": "https://www.timesofisrael.com/uae-orders-terror-charges-against-copilot-who-tried-to-hijack-flydubai-flight-to-israel/"
+        },
+        {
+          "title": "UAE orders trial of flydubai co-pilot over suicide crash plan in Israel",
+          "source": "Reuters",
+          "url": "https://www.reuters.com/world/middle-east/uae-orders-trial-flydubai-co-pilot-hijacking-attempted-murder-charges-2026-12-30/"
         }
       ]
     },
     {
-      "term": "ben gannon-doak",
+      "term": "عيد رأس السنة",
       "country": "GB",
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:00:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSjlKZ23KgU4DS4HlRtba1SB32spsReMumtfxkT46xO7eog9-JQiytUAGsP2Qg",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQCJ04RECDVuekcONDLefd6--zoxnHViYKQ1-xpFX9H0Ds5bU2Gmm4Lkd938-o",
       "news": [
         {
-          "title": "Celtic target Ben Gannon-Doak as Hoops eye sensational return for Scotland star",
-          "source": "The Scottish Sun",
-          "url": "https://www.thescottishsun.co.uk/sport/17241526/celtic-target-ben-gannon-doak-january-swoop-transfer/"
+          "title": "إشغالات فنادق القاهرة والجيزة سجلت 90% خلال احتفالات ليلة رأس السنة",
+          "source": "https://www.youlyou.com/",
+          "url": "https://www.youlyou.com/136184"
         },
         {
-          "title": "Bournemouth transfer news: Cherries attacker emerges as Celtic 'loan target' ahead of January window",
-          "source": "Sports Mole",
-          "url": "https://www.sportsmole.co.uk/football/bournemouth/transfer-talk/news/bournemouth-attacker-emerges-as-celtic-loan-target-ahead-of-january-window_611979.html"
+          "title": "علي غنيم: انضمام 268 محلا لعضوية الغرفة وفرعا جديدا بالإسكندرية وتوقعات بطفرة سياحية في 2027",
+          "source": "بوابة دار المعارف",
+          "url": "https://daralmaref.com/News/2625801.aspx"
         },
         {
-          "title": "Celtic keen on Gannon-Doak loan return - gossip",
-          "source": "BBC",
-          "url": "https://www.bbc.co.uk/sport/football/articles/cv6223n5d8lyo"
+          "title": "رئيس غرفة المطاعم السياحية: الإشغالات بالقاهرة والجيزة بلغت 90% ليلة رأس السنة",
+          "source": "صدى البلد",
+          "url": "https://www.elbalad.news/7240049"
         }
       ]
     },
     {
-      "term": "eastenders new years day",
+      "term": "oil price",
       "country": "GB",
-      "traffic": "20000+",
-      "trafficValue": 20000,
-      "publishedAt": "2027-01-01T18:00:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSoOXJIIac7S3nJuNGrKo1Hn741-OyPA930LbHkbXvdCXeeiuiq6x_rEh6m4iU",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-01T23:50:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSQAY6MDQAwccuf35UC5yUAFwHge69jVLIqYWUF4F_wOFuMbCfPKAnQwHxmyBY",
       "news": [
         {
-          "title": "BBC New Year's Day 2027 on TV and BBC iPlayer - The Traitors, Doctor Foster, Gladiators, EastEnders and more",
-          "source": "BBC",
-          "url": "https://www.bbc.co.uk/mediacentre/articles/2027/new-years-day-tv-iplayer"
+          "title": "Libya's Oil Revival Faces a Crisis of Confidence",
+          "source": "Crude Oil Prices Today | OilPrice.com",
+          "url": "https://oilprice.com/Energy/Crude-Oil/Libyas-Oil-Revival-Faces-a-Crisis-of-Confidence.html"
         },
         {
-          "title": "“Better than The Fall”: 8 “superb” TV shows to watch on New Year’s Day on ITV, Netflix, the BBC and more",
-          "source": "Good Housekeeping",
-          "url": "https://www.goodhousekeeping.com/uk/lifestyle/a74749448/what-to-watch-on-new-years-day/"
+          "title": "Libya earns over $33 billion from oil sales, royalties and taxes in 2026",
+          "source": "marketscreener.com",
+          "url": "https://www.marketscreener.com/news/libya-earns-over-33-billion-from-oil-sales-royalties-and-taxes-in-2026-ce7959d9df8aff2c"
         },
         {
-          "title": "What's worth watching on New Year's Day 2027? 10 best watches for TV",
-          "source": "Radio Times",
-          "url": "https://www.radiotimes.com/tv/drama/new-years-day-2027-schedule-listings/"
+          "title": "Libya struggles to sustain oil output despite new foreign deals",
+          "source": "Dosya Haber",
+          "url": "https://dosyahaber.com/post/libya-struggles-to-sustain-oil-output-despite-new-foreign-deals-17537384634335"
         }
       ]
     },
     {
-      "term": "timothee chalamet",
+      "term": "dcl",
+      "country": "GB",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-01T23:50:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcScCzst7qnJAb5kn1DCJs-3I14R_3zmR-Cc6KSm62GkUOaIYLq6vZYRZqgr8B4",
+      "news": [
+        {
+          "title": "Gabi's apology, new contract, new hero and 'Air DCL' - Leeds United's best images of 2026",
+          "source": "Leeds United | Official Website",
+          "url": "https://www.leedsunited.com/en/news/gabis-apology-new-contract-new-hero-and-air-dcl-leeds-uniteds-best-images-of-2026"
+        },
+        {
+          "title": "Leeds United’s 2026: Unstoppable Calvert-Lewin, Old Trafford curse and European dreams - The Athletic",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/athletic/7865849/2026/12/31/leeds-united-2026-review/"
+        },
+        {
+          "title": "'Everyone wants the sky from Leeds, and we're prepared to do our best to give it to them'",
+          "source": "Yorkshire Post",
+          "url": "https://www.yorkshirepost.co.uk/sport/football/leeds-united/james-justin-on-leeds-uniteds-2026-and-what-2027-has-in-store-everyone-wants-the-sky-from-leeds-and-well-do-our-best-to-give-it-to-them-9524196"
+        }
+      ]
+    },
+    {
+      "term": "emma raducanu",
+      "country": "GB",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T23:40:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQS1McgtQA7HVj2vcAGPAacURHA2YXGhUjlNYXnRupd7gSHEfcP0k35zsYeWes",
+      "news": [
+        {
+          "title": "From under 11s to the big time: Emma Raducanu and Arthur Fery’s reunion for Team GB at United Cup",
+          "source": "The Guardian",
+          "url": "https://www.theguardian.com/sport/2027/jan/01/from-under-11s-to-the-big-time-emma-raducanu-and-arthur-ferys-reunion-for-team-gb-at-united-cup"
+        },
+        {
+          "title": "Emma Raducanu vs Diane Parry: Score and latest United Cup updates",
+          "source": "The Telegraph",
+          "url": "https://www.telegraph.co.uk/tennis/2027/01/01/raducanu-vs-parry-live-score-latest-united-cup-updates-gb/"
+        },
+        {
+          "title": "Emma Raducanu 'confident' but expects 'hiccups' before return from injury at United Cup",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/sport/tennis/articles/c98rrkzyvv3do"
+        }
+      ]
+    },
+    {
+      "term": "bbc persian",
+      "country": "GB",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-01T23:40:00.000Z",
+      "image": "",
+      "news": []
+    },
+    {
+      "term": "sky news",
       "country": "GB",
       "traffic": "2000+",
       "trafficValue": 2000,
-      "publishedAt": "2027-01-01T17:50:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcStQmp3mKk0NEgtkVCZQ1iVysSoQ2qvBA3Os5WlIFY4ZO332PHLkg_W_v9Cusg",
+      "publishedAt": "2027-01-01T23:30:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSAujsrkpfmzEFs-qHFukgC-6GcBMJG0IEpOrsJeDNKohe38cAVcfaYTvCB7RI",
       "news": [
         {
-          "title": "Kylie Jenner and Timothee Chalamet's mortifying relationship secrets",
-          "source": "Daily Mail",
-          "url": "https://www.dailymail.com/tvshowbiz/article-16404065/Kylie-Jenner-Timothee-Chalamet-relationship-secrets.html"
+          "title": "‘The Scottish song’: Sky News presenter sparks fury over Auld Lang Syne comments",
+          "source": "The National Scot",
+          "url": "https://www.thenational.scot/news/26859455.sky-news-presenter-sparks-fury-auld-lang-syne-comments/"
         },
         {
-          "title": "‘I made a promise to myself at 25’: Kylie Jenner has made a decision on kids with Timothée Chalamet",
-          "source": "Yahoo",
-          "url": "https://www.yahoo.com/entertainment/celebrity/articles/made-promise-myself-25-kylie-113056492.html"
+          "title": "‘The Scottish song’: Sky News presenter sparks fury over Auld Lang Syne comments",
+          "source": "inkl",
+          "url": "https://www.inkl.com/news/that-scottish-song-sky-news-presenter-sparks-fury-over-auld-lang-syne-comments"
         },
         {
-          "title": "Sources Claim Jenner Wants Control Over Chalamet Relationship",
-          "source": "BeritaJejaring.co.id",
-          "url": "https://beritajejaring.co.id/en/jenner-chalamet-relationship-control-claims"
+          "title": "Iran state media says explosions reported in Tehran and across country - follow live",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/live/cm9wwgg2vnk9t"
         }
       ]
     },
     {
-      "term": "সাইম আইয়ুব",
-      "country": "IN",
+      "term": "jetblue",
+      "country": "GB",
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:20:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTLO2V7u0yz3RIcWhhU6JA7OdVBmF9W69gTNhiybfqCsAHb4yEDwWgOKpWnIyM",
+      "publishedAt": "2027-01-01T23:30:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcTcIbYP96Ur3HG1QcRtSJzqGOwdMkIE3kJ3Qrr-mEKXlDgSZJsnj_8RbdlGuBI",
       "news": [
         {
-          "title": "বেঁচে গেল রোহিতের নজির! ৫০ ওভারের ক্রিকেটে ২৬৪ রান করে ভারতের প্রাক্তন অধিনায়কের রেকর্ড ছুঁয়ে ফেললেন পাক ক্রিকেটার",
-          "source": "Anandabazar Patrika",
-          "url": "https://www.anandabazar.com/sports/cricket/pakistans-saim-ayub-touches-rohit-sharmas-list-a-record-dgtl/cid/1736977"
+          "title": "JetBlue flight lands with front landing gear up at Fort Lauderdale airport",
+          "source": "CNN",
+          "url": "https://www.cnn.com/2027/01/01/us/jet-blue-fort-lauderdale"
         },
         {
-          "title": "537 Runs in 50 Over: বছরের প্রথম দিনে বাইশ গজে বিশ্বরেকর্ড! করাচিতে 50 ওভারে উঠল 537 রান, সাইম আয়ুবের 264",
-          "source": "Asianet News Bangla",
-          "url": "https://bangla.asianetnews.com/sports/537-runs-in-50-overs-kingsmen-academy-create-world-record-in-karachi-saim-ayub-smashes-264/articleshow-moqgaf0"
+          "title": "JetBlue Plane Lands With Collapsed Nose Gear at Florida Airport",
+          "source": "The New York Times",
+          "url": "https://www.nytimes.com/2027/01/01/us/jetblue-plane-crash-fort-lauderdale.html"
         },
         {
-          "title": "২০ ছক্কায় ২৬৪ রান, রোহিত শর্মার রেকর্ডে থাবা বসালেন পাকিস্তানের ২৪ বছরের স্যাম আয়ুব",
-          "source": "India Hood",
-          "url": "https://indiahood.in/news/sports/saim-ayub-set-same-record-of-rohit-sharma-in-list-a-cricket-bkm-01-01/458543/"
+          "title": "FAA issues ground stop at FLL after JetBlue flight’s landing gear collapsed on runway",
+          "source": "WSVN",
+          "url": "https://wsvn.com/news/local/broward/jetblue-landing-gear-collapse-fll/"
         }
       ]
     },
     {
-      "term": "project hail mary",
-      "country": "IN",
+      "term": "skynews",
+      "country": "GB",
+      "traffic": "500+",
+      "trafficValue": 500,
+      "publishedAt": "2027-01-01T23:20:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRhciM8pxZufbBtRGYvDivwSh9K07Cnsqc145-uz_BqkG1b8l1hT6qRVZTKwg4",
+      "news": [
+        {
+          "title": "Staff temporarily pulled out of UK embassy in Iran, says Foreign Office",
+          "source": "BBC",
+          "url": "https://www.bbc.co.uk/news/articles/cv4gg681zw37o"
+        },
+        {
+          "title": "UK staff in Iran temporarily withdrawn, Foreign Office says",
+          "source": "Sky News",
+          "url": "https://news.sky.com/story/uk-staff-in-iran-temporarily-withdrawn-foreign-office-says-13629110"
+        },
+        {
+          "title": "UK withdraws embassy staff from Iran as Trump weighs major military strikes",
+          "source": "CNBC",
+          "url": "https://www.cnbc.com/2027/01/01/iran-war-uk-embassy-trump-strait-hormuz-oil.html"
+        }
+      ]
+    },
+    {
+      "term": "cillian murphy",
+      "country": "GB",
       "traffic": "200+",
       "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:20:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8lI5DmVsJt_jPFdpGrmEDRNcOt9pV7rxlhJiePUNf-k_EFGPXQvBkP0Tvtew",
+      "publishedAt": "2027-01-01T23:20:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcShk9uT0GEHe3fFa1QO5Uwa_9zMU-NP_ZrDoP6I-trevcFgMKtrg8eA0RMlffM",
       "news": [
         {
-          "title": "‘Project Hail Mary’ Sequel Plans Get a Reality Check",
-          "source": "Collider",
-          "url": "https://collider.com/project-hail-mary-2-sequel-update-drew-goddard-andy-weir/"
-        },
-        {
-          "title": "Project Hail Mary 2 Gets New Status Update Amid Andy Weir’s Cautious Book Plans",
-          "source": "ScreenRant",
-          "url": "https://screenrant.com/project-hail-mary-2-status-update-andy-weir-book-plans/"
-        },
-        {
-          "title": "Project Hail Mary Sequel Theory: Grace and Rocky in New Worlds Next",
-          "source": "www.mcgoo.com.au",
-          "url": "https://www.mcgoo.com.au/project-hail-mary-sequel-theory-grace-and-rocky-in-new-worlds-next/"
+          "title": "Sam Neill, remembered by Cillian Murphy",
+          "source": "The Observer",
+          "url": "https://observer.co.uk/culture/loved-and-lost-2026/article/sam-neill-remembered-by-cillian-murphy"
         }
       ]
     },
     {
-      "term": "കെ. മുരളീധരന്",
-      "country": "IN",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T18:10:00.000Z",
-      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcSpM3pnIEx6ZMIWP2FeU-IbTknEZyR1YyFOD0RMRmyKEkavNop__uBEQZnfl3w",
-      "news": [
-        {
-          "title": "ദീപ്തിയുടേത് അച്ചടക്കലംഘനം; ചാനൽ ചർച്ചയ്ക്ക് പോകുന്നവർ പാർട്ടി നയം ഉയർത്തിപ്പിടിക്കണം- കെ. മുരളീധരൻ | K Muraleedharan Calls Deepti Mary Varghese Remarks Indiscipline",
-          "source": "Mathrubhumi",
-          "url": "https://www.mathrubhumi.com/news/kerala/k-muraleedharan-deepti-mary-varghese-congress-tv-debate-njed8mj0"
-        },
-        {
-          "title": "'കോൺഗ്രസിൽ പക്ഷംപിടിത്തമില്ല, ഫാൻസ് അസോസിയേഷൻ ഉണ്ടാക്കുന്ന കുത്തിത്തിരിപ്പിന് മറുപടിയില്ല'; ദീപ്തി മേരി വർഗീസ്",
-          "source": "Reporter Tv",
-          "url": "https://www.reporterlive.com/topnews/kerala/2027/01/01/deepthi-mary-varghese-congress-media-panel-controversy"
-        },
-        {
-          "title": "കോൺഗ്രസിലെ ആഭ്യന്തര കാര്യങ്ങൾ പരസ്യമാക്കരുത് ; ചാനൽ ചർച്ചാ വിവാദത്തിൽ ദീപ്തിയെ തള്ളി കെ. മുരളീധരൻ",
-          "source": "Pathanamthitta Media",
-          "url": "https://pathanamthittamedia.com/deepti-mary-vargheses-remarks-are-breach-of-discipline-tv-debate-participants-must-uphold-party-policy-says-k-muraleedharan/"
-        }
-      ]
-    },
-    {
-      "term": "दिल्ली",
-      "country": "IN",
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "2027-01-01T17:40:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTmOitDY-NCceajMA5opT1w6gcM9u2chNKBAReF0jv5QE0lZOkt8bXaL3NAW78",
-      "news": [
-        {
-          "title": "12 महीनों में 24 अमृत भारत ट्रेनें दौड़ेंगी, बुलेट ट्रेन, टिकट बुकिंग सिस्टम, 2027 में होंगे पांच बड़े बदला",
-          "source": "India TV Hindi",
-          "url": "https://www.indiatv.in/india/national/24-amrit-bharat-trains-in-next-12-months-five-major-changes-by-2027-2027-01-01-1262744"
-        },
-        {
-          "title": "धनबाद से दिल्ली के लिए दो नई अमृत भारत ट्रेनें शुरू, एक दैनिक सेवा और दूसरी साप्ताहिक",
-          "source": "Jagran",
-          "url": "https://www.jagran.com/jharkhand/dhanbad-dhanbad-gets-two-new-amrit-bharat-trains-to-delhi-40488559.html"
-        },
-        {
-          "title": "नए साल पर अमृत भारत ट्रेनों की सौगात: हावड़ा-दिल्ली के बीच संचालित होंगी दो जोड़ी नई ट्रेनें, गया, सासाराम,...",
-          "source": "Dainik Bhaskar",
-          "url": "https://www.bhaskar.com/local/bihar/patna/news/howrah-delhi-amrit-bharat-train-launch-gaya-sasaram-bhabua-stoppage-140168403.html"
-        }
-      ]
-    },
-    {
-      "term": "বাংলাদেশ জাতীয়তাবাদী দল",
-      "country": "IN",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T17:40:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQDIQryTjo91FP2TinQ_DnotRSNpz1FiOZ1-oGf4bUOGghBHJ0xy6-hbXwf4_4",
-      "news": [
-        {
-          "title": "ছাত্রদলের সমাবেশ কী বললেন প্রধানমন্ত্রী?",
-          "source": "The Business Standard",
-          "url": "https://www.tbsnews.net/bangla/video/news-details-585761"
-        },
-        {
-          "title": "গোপালগঞ্জজুড়ে ১৪৪ ধারা জারি",
-          "source": "কালের কণ্ঠ",
-          "url": "https://www.kalerkantho.com/online/national/2027/01/01/1787507"
-        },
-        {
-          "title": "বাংলাদেশের দিকে একটি দেশ লোভাতুর দৃষ্টি দিয়েছে, ওই দৃষ্টি ছিঁড়ে ফেলতে হবে: দুদু",
-          "source": "ঢাকা ডায়েরি",
-          "url": "https://thedhakadiary.com/news/35091/bangladeser-dike-ekti-des-lovatur-drrishti-diyeche-ooi-drrishti-chinnde-felte-hbe-dudu"
-        }
-      ]
-    },
-    {
-      "term": "who died today",
-      "country": "IN",
-      "traffic": "200+",
-      "trafficValue": 200,
-      "publishedAt": "2027-01-01T17:40:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQWnGA_GrMRtXy4Z7G6X1bnyAWCQVfREOrnBQVoWEgVizQCcfEsRwJ_vpudSr0",
-      "news": [
-        {
-          "title": "USWNT's Tara Rudd shares heartbreaking post after death of sister",
-          "source": "USA Today",
-          "url": "https://www.usatoday.com/story/sports/soccer/uswnt/2027/01/01/tara-rudd-sister-kaitlyn-death-instagram-tribute/93445168007/"
-        }
-      ]
-    },
-    {
-      "term": "arthur sales",
+      "term": "আধার",
       "country": "IN",
       "traffic": "100+",
       "trafficValue": 100,
-      "publishedAt": "2027-01-01T17:40:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQxld6ODSRYUyoNAGGIzjtuXspYaAxQasWoekrY5zlnrHI5kC8McBoo4lh0ovU",
+      "publishedAt": "2027-01-02T00:00:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcS9h_x7s4TR4t0WxqptZeX_CrQK-Ra7y6VcM0urKzWd1Q4W0u_rfyZVwrztPaw",
       "news": [
         {
-          "title": "Arthur Sales, Mamelodi Sundowns’ Brazilian forward, dies aged 24 after training collision",
-          "source": "The Guardian",
-          "url": "https://www.theguardian.com/football/2027/jan/01/arthur-sales-mamelodi-sundowns-dies-aged-24-training-collision-head-injury-brazilian-forward"
+          "title": "ওটিপি ছাড়া আধার কার্ডে মোবাইল নম্বর আপডেট, কীভাবে করবেন? জানুন",
+          "source": "Aajkaal",
+          "url": "https://www.aajkaal.in/india/aadhaar-update-how-to-update-the-mobile-number-linked-to-your-aadhaar-card-without-an-otp-find-out-here-526066"
         },
         {
-          "title": "Mamelodi Sundowns forward Arthur Sales dies aged 24 after training-ground injury",
-          "source": "Sportstar",
-          "url": "https://sportstar.thehindu.com/football/arthur-sales-death-mamelodi-sundowns-brazilian-forward-training-when-what-happened/article71881443.ece"
+          "title": "নতুন বছরের উপহার! আধার কার্ড ধারকদের স্বস্তি দিল UIDAI",
+          "source": "India Hood Bangla",
+          "url": "https://indiahood.in/news/india/uidai-extends-the-free-aadhaar-card-email-update-service-through-the-official-aadhaar-anc-31-12/458208/"
         },
         {
-          "title": "Mamelodi Sundowns forward Arthur Sales dies aged 24",
-          "source": "The News Mill",
-          "url": "https://thenewsmill.com/2027/01/mamelodi-sundowns-forward-arthur-sales-dies-aged-24/"
+          "title": "আধার কার্ডে বিনামূল্যে তথ্য আপডেটের সুযোগ, হাতে আর মাত্র দু'দিন!",
+          "source": "TheWall",
+          "url": "https://www.thewall.in/India/aadhaar-card-three-free-services-email-update-deadline-31-december-2026-uidai/tid/213054"
         }
       ]
     },
     {
-      "term": "pakistan cricket saim ayub",
+      "term": "பொங்கல்",
       "country": "IN",
       "traffic": "5000+",
       "trafficValue": 5000,
-      "publishedAt": "2027-01-01T17:30:00.000Z",
-      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRI9qygni1ka65DVaKCoUgoCmov84H7E4DtLCmVdzL5EG5BxOhyNFIh36tGeME",
+      "publishedAt": "2027-01-01T23:40:00.000Z",
+      "image": "https://encrypted-tbn1.gstatic.com/images?q=tbn:ANd9GcRk8BRAcgXM7-YBJqCYr6c79kdDdLOkeM7f2dDvgMUKYVUAJQIjeXF4mzPBOOU",
       "news": [
         {
-          "title": "Ayub registers highest Pakistan List A score with 264*",
-          "source": "Cricinfo",
-          "url": "https://www.cricinfo.com/story/saim-ayub-equals-rohit-sharma-and-registers-highest-pakistan-list-a-score-with-264-1570030"
+          "title": "நிதி நெருக்கடிக்கு இடையே ரூ.1000 பொங்கல் பரிசு வழங்க நடவடிக்கை - அமைச்சர் செங்கோட்டையன்",
+          "source": "Polimer News",
+          "url": "https://www.polimernews.com/districtnews/steps-taken-to-provide-rs-1000-pongal-gift-despite-financial-constraints-minister-sengottaiyan-12975212"
         },
         {
-          "title": "Saim Ayub's magnificent unbeaten 264 powers Kingsmen to historic victory",
-          "source": "Cricket World",
-          "url": "https://www.cricketworld.com/saim-ayubs-magnificent-unbeaten-264-powers-kingsmen-to-historic-victory/115041.htm"
+          "title": "பொங்கல் பரிசுத் தொகுப்பு: ஜன. 4 முதல் டோக்கன் விநியோகம்!",
+          "source": "DinaMani",
+          "url": "https://www.dinamani.com/tamilnadu/2026/Dec/31/pongal-gift-hamper-token-distribution-begins-on-jan-4"
         },
         {
-          "title": "Pakistan’s Saim Ayub hits unbeaten 264, sets national List A batting record",
-          "source": "Telangana Today",
-          "url": "https://telanganatoday.com/pakistans-saim-ayub-hits-unbeaten-264-sets-national-list-a-batting-record"
+          "title": "அரசு ஊழியர்களுக்கு பொங்கல் போனஸ் : முதல்வர் விஜய்",
+          "source": "Dinamalar",
+          "url": "https://www.dinamalar.com/news/tamil-nadu-news/pongal-bonus-for-govt-employees-cm-vijay/4419023"
         }
       ]
     },
     {
-      "term": "maharashtra bank zero balance",
+      "term": "മമിത ബൈജു",
       "country": "IN",
-      "traffic": "10000+",
-      "trafficValue": 10000,
-      "publishedAt": "2027-01-01T17:30:00.000Z",
-      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcQi10JNByM8quW3QINvngmem_N7PpNyc6NjynM2ekBn-kUhBgZGWNykZEQE314",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "2027-01-01T23:40:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcSPbShQN49-5OjsR3OFM4UEhfafqhAu-ASpH8ehBgpR0OZhVfdCId8Cql6jBEE",
       "news": [
         {
-          "title": "Some Bank of Marashtra customers complain of 'Zero balance' in their accounts after salary credit; Bank i",
-          "source": "The Times of India",
-          "url": "https://timesofindia.indiatimes.com/technology/tech-news/some-bank-of-marashtra-customers-complain-of-zero-balance-in-their-accounts-after-salary-credit-bank-issues-clarification/articleshow/137222606.cms"
+          "title": "‘അമ്മയുടെ പൊന്നേ, നിന്നെയോർത്ത് അഭിമാനിക്കുന്നു’; മമിതയോട് മിനി ബൈജു",
+          "source": "Manorama Online",
+          "url": "https://www.manoramaonline.com/movies/movie-news/2027/01/01/mamitha-baiju-irandu-vaanam-mini-baiju-viral-comment.html"
         },
         {
-          "title": "10 Minutes After Salary Credit, Maharashtra Employees Find Accounts Empty",
-          "source": "NDTV",
-          "url": "https://www.ndtv.com/india-news/salary-in-money-gone-panic-at-maharashtra-secretariat-over-zero-balances-12538558"
+          "title": "ഇരണ്ടു വാനം സൂപ്പര്‍ഹിറ്റായതിന്‍റെ പാതി ക്രെഡിറ്റും മമിതയ്ക്ക്; സ്വപ്നസാഫല്യമെന്ന് വിഷ്ണു വിശാല്‍",
+          "source": "Manorama News",
+          "url": "https://www.manoramanews.com/entertainment/latest/2026/12/31/mamitha-deserves-50-percent-of-the-credit-vishnu-vishal-celebrates-irandu-vaanams-success.html"
         },
         {
-          "title": "Zero balance after salary credit leaves Mantralaya staff anxious",
-          "source": "Rediff.com",
-          "url": "https://www.rediff.com/news/report/zero-balance-after-salary-credit-leaves-mantralaya-staff-anxious/20270101.htm"
+          "title": "ലക്കി ഫാക്ടർ മമിത ബൈജു വീണ്ടും; 101 കോടി പിന്നിട്ട് തമിഴ് ചിത്രം ഇരണ്ടു വാനം",
+          "source": "Reporter Tv",
+          "url": "https://www.reporterlive.com/entertainment/entertainment-news/2027/01/01/mamitha-baiju-vishnu-vishal-starrer-irandu-vaanam-hits-the-100cr-club"
         }
       ]
     },
     {
-      "term": "avengers doomsday movie",
+      "term": "భారతీయ రైల్వేలు",
+      "country": "IN",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-01T23:30:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcSGeByViVO2Hij1vIeAIK_iTKKObKZGOOtoA-pIIeadIAFyGhQw12Ou_rvrygo",
+      "news": [
+        {
+          "title": "New Railway Act: రైళ్లపై రాళ్లేస్తే ₹3వేలు.. దుప్పట్లు పట్టుకెళితే ₹2వేలు ఫైన్‌",
+          "source": "Eenadu",
+          "url": "https://www.eenadu.net/telugu-news/india/railway-act-amended-rs-3k-fine-for-stone-pelting-damaging-seats-rs-2k-for-linen-theft/0701/127000586"
+        },
+        {
+          "title": "రైలు ప్రయాణికులకు అలర్ట్... కొత్త రైల్వే రూల్స్... ఈ 24 ప్రశ్నలకు సమాధానాలు తెలుసుకోండి!",
+          "source": "News18 Telugu",
+          "url": "https://telugu.news18.com/news/business/railways-amendment-act-2026-ministry-of-railways-answered-24-key-questions-on-penalties-security-and-high-speed-trains-ss-ws-bkl-3290725.html"
+        },
+        {
+          "title": "Railway Minister | రైళ్ల నుంచి 35 లక్షల బెడ్‌షీట్లు, 64 లక్షల టవల్స్‌ చోరీ: రైల్వే మంత్రి",
+          "source": "Namasthe Telangana",
+          "url": "https://www.ntnews.com/national/35-lakh-bedsheets-64-lakh-towels-stolen-from-trains-in-4-years-railway-minister-ashwini-vaishnaw-told-the-rajya-sabha-2597374"
+        }
+      ]
+    },
+    {
+      "term": "महंगाई भत्ता",
       "country": "IN",
       "traffic": "500+",
       "trafficValue": 500,
-      "publishedAt": "2027-01-01T17:30:00.000Z",
-      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcTPdE5EZ6i7tBRYD0MUDrzY9Iqxb64UNnMsNLSbMxt8lLGISMf6oI7pSZGx-Dk",
+      "publishedAt": "2027-01-01T23:20:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcT-B8HDaWEBseq3eB93raUiJtUKTrIu6bEs_KdW9xHHIGp8F3m67CzT_GdbwfQ",
       "news": [
         {
-          "title": "‘Doomsday’ Ties ‘Brand New Day’s Record To $700M At Domestic Box Office In 13 Days",
-          "source": "Deadline",
-          "url": "https://deadline.com/2026/12/box-office-avengers-doomsday-spider-man-brand-new-day-1237260768/"
+          "title": "त्रिपुरा में DA/DR में 3% बढ़ोतरी, अब 47% होगा भत्ता | Tap to know more | Inshorts",
+          "source": "Inshorts",
+          "url": "https://inshorts.com/hi/news/%E0%A4%A4-%E0%A4%B0-%E0%A4%AA-%E0%A4%B0--%E0%A4%AE---da-dr-%E0%A4%AE---3--%E0%A4%AC%E0%A4%A2--%E0%A4%A4%E0%A4%B0---%E0%A4%85%E0%A4%AC-47--%E0%A4%B9-%E0%A4%97--%E0%A4%AD%E0%A4%A4-%E0%A4%A4--1798783335045"
         },
         {
-          "title": "Avengers: Doomsday Box Office Collection Day 16",
-          "source": "Sacnilk",
-          "url": "https://www.sacnilk.com/quicknews/Avengers_Doomsday_2026_Box_Office_Collection_Day_16"
+          "title": "असम सरकार ने कर्मचारियों का महंगाई भत्ता तीन प्रतिशत बढ़ाया",
+          "source": "ThePrint Hindi",
+          "url": "https://hindi.theprint.in/india/economy/assam-government-increased-dearness-allowance-of-employees-by-three-percent/1117856/"
         },
         {
-          "title": "‘Avengers: Doomsday’ Officially Overtakes Another James Cameron Movie 1 Day After Beating ‘Titanic’",
-          "source": "Collider",
-          "url": "https://collider.com/avengers-doomsday-overtakes-avatar-the-way-of-water-black-panther-domestic-box-office-700-million/"
+          "title": "DA Hike: कर्मचारियों और पेंशनर्स को नए साल का तोहफा, DA में 3% की बढ़ोतरी, इस राज्य में 63% महंगाई भत्ता",
+          "source": "Prabhat Khabar",
+          "url": "https://www.prabhatkhabar.com/business/da-hike-assam-govt-hikes-dadr-by-3-percent-to-63-percent-for-employees-and-pensioners"
+        }
+      ]
+    },
+    {
+      "term": "women's super smash",
+      "country": "IN",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T23:20:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcTtjgDJVWPBvFZAOWKbVtWPE9aETOkuB_wwBHXezaKV6bV-x--zag9RTAe23XQ",
+      "news": [
+        {
+          "title": "Central Hinds Beat Northern Brave by 60 Runs in Women’s Super Smash 2026-27",
+          "source": "Female Cricket",
+          "url": "https://femalecricket.com/womens-super-smash-2026-27/102165-central-hinds-beat-northern-brave-by-60-runs-in-womens-super-smash-2026-27.html"
+        },
+        {
+          "title": "Central Districts Women Vs Northern Districts Women - T20 4th Match Cricket Scorecard",
+          "source": "Cricketnmore",
+          "url": "https://www.cricketnmore.com/cricket-livescore/scorecard/13072011949/women-s-super-smash-1"
+        },
+        {
+          "title": "Northern Brave Women vs Central Hinds, 6th Match",
+          "source": "WomenCricket.com",
+          "url": "https://womencricket.com/scorecard/130307/womens-super-smash-2026-27/100718/northern-brave-women-vs-central-hinds/"
+        }
+      ]
+    },
+    {
+      "term": "छत्तीसगढ़",
+      "country": "IN",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-01T23:20:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQgAYZlXNRKVbcdX5kOnUso-OBTPAr7j_708gvZ1o6UcPGi4rw9DGKnb3N3XU4",
+      "news": [
+        {
+          "title": "रासुका के खिलाफ कांग्रेस का प्रदर्शन: पूर्व MLA-जिलाध्यक्ष समेत नेताओं ने हथकड़ी पहनकर जताया विरोध; जेल भरो...",
+          "source": "Dainik Bhaskar",
+          "url": "https://www.bhaskar.com/g/local/chhattisgarh/raipur/news/raipur-congress-protest-rasuka-kumara-menon-kuldeep-juneja-jail-bharo-140165172.html"
+        },
+        {
+          "title": "छत्तीसगढ़ में आज से एनएसए लागू: 200 से अधिक ट्रेनों की बदल जायेगी टाइमिंग, पढ़ें रायपुर में आज क्या खास?",
+          "source": "Amar Ujala",
+          "url": "https://www.amarujala.com/chhattisgarh/nsa-implemented-in-chhattisgarh-read-here-today-programs-2027-01-01"
+        },
+        {
+          "title": "छत्तीसगढ़ में आज से 3 महीने के लिए रासुका लागू सभी 33 जिलों के कलेक्टरों को मिले विशेष अधिकार",
+          "source": "हिन्दुस्थान समाचार",
+          "url": "https://www.hindusthansamachar.in/Encyc/2027/1/1/CG-NSA-IMPLEMENTED-THREE-MONTH.php"
+        }
+      ]
+    },
+    {
+      "term": "ভারত জাতীয় ক্রিকেট দল",
+      "country": "IN",
+      "traffic": "100+",
+      "trafficValue": 100,
+      "publishedAt": "2027-01-01T23:20:00.000Z",
+      "image": "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSzmI6CQz_D7uG23f9TKxIVcPvDT2ESm7q4PK_KvduNYxZqs59E-ywPamVxL0g",
+      "news": [
+        {
+          "title": "ইডেনে রোহিতকে তাঁরই প্রতিকৃতি তুলে দেবেন সৌরভ, তবে এখনই কোনও অনুষ্ঠান নয় কোহলির জন্য, কেন জানাল সিএবি",
+          "source": "Anandabazar Patrika",
+          "url": "https://www.anandabazar.com/sports/cricket/cab-will-felicitate-rohit-sharma-for-his-300th-odi-at-eden-gardens-on-3rd-january-dgtl/cid/1735398"
+        },
+        {
+          "title": "India vs Zimbabwe Eden Match: রবিবার ইডেনে ম্যাচ, জিম্বাবোয়েকে কি খাটো করে দেখা ঠিক হবে ভারতের? যা জানা জরুরি",
+          "source": "AajTak Bangla",
+          "url": "https://bangla.aajtak.in/sports/cricket/story/india-vs-zimbabwe-1st-odi-eden-gardens-2027-rohit-virat-muzarabani-arg-1494500-2027-01-01"
+        },
+        {
+          "title": "ইডেনে ভারত-জিম্বাবোয়ে ম্যাচে লোকাল ম্যানেজার বিজেপির দুই নেতা, দায়িত্ব পেলেন কারা?",
+          "source": "Sangbad Pratidin",
+          "url": "https://www.sangbadpratidin.in/sports/cricket/bjp-leader-and-mla-to-serve-as-local-team-manager-for-the-india-vs-zimbabwe-match/pid/1498021/"
+        }
+      ]
+    },
+    {
+      "term": "tamil",
+      "country": "IN",
+      "traffic": "1000+",
+      "trafficValue": 1000,
+      "publishedAt": "2027-01-01T23:10:00.000Z",
+      "image": "https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcS8ZIUPeKm0mslRK_o2OTg153raDgvsewsIBSOznWVOo_IQEuP7owdYI0Gyovs",
+      "news": [
+        {
+          "title": "Tamil Nadu drought relief: CM Vijay writes to PM Modi seeking ₹8,000 crore Central aid in first phase",
+          "source": "The Hindu",
+          "url": "https://www.thehindu.com/news/national/tamil-nadu/tn-drought-relief-cm-vijay-writes-to-pm-modi-seeking-8000-crore-central-aid-in-first-phase/article71879048.ece"
+        },
+        {
+          "title": "Tamil Nadu CM seeks over ₹8,000 crore advance central aid to tackle drought in all 38 districts",
+          "source": "ET Government",
+          "url": "https://government.economictimes.indiatimes.com/news/governance/tamil-nadu-cm-seeks-over-8000-crore-advance-central-aid-to-tackle-drought-in-all-38-districts/137221747"
+        },
+        {
+          "title": "In Perambalur, debt mounts with each acre sown as deficit rain, low-yield trap cripple harvest",
+          "source": "ThePrint",
+          "url": "https://theprint.in/india/in-perambalur-debt-mounts-with-each-acre-sown-as-deficit-rain-low-yield-trap-cripple-harvest/3140416/"
+        }
+      ]
+    },
+    {
+      "term": "మొహమ్మద్ షమీ",
+      "country": "IN",
+      "traffic": "200+",
+      "trafficValue": 200,
+      "publishedAt": "2027-01-01T22:50:00.000Z",
+      "image": "https://encrypted-tbn2.gstatic.com/images?q=tbn:ANd9GcRyr8s-RsnssxlAgvh7YTN1k9ZHHqDddOKqpDRK9fTmGI662xenXkwxnYSOtvc",
+      "news": [
+        {
+          "title": "Shami: అతడు గొప్ప క్రికెటర్‌ కావచ్చు.. కానీ మంచోడు కాదు: షమి మాజీ భార్య",
+          "source": "Eenadu",
+          "url": "https://www.eenadu.net/telugu-news/india/he-is-not-a-good-human-shamis-estranged-wife/0701/127000522"
+        },
+        {
+          "title": "Mohammed Shami | అత‌ను గొప్ప క్రికెట‌రే కావొచ్చు.. కానీ మంచి మ‌నిషి కాదు : ష‌మీ మాజీ భార్య‌",
+          "source": "Namasthe Telangana",
+          "url": "https://www.ntnews.com/news/he-is-not-a-good-human-being-hasin-jahan-targets-mohammed-shami-after-he-joins-rld-2599410"
+        },
+        {
+          "title": "రాజకీయాల్లోకి రాగానే మాటల యుద్ధం.. ఎస్పీ నేత ఆరోపణలను తిప్పికొట్టిన షమీ",
+          "source": "AP7AM",
+          "url": "https://www.ap7am.com/tn/891997/mohammed-shami-refutes-sp-leader-allegations-as-war-of-words-begins-after-entering-politics"
         }
       ]
     }
